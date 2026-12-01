@@ -147,7 +147,7 @@ def footer() -> str:
     return f"""<footer>
 <div class="wrap">
 <span class="rule"></span>
-<p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a></p>
+<p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="/#contact">Contact</a></p>
 <p><strong>Joe Millslagle, Broker Associate</strong><br>FL Lic. {LIC}<br>Real Broker, LLC<br>Florida licensed real estate brokerage, License CQ1049632<br>122 West Pine Street, Suite 300, Orlando, FL 32801<br>Call or text: <a href="tel:{TEL}">{PHONE}</a></p>
 <p><span class="eho">Equal Housing Opportunity.</span> I follow the Fair Housing Act and treat every client equally, regardless of race, color, religion, sex, disability, familial status or national origin.</p>
 <p>Moving to Upstate South Carolina? <a href="/#upstate">Join our community groups</a>.</p>
@@ -287,7 +287,7 @@ def patch_home() -> None:
     if "foot-nav" not in t:
         t = t.replace(
             '<span class="rule"></span>\n<p><strong>Joe Millslagle, Broker Associate</strong>',
-            '<span class="rule"></span>\n<p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="#contact">Contact</a></p>\n<p><strong>Joe Millslagle, Broker Associate</strong>',
+            '<span class="rule"></span>\n<p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="#contact">Contact</a></p>\n<p><strong>Joe Millslagle, Broker Associate</strong>',
         )
     if "listings-form.js" not in t:
         t = t.replace("</body>", '<script src="/js/listings-form.js" defer></script>\n</body>')
