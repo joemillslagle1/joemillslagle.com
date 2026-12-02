@@ -414,8 +414,6 @@ def leasebacks_page() -> None:
         ("Lee Wetherington Homes", "Sand Dollar model", "Shellstone at Waterside, Lakewood Ranch", "800 Blue Shell Loop, Sarasota, FL", "Sarasota County"),
         ("Lee Wetherington Homes", "Solstice III model", "Everly at Wellen Park, Venice", "11710 Blissby Street, Venice, FL", "Sarasota County"),
         ("Taylor Morrison", "Pallazio II", "Esplanade at Skye Ranch, Sarasota", "10594 Eclipse Street, Sarasota, FL", "Sarasota County"),
-        ("Taylor Morrison", "Pallazio II", "Esplanade at Wellen Park, Englewood", "26128 Asparano Avenue, Englewood, FL", "Sarasota County"),
-        ("Taylor Morrison", "Pallazio II", "Esplanade at Wellen Park, Englewood", "26112 Asparano Avenue, Englewood, FL", "Sarasota County"),
         ("AR Homes by Arthur Rutenberg", "Grandview model", "Victoria Lakes, Odessa", "11292 Kingly Lane, Odessa, FL", "Hillsborough County"),
     ]
     other_html = []
@@ -435,7 +433,7 @@ def leasebacks_page() -> None:
         "name": "Luxury builder leasebacks",
         "description": "Current $1M+ builder model-home leasebacks in Joe Millslagle's Florida service area. Confirm terms before you rely on them.",
         "url": f"{SITE}/leasebacks/",
-        "dateModified": TODAY,
+        "dateModified": "2026-12-02",
         "author": {"@type": "RealEstateAgent", "name": "Joe Millslagle", "parentOrganization": {"@type": "Organization", "name": "Real Broker, LLC"}},
     }
     extra = f'<script type="application/ld+json">\n{json.dumps(schema, indent=2)}\n</script>'
@@ -449,10 +447,10 @@ def leasebacks_page() -> None:
         + "<body>\n"
         + nav("leasebacks")
         + f"""<main id="main">
-<!-- Sources: /workspace/fl-leasebacks/leasebacks-2026-11-29.md, checked Nov 29-30, 2026. Only the AR Homes Lago at Wild Blue is presented with published numbers, per the Nov 30, 2026 approved brief (24-month leaseback valued $352,800; pool incentive $228,000; expires 12/31/2026). Other current opportunities are named without unpublished or unverified figures. Builder photographs are not used. -->
+<!-- Sources: /workspace/fl-leasebacks/leasebacks-2026-11-29.md. Lago terms: Nov 30, 2026 approved brief. Wellen Park Pallazio II terms: Blaise Devera, TM Community Sales Manager, email Dec 2, 2026. Other current opportunities without builder-confirmed figures are named only. Builder photographs are not used on this page. -->
 <div class="page-hero"><div class="wrap">
 <p class="crumb"><a href="/">Home</a> / Leasebacks</p>
-<p class="eyebrow">Updated {TODAY_LONG}</p>
+<p class="eyebrow">Updated December 2, 2026</p>
 <h1>Luxury builder leasebacks</h1>
 <p class="lede">You buy a builder's model home. The builder leases it back for a set period and keeps using it as the model. When the lease ends, you move in, or you sell or rent it, subject to the association rules. This page is only for $1M+ homes in my Florida service area.</p>
 </div></div>
@@ -470,6 +468,27 @@ def leasebacks_page() -> None:
 </dl>
 <p>These are the builder-confirmed terms I am publishing as of {TODAY_LONG}. I will re-confirm they are still in force before you rely on them in an offer. Furnishings, HOA, CDD, and how the net price is calculated should be reviewed in the contract and lease, not from this summary alone.</p>
 </article>
+<article class="lb-card confirmed" id="esplanade-wellen-park">
+<p class="tag">Builder-confirmed</p>
+<h3>Taylor Morrison Pallazio II models at Esplanade at Wellen Park</h3>
+<p class="lb-meta">Esplanade at Wellen Park, Englewood &middot; Sarasota County<br>Venice / Englewood area</p>
+<dl>
+<dt>Leaseback</dt>
+<dd>8% a year to the buyer. 1-year minimum; the builder may extend 6 months at a time, up to 14 times. The sales manager expects about 4 to 5 years.</dd>
+<dt>26128 Asparano Avenue</dt>
+<dd>$1,249,729, with a pool. About $8,330 a month at 8%.</dd>
+<dt>26112 Asparano Avenue</dt>
+<dd>$1,049,056, the sales center, with no pool. About $6,990 a month at 8%.</dd>
+<dt>Who pays what</dt>
+<dd>Taylor Morrison pays utilities and maintenance. The buyer pays HOA, CDD, homeowners insurance, and property taxes.</dd>
+<dt>Closing incentive</dt>
+<dd>$15,000 toward closing costs for cash buyers, or for buyers who use Taylor Morrison's affiliated lender.</dd>
+<dt>Plan and size</dt>
+<dd>Both are 3 bedrooms, 3.5 baths, 2,833 square feet. The builder says the <a href="https://www.taylormorrison.com/fl/sarasota/englewood/esplanade-at-wellen-park/floor-plans/palermo">Palermo floor plan</a> is basically the same layout as the Pallazio II.</dd>
+</dl>
+<p>These are the builder-confirmed terms I am publishing as of December 2, 2026. I will re-confirm they are still in force before you rely on them in an offer. HOA, CDD, insurance, taxes, and the lease itself should be reviewed in the contract, not from this summary alone.</p>
+<p>This is not my listing. Terms are set by the builder and subject to change; verify with Taylor Morrison. Call or text Joe at <a href="tel:+19418153461">(941) 815-3461</a>.</p>
+</article>
 <h2>Other current $1M+ leasebacks</h2>
 <p>These homes were offered as $1M+ model leasebacks on the Nov 29&ndash;30, 2026 research check. Specific rent, term, and net-price figures were not published, or are not treated as builder-confirmed here. I will get current terms on request.</p>
 {"".join(other_html)}
@@ -478,14 +497,20 @@ def leasebacks_page() -> None:
 <section class="sand"><div class="wrap">
 <span class="rule"></span>
 <h2>Builder incentives by community</h2>
-<p class="posted">Updated {TODAY_LONG}</p>
+<p class="posted">Updated December 2, 2026</p>
 <article class="lb-card confirmed">
 <p class="tag">Verified</p>
 <h3>Wild Blue at Waterside, Lakewood Ranch</h3>
 <p class="lb-meta">AR Homes Lago model &middot; 263 Crystal Waters Drive</p>
 <p>Pool incentive of $228,000, expires December 31, 2026. This is the same incentive attached to the builder-confirmed leaseback above. Confirm with the sales office that it is still in force before you write an offer.</p>
 </article>
-<p>This section will be updated as other incentives are confirmed. No other community incentives are verified for publication as of {TODAY_LONG}.</p>
+<article class="lb-card confirmed">
+<p class="tag">Verified</p>
+<h3>Esplanade at Wellen Park, Englewood</h3>
+<p class="lb-meta">Taylor Morrison Pallazio II models &middot; 26128 and 26112 Asparano Avenue</p>
+<p>$15,000 toward closing costs for cash buyers, or for buyers who use Taylor Morrison's affiliated lender. This is the same incentive attached to the builder-confirmed leaseback above. Confirm with the sales office that it is still in force before you write an offer.</p>
+</article>
+<p>This section will be updated as other incentives are confirmed. No other community incentives are verified for publication as of December 2, 2026.</p>
 </div></section>
 <section class="dark"><div class="wrap">
 {soft_form("Builder leaseback", "Get the current leaseback list by text or email")}
