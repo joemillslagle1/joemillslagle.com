@@ -21,39 +21,39 @@ AREAS = [
          h1="Sarasota downtown and waterfront", eyebrow="Sarasota County",
          loc="City of Sarasota, Sarasota County",
          lede="Downtown Sarasota sits on Sarasota Bay, with waterfront condominiums, boat access, and a walkable core. I help $1M+ buyers and sellers weigh the building, the dock, the flood zone, and the association before they commit.",
-         meta="Joe Millslagle helps $1M+ buyers and sellers in downtown and waterfront Sarasota. Call or text Joe at (941) 815-3461. Joseph Millslagle LLC, Real Broker LLC. FL Lic. BK3403228.",
+         meta="Joseph Millslagle LLC, Broker Associate, Real Broker LLC. Joe Millslagle helps $1M+ buyers and sellers in downtown and waterfront Sarasota. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
          sources="Sources: City of Sarasota planning history and bayfront context; USF Sarasota Bay Water Atlas historical notes on 1905 Gulfstream seawalls, 1950s US-41 fill and Island Park, Ringling Causeway 1926 / replacement 1959; Sarasota History Alive on Golden Gate Point and the causeway."),
     dict(slug="siesta-key", name="Siesta Key", short="Gulf-front barrier island",
          title="Siesta Key $1M+ Homes", h1="Siesta Key", eyebrow="Sarasota County",
          loc="Sarasota County barrier island",
          lede="Siesta Key is an eight-mile Gulf barrier island with quartz sand beaches and a mix of condominiums and single-family homes. I help $1M+ buyers look past the beach and into flood zone, insurance, and association rules before they fall in love with a property.",
-         meta="Joe Millslagle helps $1M+ buyers and sellers on Siesta Key. Call or text Joe at (941) 815-3461. Joseph Millslagle LLC, Real Broker LLC. FL Lic. BK3403228.",
+         meta="Joseph Millslagle LLC, Broker Associate, Real Broker LLC. Joe Millslagle helps $1M+ buyers and sellers on Siesta Key. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
          sources="Sources: Siesta Key Chamber of Commerce FAQs (eight-mile island, two bridges, 99% quartz sand); Sarasota County Parks Siesta Beach page (address, quartz-crystal sand, 950+ parking spaces, 2016 renovation, lifeguard hours, 2026 U.S. News rankings, 2025 TripAdvisor Travelers' Choice)."),
     dict(slug="longboat-key", name="Longboat Key", short="Town on the Gulf and bay",
          title="Longboat Key $1M+ Homes", h1="Longboat Key",
          eyebrow="Sarasota and Manatee counties",
          loc="Town of Longboat Key, Sarasota and Manatee counties",
          lede="Longboat Key is a ten-mile barrier island town with the Gulf on one side and Sarasota Bay on the other. The town spans two counties, which matters for taxes, schools, and closing details. I help $1M+ buyers sort those details before they commit.",
-         meta="Joe Millslagle helps $1M+ buyers and sellers on Longboat Key in Sarasota and Manatee counties. Call or text Joe at (941) 815-3461. Joseph Millslagle LLC, Real Broker LLC. FL Lic. BK3403228.",
+         meta="Joseph Millslagle LLC, Broker Associate, Real Broker LLC. Joe Millslagle helps $1M+ buyers and sellers on Longboat Key in Sarasota and Manatee counties. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
          sources="Sources: Town of Longboat Key Annual Comprehensive Financial Report, fiscal year ended September 30, 2025 (incorporated November 14, 1955; 10-mile island; 4.75 square miles; estimated 7,445 permanent residents; north Manatee / south Sarasota; Gulf and bay). Town comprehensive-plan facts and figures (coastal vulnerability). Town elections page (two-county voter registration)."),
     dict(slug="lakewood-ranch", name="Lakewood Ranch", short="Master-planned, two counties",
          title="Lakewood Ranch $1M+ Homes", h1="Lakewood Ranch",
          eyebrow="Manatee and Sarasota counties",
          loc="Manatee and Sarasota counties, east of I-75",
          lede="Lakewood Ranch is a large master-planned community east of I-75, with villages in both Manatee and Sarasota counties. I help $1M+ buyers compare the village, the builder, the HOA, and the CDD on the specific property, including new construction and model leasebacks.",
-         meta="Joe Millslagle helps $1M+ buyers and sellers in Lakewood Ranch, including Waterside and new construction. Call or text Joe at (941) 815-3461. Joseph Millslagle LLC, Real Broker LLC. FL Lic. BK3403228.",
+         meta="Joseph Millslagle LLC, Broker Associate, Real Broker LLC. Joe Millslagle helps $1M+ buyers and sellers in Lakewood Ranch, including Waterside and new construction. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
          sources="Sources: lakewoodranch.com About page and FAQ (SMR / Uihlein ownership since early 1900s; community development February 1994; 35,000+ acres; two counties; east of I-75; 80,000+ residents; about 46% open space; 150+ trail miles). Lakewood Ranch Facts and Community Statistics, data as of March 31, 2026. CDD assessments are used in many villages; amounts vary and are not quoted here."),
     dict(slug="lido-st-armands", name="Lido Key and St. Armands", short="Beach, Circle, and the causeway",
          title="Lido Key and St. Armands $1M+ Homes", h1="Lido Key and St. Armands",
          eyebrow="City of Sarasota", loc="City of Sarasota, Sarasota County",
          lede="St. Armands Circle and Lido Key sit just over the Ringling Causeway from downtown Sarasota. You can walk from the Circle to Lido Beach. I help $1M+ buyers look at the building, the beach, and the association in the same conversation.",
-         meta="Joe Millslagle helps $1M+ buyers and sellers on Lido Key and St. Armands. Call or text Joe at (941) 815-3461. Joseph Millslagle LLC, Real Broker LLC. FL Lic. BK3403228.",
+         meta="Joseph Millslagle LLC, Broker Associate, Real Broker LLC. Joe Millslagle helps $1M+ buyers and sellers on Lido Key and St. Armands. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
          sources="Sources: City of Sarasota, St. Armands Circle page (Ringling plan, 1926 bridge, routes). St. Armands Residents Association historical overview (Charles A. St. Amand 1893 homestead; name spelling; Ringling/Burns work; February 7, 1926 opening; National Register January 16, 2001). USF Sarasota Bay Water Atlas (Lido created from Cerol Isles). City of Sarasota North Lido Beach Park; Sarasota County Ted Sperling Park at South Lido Beach."),
     dict(slug="bird-key", name="Bird Key", short="Private island in Sarasota Bay",
          title="Bird Key $1M+ Homes", h1="Bird Key", eyebrow="City of Sarasota",
          loc="City of Sarasota, Sarasota Bay",
          lede="Bird Key is a residential island in Sarasota Bay, just off the Ringling Causeway, with a homeowners association and a yacht club. I help $1M+ buyers read the deed restrictions, the water frontage, and the insurance before they make an offer.",
-         meta="Joe Millslagle helps $1M+ buyers and sellers on Bird Key in Sarasota. Call or text Joe at (941) 815-3461. Joseph Millslagle LLC, Real Broker LLC. FL Lic. BK3403228.",
+         meta="Joseph Millslagle LLC, Broker Associate, Real Broker LLC. Joe Millslagle helps $1M+ buyers and sellers on Bird Key in Sarasota. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
          sources="Sources: Bird Key Homeowners Association, bkha.org history (first home 1917; original about 13 acres; Ringling 1922; Arvida 1959; expansion to about 250 acres; 511 homes; yacht club built 1960, transferred to residents 1967). BKHA Declaration of Restrictions (originally 1959; later revival and amendments). Causeway access: City of Sarasota / Ringling Causeway history."),
     dict(slug="south-tampa-davis-islands", name="South Tampa and Davis Islands",
          short="Bayshore, Hyde Park, and the islands",
@@ -61,13 +61,13 @@ AREAS = [
          h1="South Tampa and Davis Islands", eyebrow="Hillsborough County",
          loc="City of Tampa, Hillsborough County",
          lede="South Tampa and Davis Islands sit on Tampa Bay, close to downtown, with Bayshore Boulevard along the water and a historic island neighborhood at the mouth of the Hillsborough River. I help $1M+ buyers compare the street, the flood zone, and the house before they offer.",
-         meta="Joe Millslagle helps $1M+ buyers and sellers in South Tampa and Davis Islands. Call or text Joe at (941) 815-3461. Joseph Millslagle LLC, Real Broker LLC. FL Lic. BK3403228.",
+         meta="Joseph Millslagle LLC, Broker Associate, Real Broker LLC. Joe Millslagle helps $1M+ buyers and sellers in South Tampa and Davis Islands. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
          sources="Sources: City of Tampa, Davis Islands neighborhood page (D.P. Davis; Little and Big Grassy Key; 1920s fill; Peter O. Knight Airport; yacht club; Tampa General Hospital; Marjorie Park and yacht basin; canal history). City of Tampa Bayshore Boulevard Greenway and Bayshore Linear Park Trail pages (about 4.5 miles, Platt Street to Gandy Boulevard; city description as one of the longest continuous sidewalks in the United States). South Tampa is a region of the City of Tampa, Hillsborough County."),
     dict(slug="snell-isle", name="Snell Isle", short="Waterfront St. Petersburg",
          title="Snell Isle $1M+ Homes", h1="Snell Isle", eyebrow="Pinellas County",
          loc="St. Petersburg, Pinellas County",
          lede="Snell Isle is a waterfront neighborhood in St. Petersburg, near Coffee Pot Bayou and downtown. I help $1M+ buyers weigh the lot, the seawall, and the insurance, then compare it with other Tampa Bay options when that is useful.",
-         meta="Joe Millslagle helps $1M+ buyers and sellers on Snell Isle in St. Petersburg. Call or text Joe at (941) 815-3461. Joseph Millslagle LLC, Real Broker LLC. FL Lic. BK3403228.",
+         meta="Joseph Millslagle LLC, Broker Associate, Real Broker LLC. Joe Millslagle helps $1M+ buyers and sellers on Snell Isle in St. Petersburg. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
          sources="Sources: St. Petersburg Museum of History, C. Perry Snell background; local historical accounts of the mid-1920s Snell Isle development, 1925 sales, fill and seawalls, and the Coffee Pot Bayou crossing. Snell Isle is a neighborhood in St. Petersburg, Pinellas County. No sale-price statistics are used on this page."),
 ]
 
@@ -97,7 +97,7 @@ def head(title: str, description: str, canonical: str, extra: str = "") -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b101a">
-<title>{esc(title)} | Joe Millslagle | Joseph Millslagle LLC, Real Broker LLC</title>
+<title>{esc(title)} | Joseph Millslagle LLC, Broker Associate, Real Broker LLC</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{canonical}">
 <meta property="og:title" content="{esc(title)}">
@@ -132,7 +132,7 @@ def nav(current: str, contact_href: str = "/#contact") -> str:
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="topnav">
 <div class="nav-inner">
-<a class="nav-brand" href="/"><b>Joe Millslagle</b><span>Joseph Millslagle LLC, Real Broker LLC</span></a>
+<a class="nav-brand" href="/"><b>Joe Millslagle</b><span>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</span></a>
 <details class="nav-menu">
 <summary>Menu</summary>
 <nav aria-label="Primary">{links}</nav>
@@ -148,14 +148,14 @@ def footer() -> str:
 <div class="wrap">
 <span class="rule"></span>
 <p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="/#contact">Contact</a></p>
-<p><strong>Joe Millslagle, Broker Associate</strong><br>FL Lic. {LIC}<br>Joseph Millslagle LLC, Real Broker LLC<br>Florida licensed real estate brokerage, License CQ1049632<br>122 West Pine Street, Suite 300, Orlando, FL 32801<br>Call or text: <a href="tel:{TEL}">{PHONE}</a></p>
+<p><strong>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</strong><br>FL Lic. {LIC}<br>Florida licensed real estate brokerage, License CQ1049632<br>122 West Pine Street, Suite 300, Orlando, FL 32801<br>Call or text: <a href="tel:{TEL}">{PHONE}</a></p>
 <p><span class="eho">Equal Housing Opportunity.</span> I follow the Fair Housing Act and treat every client equally, regardless of race, color, religion, sex, disability, familial status or national origin.</p>
 <p>Moving to Upstate South Carolina? <a href="/#upstate">Join our community groups</a>.</p>
 <p>Follow: <a href="https://www.instagram.com/the.strongest.realtor">Instagram</a> &middot; <a href="https://www.tiktok.com/@the_strongest_realtor">TikTok</a> &middot; <a href="https://www.zillow.com/profile/JoeMillslagle">Zillow reviews</a></p>
 </div>
 </footer>
 <nav class="bar" aria-label="Contact Joe">
-<p class="barname">Joe Millslagle &middot; Joseph Millslagle LLC, Real Broker LLC</p>
+<p class="barname">Joseph Millslagle LLC, Broker Associate, Real Broker LLC</p>
 <div class="row">
 <a class="call" href="tel:{TEL}">Call Joe</a>
 <a class="text" href="sms:{TEL}">Text Joe</a>
@@ -175,7 +175,7 @@ def cta() -> str:
 <a class="btn primary" href="tel:{TEL}">Call Joe</a>
 <a class="btn ghost" href="sms:{TEL}">Text Joe</a>
 </div>
-<p class="id">Joe Millslagle, Broker Associate &middot; Joseph Millslagle LLC, Real Broker LLC &middot; FL Lic. {LIC}</p>
+<p class="id">Joseph Millslagle LLC, Broker Associate, Real Broker LLC &middot; FL Lic. {LIC}</p>
 </div>
 </section>
 """
@@ -199,7 +199,7 @@ def soft_form(default_area: str = "", heading: str = "Live $1M+ search coming so
 <label>Phone or email <input type="text" name="contact" autocomplete="tel" required></label>
 <label>Area of interest <select name="area" required>{"".join(options)}</select></label>
 <label>What you are looking for <textarea name="message" placeholder="Timing, waterfront or not, new construction, or anything else I should know."></textarea></label>
-<p class="consent">By sending this, you agree that Joe Millslagle, Broker Associate, Joseph Millslagle LLC, Real Broker LLC, may contact you about $1M+ homes at the phone or email you provide. This form opens a text to Joe at {PHONE}. You can also call.</p>
+<p class="consent">By sending this, you agree that Joseph Millslagle LLC, Broker Associate, Real Broker LLC, may contact you about $1M+ homes at the phone or email you provide. This form opens a text to Joe at {PHONE}. You can also call.</p>
 <div class="form-actions">
 <button class="btn primary" type="submit">Text Joe this request</button>
 <a class="btn ghost" href="tel:{TEL}">Or call Joe</a>
@@ -242,7 +242,7 @@ def patch_home() -> None:
     home_nav = """<a class="skip" href="#main">Skip to content</a>
 <header class="topnav">
 <div class="nav-inner">
-<a class="nav-brand" href="/"><b>Joe Millslagle</b><span>Joseph Millslagle LLC, Real Broker LLC</span></a>
+<a class="nav-brand" href="/"><b>Joe Millslagle</b><span>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</span></a>
 <details class="nav-menu">
 <summary>Menu</summary>
 <nav aria-label="Primary"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="#contact">Contact</a></nav>
@@ -286,8 +286,8 @@ def patch_home() -> None:
     # Footer nav
     if "foot-nav" not in t:
         t = t.replace(
-            '<span class="rule"></span>\n<p><strong>Joe Millslagle, Broker Associate</strong>',
-            '<span class="rule"></span>\n<p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="#contact">Contact</a></p>\n<p><strong>Joe Millslagle, Broker Associate</strong>',
+            '<span class="rule"></span>\n<p><strong>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</strong>',
+            '<span class="rule"></span>\n<p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="#contact">Contact</a></p>\n<p><strong>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</strong>',
         )
     if "listings-form.js" not in t:
         t = t.replace("</body>", '<script src="/js/listings-form.js" defer></script>\n</body>')
@@ -369,10 +369,10 @@ def area_pages() -> None:
             "about": {"@type": "Place", "name": a["name"], "description": a["loc"]},
             "author": {
                 "@type": "RealEstateAgent",
-                "name": "Joe Millslagle",
+                "name": "Joseph Millslagle LLC",
                 "telephone": TEL,
                 "identifier": LIC,
-                "parentOrganization": {"@type": "Organization", "name": "Joseph Millslagle LLC, Real Broker LLC"},
+                "parentOrganization": {"@type": "Organization", "name": "Real Broker LLC"},
             },
         }
         extra = f'<script type="application/ld+json">\n{json.dumps(schema, indent=2)}\n</script>'
@@ -390,7 +390,7 @@ def area_pages() -> None:
 </div></div>
 <section class="light"><div class="article-body">
 {body}
-<p class="id">Joe Millslagle, Broker Associate &middot; Joseph Millslagle LLC, Real Broker LLC &middot; FL Lic. {LIC} &middot; {PHONE}</p>
+<p class="id">Joseph Millslagle LLC, Broker Associate, Real Broker LLC &middot; FL Lic. {LIC} &middot; {PHONE}</p>
 </div></section>
 <section class="dark"><div class="wrap">
 {soft_form(a["name"])}
@@ -433,7 +433,7 @@ def leasebacks_page() -> None:
         "description": "Current $1M+ builder model-home leasebacks in Joe Millslagle's Florida service area. Confirm terms before you rely on them.",
         "url": f"{SITE}/leasebacks/",
         "dateModified": "2026-12-02",
-        "author": {"@type": "RealEstateAgent", "name": "Joe Millslagle", "parentOrganization": {"@type": "Organization", "name": "Joseph Millslagle LLC, Real Broker LLC"}},
+        "author": {"@type": "RealEstateAgent", "name": "Joseph Millslagle LLC", "identifier": LIC, "parentOrganization": {"@type": "Organization", "name": "Real Broker LLC"}},
     }
     extra = f'<script type="application/ld+json">\n{json.dumps(schema, indent=2)}\n</script>'
     html = (
@@ -578,15 +578,17 @@ def blog_pages() -> None:
         "datePublished": TODAY,
         "dateModified": TODAY,
         "author": {
-            "@type": "Person",
-            "name": "Joe Millslagle",
+            "@type": "RealEstateAgent",
+            "name": "Joseph Millslagle LLC",
             "url": SITE + "/",
             "jobTitle": "Broker Associate",
-            "worksFor": {"@type": "Organization", "name": "Joseph Millslagle LLC, Real Broker LLC"},
+            "identifier": LIC,
+            "parentOrganization": {"@type": "Organization", "name": "Real Broker LLC"},
         },
         "publisher": {
             "@type": "Organization",
-            "name": "Joe Millslagle, Joseph Millslagle LLC, Real Broker LLC",
+            "name": "Joseph Millslagle LLC",
+            "parentOrganization": {"@type": "Organization", "name": "Real Broker LLC"},
             "logo": {"@type": "ImageObject", "url": SITE + "/joe.jpg"},
         },
         "image": SITE + "/joe.jpg",
@@ -607,7 +609,7 @@ def blog_pages() -> None:
 <p class="lede">A plain look at how a builder model leaseback works, what the money usually looks like, and what to confirm before you sign.</p>
 </div></div>
 <article class="article"><div class="article-body">
-<p class="posted">Posted {TODAY_LONG} &middot; Joe Millslagle, Broker Associate, Joseph Millslagle LLC, Real Broker LLC &middot; FL Lic. {LIC}</p>
+<p class="posted">Posted {TODAY_LONG} &middot; Joseph Millslagle LLC, Broker Associate, Real Broker LLC &middot; FL Lic. {LIC}</p>
 {post_body}
 </div></article>
 {cta()}
@@ -621,7 +623,7 @@ def blog_pages() -> None:
     index = (
         head(
             "Luxury Real Estate Blog",
-            "Notes for $1M+ buyers and sellers in Sarasota, Lakewood Ranch, Tampa and St. Petersburg, from Joe Millslagle, Broker Associate, Joseph Millslagle LLC, Real Broker LLC.",
+            "Joseph Millslagle LLC, Broker Associate, Real Broker LLC. Notes for $1M+ buyers and sellers in Sarasota, Lakewood Ranch, Tampa and St. Petersburg.",
             f"{SITE}/blog/",
         )
         + "<body>\n"
