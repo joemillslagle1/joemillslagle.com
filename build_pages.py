@@ -125,8 +125,11 @@ def nav(current: str, contact_href: str = "/#contact") -> str:
 
     links = (
         item("/areas/", "Areas", "areas")
+        + item("/siesta-key-luxury-homes/", "Siesta Key", "siesta")
+        + item("/buying-sarasota-from-out-of-state/", "Out of state", "out")
         + item("/leasebacks/", "Leasebacks", "leasebacks")
         + item("/blog/", "Blog", "blog")
+        + item("/reviews/", "Reviews", "reviews")
         + item(contact_href, "Contact", "contact")
     )
     return f"""<a class="skip" href="#main">Skip to content</a>
@@ -147,7 +150,7 @@ def footer() -> str:
     return f"""<footer>
 <div class="wrap">
 <span class="rule"></span>
-<p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="/#contact">Contact</a></p>
+<p class="foot-nav"><a href="/areas/">Areas</a><a href="/siesta-key-luxury-homes/">Siesta Key homes over $1M</a><a href="/buying-sarasota-from-out-of-state/">Buying from out of state</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="/#contact">Contact</a></p>
 <p><strong>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</strong><br>FL Lic. {LIC}<br>Florida licensed real estate brokerage, License CQ1049632<br>122 West Pine Street, Suite 300, Orlando, FL 32801<br>Call or text: <a href="tel:{TEL}">{PHONE}</a></p>
 <p><span class="eho">Equal Housing Opportunity.</span> I follow the Fair Housing Act and treat every client equally, regardless of race, color, religion, sex, disability, familial status or national origin.</p>
 <p>Moving to Upstate South Carolina? <a href="/#upstate">Join our community groups</a>.</p>
@@ -245,9 +248,9 @@ def patch_home() -> None:
 <a class="nav-brand" href="/"><b>Joe Millslagle</b><span>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</span></a>
 <details class="nav-menu">
 <summary>Menu</summary>
-<nav aria-label="Primary"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Primary"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="#contact">Contact</a></nav>
 </details>
-<nav class="nav-links" aria-label="Primary"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="#contact">Contact</a></nav>
+<nav class="nav-links" aria-label="Primary"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="#contact">Contact</a></nav>
 </div>
 </header>
 """
@@ -287,10 +290,15 @@ def patch_home() -> None:
     if "foot-nav" not in t:
         t = t.replace(
             '<span class="rule"></span>\n<p><strong>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</strong>',
-            '<span class="rule"></span>\n<p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="#contact">Contact</a></p>\n<p><strong>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</strong>',
+            '<span class="rule"></span>\n<p class="foot-nav"><a href="/areas/">Areas</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="#contact">Contact</a></p>\n<p><strong>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</strong>',
         )
     if "listings-form.js" not in t:
         t = t.replace("</body>", '<script src="/js/listings-form.js" defer></script>\n</body>')
+    if 'id="reviews"' not in t:
+        needle = '<section id="faq" class="light">'
+        if needle not in t:
+            raise SystemExit("Could not find FAQ section to insert reviews")
+        t = t.replace(needle, home_reviews_section() + needle, 1)
     p.write_text(t, encoding="utf-8")
     print("patched home index.html", p.stat().st_size)
 
@@ -663,6 +671,7 @@ def robots_and_sitemap() -> None:
         "/leasebacks/",
         "/blog/",
         BLOG_PATH,
+        "/reviews/",
     ]
     urls = []
     for path in paths:
@@ -738,6 +747,376 @@ def sources_file() -> None:
     write(ROOT / "sources.md", "\n".join(lines) + "\n")
 
 
+REALTOR_PROFILE = "https://www.realtor.com/realestateagents/5a565e2b1cfdba0010e4e1a2"
+FEATURED = ("seller-sarasota", "mark-baker", "buyer-venice")
+
+
+def tidy_paragraphs(text: str) -> list[str]:
+    """Keep the words. Collapse only obvious runs of whitespace."""
+    paras = []
+    for block in text.strip().split("\n\n"):
+        flattened = " ".join(block.split())
+        if flattened:
+            paras.append(flattened)
+    return paras
+
+
+def public_name(name: str) -> str:
+    if name in {"Buyer", "Seller", "Dana & Perry", "superscaff"}:
+        return name
+    if name == "Mru And Avi Patel":
+        return "Mru and Avi P."
+    parts = name.split()
+    if len(parts) < 2:
+        return name
+    return f"{parts[0]} {parts[-1][0].upper()}."
+
+
+def _review(**kwargs) -> dict:
+    kwargs["paragraphs"] = tidy_paragraphs(kwargs.pop("text"))
+    kwargs["display"] = public_name(kwargs["name"])
+    return kwargs
+
+
+# Realtor.com public profile. The shorter March 30, 2019 Michael Collier
+# recommendation is omitted; the longer note from the same minute is kept.
+REVIEWS = [
+    _review(
+        id="seller-north-port-2023-04",
+        kind="review",
+        name="Seller",
+        role="Seller",
+        location="North Port, FL",
+        date="April 2023",
+        text="We have sold a few homes with Joe & Laura Millslagle and they always make the process a great experience. From the moment we decided to sell they were helpful and there to guide us through each step to get us through a successful closing. They are professional and easy to communicate with. With the ever changing market it was great to have such dedicated professionals on our side. We highly recommend them and look forward to working with them again.",
+    ),
+    _review(
+        id="gail-gartland",
+        kind="review",
+        name="Gail Gartland",
+        role="Buyer",
+        location="Englewood, FL",
+        date="April 2023",
+        text="Joe was wonderful!! He helped me with the purchase of my new home! Going over and above to find me the right home! I would highly recommend him to anyone who is looking to buy or sale a home! Great person!!",
+    ),
+    _review(
+        id="randi-evans",
+        kind="review",
+        name="Randi Evans",
+        role="Buyer",
+        location="Bradenton, FL",
+        date="April 2023",
+        text=(
+            "We are a transitioning military family who have never purchased a home, until now. We left Hawaii and moved to Florida not knowing anything about the area. We are from CA originally and my husband\u2019s job brought us to Sarasota. We were referred to Joe from a military family friend and were so glad we asked them for the referral!  Joe was so warm, kind and accommodating!\n\n"
+            "I came from CA for one weekend and he made time to meet with us and show us numerous homes (new and old) even though he ultimately knew where I wanted to end up! Without ever meeting me or my husband he knew we were going to want to end up exactly where we ended up!  He still took the time to let me see all the homes I wanted to see.    With this being our first home we had a LOT of questions and concerns along the way and Joe never made us feel less then. He was never pushy or forceful he really just felt like a friend of the family who was supporting us along the way!  We could never thank him enough for being with us on this journey, we can\u2019t wait for this new chapter in our lives and what a positive experience we had with him. Joe was always easy to get a hold of, available to explain things we didn\u2019t understand, and willing to speak on our behalf during hard times.  We would choose Joe over and over again and we would refer him to all our friends and family!  He feels like family now, he\u2019s kind of stuck with us!"
+        ),
+    ),
+    _review(
+        id="mru-avi-patel",
+        kind="review",
+        name="Mru And Avi Patel",
+        role="Seller",
+        location="North Port, FL",
+        date="February 2023",
+        text="We had hired Joe & Laura Millslagle after our last agent failed to get our house sold. They got the job done in 3 months and they were always there for our phone calls/text. They are friendly and helpful. We still call them for help - refferals for a/c person etc and they are always willing to help.",
+    ),
+    _review(
+        id="clyde-gifford",
+        kind="review",
+        name="Clyde Gifford",
+        role="Buyer",
+        location="Cleveland, FL",
+        date="February 2023",
+        text=(
+            "trying to buy a home and living in another state is not an easy task, you need a guy like joe...\n\n"
+            "He was our eyes, looking at pictures on the computer just don't cut it.. we tased with joe in length on what we were looking for and he clearly listened... never trying to sway us into a house just to make a sale.\n\n"
+            "we would find homes and it was a quick phone call to joe and he shot out there to look at it before we lost a chance at it... he sent us video, more pictures and gave us his honest opinion on the properties . Joe helped us find our retirement home... what a ride it was!! Couldn't ever thank him enough.\n\n"
+            "Most recently we did the same thing again buying a home for our daughter, buying a home without ever going to look at it, using joe as our eyes and listening to him guide us through yet another sale that couldn't have been any smoother...\n\n"
+            "'\" couldn't have done it all with  out his help\""
+        ),
+    ),
+    _review(
+        id="walter-krehel",
+        kind="review",
+        name="Walter Krehel",
+        role="Buyer",
+        location="Englewood, FL",
+        date="February 2023",
+        text=(
+            "I have had the pleasure of working with Joe for two years now. Joe stuck with me even when I told him I may rent the first year to get an idea of where I wanted to be located. There was no pressure. Joe treated me like family. His expert advice was only a phone call away. What a wonderful experience dealing with an easy going, super friendly, positive realtor who went out of his way to help me. Joe has many professional contacts who made the process go smoothly. When I ran into a problem or two, Joe calmed me down and did some of the leg work for me. I can't tell you how much this meant to me as I'm located a thousand miles form my recently purchased home.\n\n"
+            "I have to tell you that I felt like Joe shared in my excitement as I  picked out the right house, in the right location. I purchased the house weeks ago and Joe is still a text message or phone call away when I need advice or a helping hand. Joe is honest, sincere, and trustworthy. If you want a realtor who goes way beyond his job description, Joe Millslagle is your man."
+        ),
+    ),
+    _review(
+        id="buyer-charlotte",
+        kind="review",
+        name="Buyer",
+        role="Buyer",
+        location="Charlotte County, FL",
+        date="February 2023",
+        text="Joe is one of the best Realtor\u2019s we\u2019ve ever worked with in purchasing a home. Joe went more then the extra mile in our 2 year search for a new home. Especially this year, when we finally sold our home in NJ and HAD to find a home. From Virtual tours, virtual walk throughs, helping us find local services - he did it all! I would definitely recommend Joe for all your Real Estate needs!",
+    ),
+    _review(
+        id="buyer-venice",
+        kind="review",
+        name="Buyer",
+        role="Buyer",
+        location="Venice, FL",
+        date="February 2023",
+        text="We search for quite a while to find the one...we had many criteria and it took very long to find anything that checked each box. Joe was resourceful and knowledgeable in his search and was able to fill all our needs. I would wholeheartedly recommend Joe as your realtor.",
+    ),
+    _review(
+        id="seller-north-port-2023-02",
+        kind="review",
+        name="Seller",
+        role="Seller",
+        location="North Port, FL",
+        date="February 2023",
+        text="Joe was absolutely amazing!  He was always available to answer any questions that we had, and allow us to bounce ideas off of him!  His knowledge of real estate is unparalleled, and I would definitely use The Millslagle Team again to sell a house.  If you\u2019re looking for an honest and professional realtor, this is your guy!  Thanks, Joe, for all of your help!  You were AWESOME!",
+    ),
+    _review(
+        id="seller-sarasota",
+        kind="review",
+        name="Seller",
+        role="Seller",
+        location="Sarasota, FL",
+        date="February 2023",
+        text="Joe and his team went above and beyond to help us sell our house. There was no guesswork as all steps were laid out without any questions. They were super helpful when it came to the small questions as well as the big ones. Highly recommended!",
+    ),
+    _review(
+        id="mark-baker",
+        kind="review",
+        name="Mark Baker",
+        role="Seller",
+        location="Palmetto, FL",
+        date="April 2022",
+        text="I had a great experience working with Joe Millslagle!!  He was very professional and transparent. Always went above and beyond.  Honest and truly caring individual. He was available at all times. As a realtor, he watched the progression of the contract and he brought it to closing without any issues. I will be working with him again in the future. Two thumbs up!! Thanks Joe",
+    ),
+    _review(
+        id="dana-perry",
+        kind="review",
+        name="Dana & Perry",
+        role="Buyer",
+        location="Port Charlotte, FL",
+        date="May 2019",
+        text=(
+            "We started with Joe late last year when he reached out to us while we were on line looking at winter properties. We came down in early January for a week and looked at properties everyday with Joe, He got a profile of what we liked and were looking for. Upon returning he would send us daily up dates and if we saw something we thought had potential, he would would go out and take a look at it for us. As of May 1st we our happy owners of our new winter property in Port Charlotte.\n\n"
+            "Joe did a fantastic job and would highly recommend him. He went the extra mile for us and stayed with us until we found what we wanted.\n\n"
+            "Great Job!"
+        ),
+    ),
+    _review(
+        id="jordan-wong",
+        kind="review",
+        name="Jordan Wong",
+        role="Buyer",
+        location="North Port, FL",
+        date="April 2019",
+        text="As a first time home buyer, I wasn't really sure on how to go forward with anything. I knew Joe was known as a very reliable and established realtor; I've only heard good things. I reached out to him and he got me exactly what I wanted and was extremely well versed. The communication was top notch. If I happened to text him at 11pm, he'd have a reply for me on the spot. I highly recommend Joe!",
+    ),
+    _review(
+        id="superscaff",
+        kind="review",
+        name="superscaff",
+        role="Buyer",
+        location="Sarasota, FL",
+        date="April 2019",
+        text="Joe was great throughout the whole process, without his input it would not have happened .\n\nmany thanks Joe",
+    ),
+    _review(
+        id="joe-niz",
+        kind="recommendation",
+        name="Joe Niz",
+        date="April 2022",
+        sort="2022-04-07T17:03:26",
+        text="Let me just start by saying Joe Millslagle is one of the best realtors in southwest Florida!!! Great with communication and has tons of knowledge to offer super thankful for him helping me sell a home and other investment opportunities he has lead me too!!",
+    ),
+    _review(
+        id="angel-torres",
+        kind="recommendation",
+        name="Angel Torres",
+        date="April 2022",
+        sort="2022-04-06T14:01:31",
+        text="Joe and his team member Maggie were the best thing that has happened in my experience buying my first home. Not many know much about VA loans. They researched and answered every single question I had till the very last moment. An absolute dream team.",
+    ),
+    _review(
+        id="jeff-ducy",
+        kind="recommendation",
+        name="Jeff ducy",
+        date="April 2022",
+        sort="2022-04-06T14:01:36",
+        text=(
+            "Joe was instrumental in finding and purchasing a property in Rotonda West. We were out of state buyers, and when we flew in Joe had a list of properties to show us.\n\n"
+            "Joe had a great attitude and was excellent to work with.\n\n"
+            "Go with Joe and let him make it a great day in Realestate for you!!"
+        ),
+    ),
+    _review(
+        id="wendy-quinn",
+        kind="recommendation",
+        name="Wendy Quinn",
+        date="September 2020",
+        sort="2020-09-05T03:36:20",
+        text=(
+            "Joe & his team went above & beyond for myself & my family, I was in the process of moving from SD to Florida & couldn\u2019t make it down to see the house so he did all tours w/ me , he also went to our new home after purchase & turned off the gas as requested by FPL, also he knew when we would arrive so came back again & turned on our air conditioning for us .. he litterly talked to everyone that I needed him to in order to make the purchase of this house happen .. Joe & his team are beyond incredible!!\n\n"
+            "I will always sell or buy w/ this team!!\n\n"
+            "I thank you Joe & Laura ... your Amazing & we feel blessed to have been able to deal with you!! Seriously Thank you!!\n\n"
+            "Wendy Quinn & family!!"
+        ),
+    ),
+    _review(
+        id="rachel-martinez",
+        kind="recommendation",
+        name="Rachel Martinez",
+        date="July 2020",
+        sort="2020-07-22T12:34:09",
+        text="Joe made my home buying experience a breeze. Always available with answers and requests, easy going, easy to work with and super knowledgeable!! Thank you Joe!!",
+    ),
+    _review(
+        id="michael-collier",
+        kind="recommendation",
+        name="Michael Collier",
+        date="March 2019",
+        sort="2019-03-30T15:35:56",
+        text=(
+            "Joe was brilliant in the purchase of my house,I can honestly say without him it wouldn\u2019t have happened.\n\n"
+            "Great guy ,who couldn\u2019t do enough for me ."
+        ),
+    ),
+]
+
+
+def review_card(item: dict) -> str:
+    paras = "".join(f"<p>{esc(p)}</p>" for p in item["paragraphs"])
+    if item["kind"] == "review":
+        lead = '<p class="stars" aria-label="5 of 5 stars"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>'
+    else:
+        lead = '<p class="tag">Recommendation</p>'
+    meta_bits = []
+    role = item.get("role")
+    if role and role.lower() != item["display"].lower():
+        meta_bits.append(esc(role))
+    if item.get("location"):
+        meta_bits.append(esc(item["location"]))
+    meta_bits.append(esc(item["date"]))
+    meta = " &middot; ".join(meta_bits)
+    return (
+        '<article class="review-card">'
+        f"{lead}<blockquote>{paras}</blockquote>"
+        f'<p class="review-by">{esc(item["display"])}</p>'
+        f'<p class="review-meta">{meta} &middot; <a href="{REALTOR_PROFILE}">Realtor.com</a></p>'
+        "</article>\n"
+    )
+
+
+def home_reviews_section() -> str:
+    by_id = {item["id"]: item for item in REVIEWS}
+    cards = "".join(review_card(by_id[i]) for i in FEATURED)
+    return f"""<section id="reviews" class="sand">
+<div class="wrap">
+<div class="rv"><span class="rule"></span>
+<p class="reviews-kicker">5.0 on Realtor.com, 21 client reviews</p>
+<h2>What clients say</h2>
+</div>
+<div class="rv">
+{cards}<p class="reviews-more"><a class="lk-inline" href="/reviews/">Read all 21 reviews</a></p>
+</div>
+</div>
+</section>
+"""
+
+
+def reviews_page() -> None:
+    reviews = [item for item in REVIEWS if item["kind"] == "review"]
+    recs = sorted(
+        (item for item in REVIEWS if item["kind"] == "recommendation"),
+        key=lambda item: item["sort"],
+        reverse=True,
+    )
+    html = (
+        head(
+            "5.0 on Realtor.com, 21 client reviews",
+            "Joseph Millslagle LLC, Broker Associate, Real Broker LLC. 5.0 on Realtor.com, 21 client reviews. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
+            f"{SITE}/reviews/",
+        )
+        + "<body>\n"
+        + nav("reviews")
+        + f"""<main id="main">
+<div class="page-hero"><div class="wrap">
+<p class="crumb"><a href="/">Home</a> / Reviews</p>
+<p class="eyebrow">Client reviews</p>
+<h1>5.0 on Realtor.com, 21 client reviews</h1>
+<p class="lede">These reviews and recommendations are published on <a href="{REALTOR_PROFILE}">Realtor.com</a>. Star reviews are listed first. Recommendations are listed there without a score.</p>
+</div></div>
+<section class="light"><div class="wrap">
+<div class="review-group">
+<h2>Reviews</h2>
+{"".join(review_card(item) for item in reviews)}</div>
+<div class="review-group">
+<h2>Recommendations</h2>
+<p class="review-note">Realtor.com lists these separately from the star reviews. No star rating is shown for them.</p>
+{"".join(review_card(item) for item in recs)}</div>
+</div></section>
+{cta()}
+</main>
+"""
+        + footer()
+        + "</body>\n</html>\n"
+    )
+    write(ROOT / "reviews" / "index.html", html)
+
+
+def link_reviews_nav() -> None:
+    for path in ROOT.rglob("*.html"):
+        text = path.read_text(encoding="utf-8")
+        if 'href="/reviews/">Reviews</a>' in text:
+            continue
+        updated = text.replace(
+            '<a href="/blog/" aria-current="page">Blog</a><a href="/#contact">',
+            '<a href="/blog/" aria-current="page">Blog</a><a href="/reviews/">Reviews</a><a href="/#contact">',
+        )
+        updated = updated.replace(
+            '<a href="/blog/">Blog</a><a href="/#contact">',
+            '<a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="/#contact">',
+        )
+        updated = updated.replace(
+            '<a href="/blog/">Blog</a><a href="#contact">',
+            '<a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="#contact">',
+        )
+        updated = updated.replace(
+            '<a href="/blog/">Blog</a><a href="https://keoweewaterfronthomes.com/">',
+            '<a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="https://keoweewaterfronthomes.com/">',
+        )
+        if 'href="/reviews/">Reviews</a>' not in updated:
+            raise SystemExit(f"Could not add the Reviews link in {path}")
+        path.write_text(updated, encoding="utf-8")
+        print("linked", path.relative_to(ROOT))
+
+
+def ensure_reviews_sitemap() -> None:
+    path = ROOT / "sitemap.xml"
+    text = path.read_text(encoding="utf-8")
+    if "https://joemillslagle.com/reviews/" in text:
+        return
+    entry = (
+        "  <url>\n"
+        "    <loc>https://joemillslagle.com/reviews/</loc>\n"
+        "    <lastmod>2026-12-02</lastmod>\n"
+        "  </url>\n"
+    )
+    if "</urlset>" not in text:
+        raise SystemExit("sitemap.xml has no urlset")
+    path.write_text(text.replace("</urlset>", entry + "</urlset>"), encoding="utf-8")
+    print("updated sitemap.xml")
+
+
+def apply_client_reviews() -> None:
+    reviews_page()
+    patch_home()
+    link_reviews_nav()
+    ensure_reviews_sitemap()
+
+
 def favicons() -> None:
     from PIL import Image, ImageDraw, ImageFont
 
@@ -804,6 +1183,7 @@ def main() -> None:
     area_pages()
     leasebacks_page()
     blog_pages()
+    reviews_page()
     robots_and_sitemap()
     sources_file()
     print("done")
