@@ -49,3 +49,8 @@ Compiled November 30, 2026. Facts on the public pages are limited to what these 
 - Pool-incentive expiration conflicts noted in the November research memo (an earlier flyer window versus the December 31, 2026 date used here as approved).
 - Garage-count and pool-credit conflicts on the Lago listing were not resolved; those disputed figures are omitted from the public page.
 - Exact school-assignment and insurance-premium figures, which vary by address.
+
+## Home value page and listing alerts (added 2026-12-03)
+- Home value page (/whats-my-sarasota-home-worth/) contains no market statistics, prices or timelines. Its factual statements come from pages already on this site: condominium budget, reserve study, insurance and special-assessment review, dock or slip rules, flood zone, elevation and construction type (area pages); Longboat Key in Sarasota and Manatee counties and Lakewood Ranch spanning both counties (area pages and Longboat Key source); "timing, pricing and preparation" (homepage).
+- The page states that a comparable-sales report is an opinion of value and not an appraisal.
+- Forms post to the joemillslagle-leads relay (Follow Up Boss). Tags: Home valuation, Listing alerts, joemillslagle.com. Existing leaseback form is unchanged.

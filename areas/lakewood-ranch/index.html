@@ -20,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/leadform.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -57,9 +58,9 @@
 <a class="nav-brand" href="/"><b>Joe Millslagle</b><span>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</span></a>
 <details class="nav-menu">
 <summary>Menu</summary>
-<nav aria-label="Primary"><a href="/areas/" aria-current="page">Areas</a><a href="/siesta-key-luxury-homes/">Siesta Key</a><a href="/buying-sarasota-from-out-of-state/">Out of state</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="/#contact">Contact</a></nav>
+<nav aria-label="Primary"><a href="/areas/" aria-current="page">Areas</a><a href="/siesta-key-luxury-homes/">Siesta Key</a><a href="/buying-sarasota-from-out-of-state/">Out of state</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="/whats-my-sarasota-home-worth/">Home value</a><a href="/#contact">Contact</a></nav>
 </details>
-<nav class="nav-links" aria-label="Primary"><a href="/areas/" aria-current="page">Areas</a><a href="/siesta-key-luxury-homes/">Siesta Key</a><a href="/buying-sarasota-from-out-of-state/">Out of state</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="/#contact">Contact</a></nav>
+<nav class="nav-links" aria-label="Primary"><a href="/areas/" aria-current="page">Areas</a><a href="/siesta-key-luxury-homes/">Siesta Key</a><a href="/buying-sarasota-from-out-of-state/">Out of state</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="/whats-my-sarasota-home-worth/">Home value</a><a href="/#contact">Contact</a></nav>
 </div>
 </div>
 <main id="main">
@@ -82,20 +83,29 @@
 <p class="id">Joseph Millslagle LLC, Broker Associate, Real Broker LLC &middot; FL Lic. BK3403228 &middot; (941) 815-3461</p>
 </div></section>
 <section class="dark"><div class="wrap">
-<div class="search-hold" id="listings">
-<h2>Live $1M+ search coming soon</h2>
-<p>A live $1M+ listing search is coming soon. Until then, I can send new listings by text or email. Tell me how to reach you, or just call or text me at (941) 815-3461.</p>
-<form class="soft-form" data-listings-form action="#" method="get">
-<label>Your name <input type="text" name="name" autocomplete="name" required></label>
-<label>Phone or email <input type="text" name="contact" autocomplete="tel" required></label>
-<label>Area of interest <select name="area" required><option value="">Select an area</option><option value="Sarasota">Sarasota</option><option value="Siesta Key">Siesta Key</option><option value="Longboat Key">Longboat Key</option><option value="Lakewood Ranch" selected>Lakewood Ranch</option><option value="Lido Key and St. Armands">Lido Key and St. Armands</option><option value="Bird Key">Bird Key</option><option value="South Tampa and Davis Islands">South Tampa and Davis Islands</option><option value="Snell Isle">Snell Isle</option><option value="Not sure yet">Not sure yet</option><option value="Builder leaseback">Builder leaseback</option></select></label>
-<label>What you are looking for <textarea name="message" placeholder="Timing, waterfront or not, new construction, or anything else I should know."></textarea></label>
-<p class="consent">By sending this, you agree that Joseph Millslagle LLC, Broker Associate, Real Broker LLC, may contact you about $1M+ homes at the phone or email you provide. This form opens a text to Joe at (941) 815-3461. You can also call.</p>
+<div class="search-hold jm-hold" id="listings">
+<h2>Don't hunt $1M+ homes. Let them find you.</h2>
+<p class="jm-lede">Tell me where, how much and when. When a new listing or an off-market opportunity fits, I will text or email it to you. No newsletter filler. Or just call or text me at <span class="nb">(941) 815-3461</span>.</p>
+<form class="soft-form lead-form jm-form" data-jm-form="listings" data-endpoint="https://joemillslagle-leads.netlify.app/.netlify/functions/lead" action="#" method="post" novalidate>
+<label for="jm-name">Your name <input type="text" id="jm-name" name="name" autocomplete="name" placeholder="First and last name" required></label>
+<label for="jm-phone">Mobile phone <input type="tel" id="jm-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(941) 555-0123"></label>
+<label for="jm-email">Email <input type="email" id="jm-email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
+<p class="form-hint">Add a phone, an email, or both.</p>
+<label for="jm-area">Where are you looking? <span class="jm-opt">(optional)</span> <select id="jm-area" name="area"><option value="">Any area</option><option value="Sarasota">Sarasota</option><option value="Siesta Key">Siesta Key</option><option value="Longboat Key">Longboat Key</option><option value="Lakewood Ranch" selected>Lakewood Ranch</option><option value="Lido Key and St. Armands">Lido Key and St. Armands</option><option value="Bird Key">Bird Key</option><option value="South Tampa and Davis Islands">South Tampa and Davis Islands</option><option value="Snell Isle">Snell Isle</option><option value="Not sure yet">Not sure yet</option><option value="Builder leaseback">Builder leaseback</option></select></label>
+<label for="jm-budget">Budget <span class="jm-opt">(optional)</span> <select id="jm-budget" name="budget"><option value="">Select a range</option><option value="$1M to $2M">$1M to $2M</option><option value="$2M to $5M">$2M to $5M</option><option value="$5M and up">$5M and up</option><option value="Not sure yet">Not sure yet</option></select></label>
+<label for="jm-timeline">When do you want to buy? <select id="jm-timeline" name="timeline" required><option value="">Select a timeline</option><option value="As soon as possible">As soon as possible</option><option value="1 to 3 months">1 to 3 months</option><option value="3 to 6 months">3 to 6 months</option><option value="6 to 12 months">6 to 12 months</option><option value="Just looking">Just looking</option></select></label>
+<label for="jm-message">Anything else? <span class="jm-opt">(optional)</span> <textarea id="jm-message" name="message" placeholder="Waterfront, new construction, a view, a must-have."></textarea></label>
+<div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+<label class="check"><input type="checkbox" name="consent" required><span>I agree that Joseph Millslagle LLC, Broker Associate, Real Broker LLC (FL Lic. BK3403228, (941) 815-3461), may contact me by text or email about $1M+ homes at the phone or email I provide. Message and data rates may apply. Reply STOP to opt out of texts. Consent is not a condition of buying or selling.</span></label>
+<p class="form-status" role="status" aria-live="polite" hidden></p>
 <div class="form-actions">
-<button class="btn primary" type="submit">Text Joe this request</button>
+<button class="btn primary" type="submit">Send me matching homes</button>
 <a class="btn ghost" href="tel:+19418153461">Or call Joe</a>
 </div>
+<p class="form-fallback" hidden>That did not go through. <a href="sms:+19418153461">Text Joe at (941) 815-3461</a> and I will send it right away.</p>
 </form>
+<p class="jm-next">Thinking of selling too? <a href="/whats-my-sarasota-home-worth/">Get a personal comp report</a>.</p>
+<p class="jm-cross">Selling instead? <a href="/whats-my-sarasota-home-worth/">What is my home worth?</a></p>
 <noscript><p>Text Joe at (941) 815-3461 with your name, how to reach you, and the area you want. You can also call.</p></noscript>
 </div>
 
@@ -122,7 +132,7 @@
 <footer>
 <div class="wrap">
 <span class="rule"></span>
-<p class="foot-nav"><a href="/areas/">Areas</a><a href="/siesta-key-luxury-homes/">Siesta Key homes over $1M</a><a href="/buying-sarasota-from-out-of-state/">Buying from out of state</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="/#contact">Contact</a></p>
+<p class="foot-nav"><a href="/areas/">Areas</a><a href="/siesta-key-luxury-homes/">Siesta Key homes over $1M</a><a href="/buying-sarasota-from-out-of-state/">Buying from out of state</a><a href="/leasebacks/">Leasebacks</a><a href="/blog/">Blog</a><a href="/reviews/">Reviews</a><a href="https://keoweewaterfronthomes.com/">Lake Keowee, SC homes</a><a href="/whats-my-sarasota-home-worth/">Home value</a><a href="/#contact">Contact</a></p>
 <p><strong>Joseph Millslagle LLC, Broker Associate, Real Broker LLC</strong><br>FL Lic. BK3403228<br>Florida licensed real estate brokerage, License CQ1049632<br>122 West Pine Street, Suite 300, Orlando, FL 32801<br>Call or text: <a href="tel:+19418153461">(941) 815-3461</a></p>
 <p><span class="eho">Equal Housing Opportunity.</span> I follow the Fair Housing Act and treat every client equally, regardless of race, color, religion, sex, disability, familial status or national origin.</p>
 <p>Moving to Upstate South Carolina? <a href="/#upstate">Join our community groups</a>.</p>
@@ -137,5 +147,6 @@
 </div>
 </nav>
 <script src="/js/listings-form.js" defer></script>
+<script src="/js/jm-leadform.js" defer></script>
 </body>
 </html>

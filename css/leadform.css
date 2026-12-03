@@ -1,0 +1,41 @@
+/* joemillslagle.com lead capture (listing alerts + home valuation). Builds on site.css .search-hold / .soft-form / .lead-form. */
+.jm-form select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,#c2a15f 50%),linear-gradient(135deg,#c2a15f 50%,transparent 50%);background-position:calc(100% - 20px) 54%,calc(100% - 14px) 54%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:38px;min-height:48px}
+.jm-form select option{color:#141b27;background:#fff}
+.jm-form input,.jm-form select,.jm-form textarea{min-height:48px}
+.jm-form textarea{min-height:84px}
+.jm-form .jm-opt{text-transform:none;letter-spacing:normal;color:#9aa6b8;font-weight:400}
+.jm-form .form-hint{margin-top:-8px}
+.jm-form .btn{min-height:56px}
+.jm-hold h2{font-size:clamp(30px,8.4vw,40px);line-height:1.08}
+.jm-hold .jm-lede{font-size:17px}
+.jm-hold .jm-cross{margin:18px 0 0;font-size:15px;color:#cfd7e3}
+.jm-hold .jm-cross a{color:var(--gold-lt);text-underline-offset:3px}
+.jm-next{display:none;margin:4px 0 0;font-size:16px;color:#e6ebf2}
+.jm-next a{color:var(--gold-lt);text-underline-offset:3px;font-weight:600}
+.jm-form.done ~ .jm-next{display:block}
+.jm-form.done ~ .jm-cross{display:none}
+.jm-form .form-status{font-size:16px;line-height:1.55}
+.lead-form.done .jm-form-note{display:none}
+.jm-form-note{font-size:13px;line-height:1.5;color:#9aa6b8;margin:0}
+/* home-value page + home band */
+.jm-sell{background:var(--ivory);padding:44px 0}
+.jm-sell .frame-card{background:var(--navy);color:#e6ebf2;border:1px solid var(--line);border-top:2px solid var(--gold);padding:34px 24px 30px;text-align:left}
+.jm-sell h2{color:#fff;font-size:clamp(30px,8.4vw,38px);line-height:1.08;margin:0 0 12px}
+.jm-sell p{color:#cfd7e3}
+.jm-sell .btns{margin-top:22px}
+.jm-sell .btn.primary{flex:1 1 100%}
+.article-body .jm-val-list{list-style:none;margin:0 0 22px;padding:0}
+.jm-val-list li{padding:14px 0 14px 18px;border-top:1px solid rgba(20,27,39,.12);position:relative;font-size:17px;line-height:1.6;color:#2b3442}
+.jm-val-list li:last-child{border-bottom:1px solid rgba(20,27,39,.12)}
+.jm-val-list li::before{content:"";position:absolute;left:0;top:25px;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.jm-val-list strong{color:var(--ink)}
+.jm-answer{border-left:2px solid var(--gold);background:#fff;padding:20px 20px 6px;margin:0 0 30px;box-shadow:0 14px 36px -22px rgba(20,27,39,.35)}
+.jm-answer .lab{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk);font-weight:600;margin:0 0 8px}
+.article-body .jm-areas{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 24px;padding:0;list-style:none}
+.article-body .jm-areas li{font-size:15px;line-height:1.4}
+.jm-areas a{font-size:15px;color:var(--gold-dk);text-underline-offset:3px}
+.jm-fine{font-size:14px;color:var(--muted);line-height:1.6}
+
+.light ol.steps li,.light ol.steps li strong{color:#2b3442}
+.light ol.steps li strong{color:var(--ink)}
+.nb{white-space:nowrap}
