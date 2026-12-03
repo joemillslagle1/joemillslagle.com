@@ -198,10 +198,11 @@ h2{font-size:42px}
 .form-actions .btn{flex:1 1 160px}
 
 /* blog index */
-.post-card{display:block;background:#fff;border:1px solid rgba(20,27,39,.09);border-top:2px solid var(--gold);padding:28px 24px 20px;text-decoration:none;color:var(--ink);box-shadow:0 14px 36px -22px rgba(20,27,39,.35)}
+.post-card{display:block;background:#fff;border:1px solid rgba(20,27,39,.09);border-top:2px solid var(--gold);padding:28px 24px 20px;margin:0 0 16px;text-decoration:none;color:var(--ink);box-shadow:0 14px 36px -22px rgba(20,27,39,.35)}
 .post-card:hover{border-color:var(--gold)}
 .post-card h2{font-size:28px;margin:0 0 10px}
 .post-card p{margin:0;color:#2b3442}
+.post-card .posted{margin:0 0 8px}
 
 /* footer extras */
 .foot-nav{margin:0 0 20px}
