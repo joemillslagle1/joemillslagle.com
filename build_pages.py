@@ -294,11 +294,18 @@ def patch_home() -> None:
         )
     if "listings-form.js" not in t:
         t = t.replace("</body>", '<script src="/js/listings-form.js" defer></script>\n</body>')
+    reviews_html = home_reviews_section()
+    faq = '<section id="faq" class="light">'
     if 'id="reviews"' not in t:
-        needle = '<section id="faq" class="light">'
-        if needle not in t:
+        if faq not in t:
             raise SystemExit("Could not find FAQ section to insert reviews")
-        t = t.replace(needle, home_reviews_section() + needle, 1)
+        t = t.replace(faq, reviews_html + faq, 1)
+    else:
+        start = t.find('<section id="reviews"')
+        end = t.find(faq, start)
+        if start == -1 or end == -1:
+            raise SystemExit("Could not replace the homepage reviews section")
+        t = t[:start] + reviews_html + t[end:]
     p.write_text(t, encoding="utf-8")
     print("patched home index.html", p.stat().st_size)
 
@@ -837,12 +844,20 @@ def public_name(name: str) -> str:
 
 def _review(**kwargs) -> dict:
     kwargs["paragraphs"] = tidy_paragraphs(kwargs.pop("text"))
-    kwargs["display"] = public_name(kwargs["name"])
+    kwargs["display"] = kwargs.get("display") or public_name(kwargs["name"])
     return kwargs
 
 
-# Realtor.com public profile. The shorter March 30, 2019 Michael Collier
-# recommendation is omitted; the longer note from the same minute is kept.
+# Realtor.com public profile: 5.0 with 21 reviews. The shorter March 30, 2019
+# Michael Collier recommendation is omitted; the longer note from the same
+# minute is kept. The headline stays "21 reviews" for Realtor.com and does
+# not add the Facebook notes into that count.
+REVIEW_HEADLINE = "5.0 on Realtor.com, 21 reviews, plus Facebook recommendations"
+REVIEW_DESCRIPTION = (
+    "Joseph Millslagle LLC, Broker Associate, Real Broker LLC. "
+    "5.0 on Realtor.com, 21 reviews, plus Facebook recommendations. "
+    "Call or text Joe at (941) 815-3461. FL Lic. BK3403228."
+)
 REVIEWS = [
     _review(
         id="seller-north-port-2023-04",
@@ -1046,6 +1061,45 @@ REVIEWS = [
             "Great guy ,who couldn\u2019t do enough for me ."
         ),
     ),
+    # Facebook recommendations Joe approved for this site. Other Facebook
+    # recommendations name different agents, or have no recommendation text,
+    # and are not published here.
+    _review(
+        id="fb-amy-keller",
+        kind="facebook",
+        name="Amy Keller",
+        display="Amy Keller",
+        date="July 22, 2022",
+        sort="2022-07-22",
+        text="Joe and Laura were so easy to work with, extremely professional, and were with us start to finish! 5 Stars all the way! Would highly recommend as we can't thank them enough.",
+    ),
+    _review(
+        id="fb-megan-morabito",
+        kind="facebook",
+        name="Megan Morabito",
+        display="Megan Morabito",
+        date="May 6, 2022",
+        sort="2022-05-06",
+        text="I wish I could give 50 stars, 5 is not nearly enough!! Laura and Joe are so helpful, supportive, kind and thorough. As first time home buyers, this process was so smooth and we are so unbelievably grateful for this experience!",
+    ),
+    _review(
+        id="fb-clayton-desantis",
+        kind="facebook",
+        name="Clayton DeSantis",
+        display="Clayton DeSantis",
+        date="March 22, 2019",
+        sort="2019-03-22",
+        text="Answers call quickly, diligent in his search for a home for you. Very helpful with finance questions!",
+    ),
+    _review(
+        id="fb-jordan-wong",
+        kind="facebook",
+        name="Jordan Wong",
+        display="Jordan Wong",
+        date="March 21, 2019",
+        sort="2019-03-21",
+        text="I was a first time home buyer and Joe made everything very simple. Nothing was unclear and he was always there to answer questions and help out no matter what time in the day. I've heard multiple stories about the home buying process being very stressful- I had none of that with Joe's help and guidance. I highly recommend that everyone who needs assistance in buying/selling real estate to reach out to Joe!",
+    ),
 ]
 
 
@@ -1053,8 +1107,13 @@ def review_card(item: dict) -> str:
     paras = "".join(f"<p>{esc(p)}</p>" for p in item["paragraphs"])
     if item["kind"] == "review":
         lead = '<p class="stars" aria-label="5 of 5 stars"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>'
+        source = f'<a href="{REALTOR_PROFILE}">Realtor.com</a>'
+    elif item["kind"] == "facebook":
+        lead = '<p class="tag">Facebook recommendation</p>'
+        source = "Facebook recommendation"
     else:
         lead = '<p class="tag">Recommendation</p>'
+        source = f'<a href="{REALTOR_PROFILE}">Realtor.com</a>'
     meta_bits = []
     role = item.get("role")
     if role and role.lower() != item["display"].lower():
@@ -1067,7 +1126,7 @@ def review_card(item: dict) -> str:
         '<article class="review-card">'
         f"{lead}<blockquote>{paras}</blockquote>"
         f'<p class="review-by">{esc(item["display"])}</p>'
-        f'<p class="review-meta">{meta} &middot; <a href="{REALTOR_PROFILE}">Realtor.com</a></p>'
+        f'<p class="review-meta">{meta} &middot; {source}</p>'
         "</article>\n"
     )
 
@@ -1078,11 +1137,11 @@ def home_reviews_section() -> str:
     return f"""<section id="reviews" class="sand">
 <div class="wrap">
 <div class="rv"><span class="rule"></span>
-<p class="reviews-kicker">5.0 on Realtor.com, 21 client reviews</p>
+<p class="reviews-kicker">{REVIEW_HEADLINE}</p>
 <h2>What clients say</h2>
 </div>
 <div class="rv">
-{cards}<p class="reviews-more"><a class="lk-inline" href="/reviews/">Read all 21 reviews</a></p>
+{cards}<p class="reviews-more"><a class="lk-inline" href="/reviews/">Read the reviews and Facebook recommendations</a></p>
 </div>
 </div>
 </section>
@@ -1096,10 +1155,15 @@ def reviews_page() -> None:
         key=lambda item: item["sort"],
         reverse=True,
     )
+    facebook = sorted(
+        (item for item in REVIEWS if item["kind"] == "facebook"),
+        key=lambda item: item["sort"],
+        reverse=True,
+    )
     html = (
         head(
-            "5.0 on Realtor.com, 21 client reviews",
-            "Joseph Millslagle LLC, Broker Associate, Real Broker LLC. 5.0 on Realtor.com, 21 client reviews. Call or text Joe at (941) 815-3461. FL Lic. BK3403228.",
+            REVIEW_HEADLINE,
+            REVIEW_DESCRIPTION,
             f"{SITE}/reviews/",
         )
         + "<body>\n"
@@ -1108,8 +1172,8 @@ def reviews_page() -> None:
 <div class="page-hero"><div class="wrap">
 <p class="crumb"><a href="/">Home</a> / Reviews</p>
 <p class="eyebrow">Client reviews</p>
-<h1>5.0 on Realtor.com, 21 client reviews</h1>
-<p class="lede">These reviews and recommendations are published on <a href="{REALTOR_PROFILE}">Realtor.com</a>. Star reviews are listed first. Recommendations are listed there without a score.</p>
+<h1>{REVIEW_HEADLINE}</h1>
+<p class="lede">Realtor.com star reviews are listed first. Realtor.com recommendations are listed there without a score. Facebook recommendations follow, also without a score.</p>
 </div></div>
 <section class="light"><div class="wrap">
 <div class="review-group">
@@ -1119,6 +1183,10 @@ def reviews_page() -> None:
 <h2>Recommendations</h2>
 <p class="review-note">Realtor.com lists these separately from the star reviews. No star rating is shown for them.</p>
 {"".join(review_card(item) for item in recs)}</div>
+<div class="review-group">
+<h2>Facebook recommendations</h2>
+<p class="review-note">These recommendations are from Facebook. No star rating is shown for them.</p>
+{"".join(review_card(item) for item in facebook)}</div>
 </div></section>
 {cta()}
 </main>
