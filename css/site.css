@@ -212,3 +212,23 @@ button.btn{cursor:pointer;border:0;font-family:var(--sans)}
 button.btn.primary{border:0}
 
 .lk-inline{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--gold);padding-bottom:3px}
+
+/* client reviews */
+.reviews-kicker{margin:0 0 10px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk);font-weight:600;line-height:1.45}
+.reviews-more{margin:22px 0 0}
+.review-note{font-size:15.5px;color:var(--muted);margin:0 0 18px;line-height:1.55}
+.review-group + .review-group{margin-top:36px}
+.review-card{background:#fff;border:1px solid rgba(20,27,39,.09);border-top:2px solid var(--gold);padding:26px 24px 20px;margin:0 0 16px;box-shadow:0 14px 36px -22px rgba(20,27,39,.35)}
+.review-card .stars{margin:0 0 14px;color:var(--gold-dk);letter-spacing:.2em;font-size:13px;line-height:1}
+.review-card .tag{margin:0 0 14px}
+.review-card blockquote{margin:0 0 16px;padding:0}
+.review-card blockquote p{margin:0 0 12px;font-size:17px;line-height:1.7;color:#2b3442}
+.review-card blockquote p:last-child{margin-bottom:0}
+.review-by{font-family:var(--serif);font-size:22px;line-height:1.2;margin:0 0 6px;color:var(--ink)}
+.review-meta{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0;line-height:1.5}
+.review-meta a{color:var(--gold-dk);text-underline-offset:3px}
+.page-hero .lede a{color:var(--gold-lt);text-underline-offset:3px}
+@media (max-width:759px){
+.review-card{padding:22px 18px 18px}
+.review-by{font-size:20px}
+}
