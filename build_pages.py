@@ -353,6 +353,18 @@ def area_index() -> None:
 def area_pages() -> None:
     for a in AREAS:
         body = (SNIPPETS / "areas" / f"{a['slug']}.html").read_text(encoding="utf-8")
+        if a["slug"] == "lakewood-ranch":
+            old_lb = (
+                'If a leaseback might fit your timing, I keep a current list on my '
+                '<a href="/leasebacks/">luxury builder leasebacks</a> page.'
+            )
+            new_lb = (
+                old_lb
+                + ' The <a href="/blog/ar-homes-lago-wild-blue-model-leaseback/">'
+                "AR Homes Lago model in Wild Blue at Waterside</a> is one of the published offers."
+            )
+            if old_lb in body and "ar-homes-lago-wild-blue-model-leaseback" not in body:
+                body = body.replace(old_lb, new_lb)
         others = "".join(
             f'<a class="area-card" href="/areas/{b["slug"]}/"><span class="loc">{esc(b["loc"])}</span>'
             f'<h3>{esc(b["name"])}</h3><p>{esc(b["short"])}</p></a>'
@@ -432,7 +444,7 @@ def leasebacks_page() -> None:
         "name": "Luxury builder leasebacks",
         "description": "Current $1M+ builder model-home leasebacks in Joe Millslagle's Florida service area. Confirm terms before you rely on them.",
         "url": f"{SITE}/leasebacks/",
-        "dateModified": "2026-12-02",
+        "dateModified": "2026-12-03",
         "author": {"@type": "RealEstateAgent", "name": "Joseph Millslagle LLC", "identifier": LIC, "parentOrganization": {"@type": "Organization", "name": "Real Broker LLC"}},
     }
     extra = f'<script type="application/ld+json">\n{json.dumps(schema, indent=2)}\n</script>'
@@ -449,13 +461,13 @@ def leasebacks_page() -> None:
 <!-- Sources: /workspace/fl-leasebacks/leasebacks-2026-11-29.md. Lago terms: Nov 30, 2026 approved brief. Wellen Park Pallazio II terms: Blaise Devera, TM Community Sales Manager, email Dec 2, 2026. Skye Ranch Lavello (10606 Eclipse) and Pallazio II (10594 Eclipse) terms: Jan Silverman, TM Community Sales Manager, email Dec 2, 2026, and Model Home Leasebacks ESP Skye 11.09.2026. Other current opportunities without builder-confirmed figures are named only. Builder photographs are not used on this page. -->
 <div class="page-hero"><div class="wrap">
 <p class="crumb"><a href="/">Home</a> / Leasebacks</p>
-<p class="eyebrow">Updated December 2, 2026</p>
+<p class="eyebrow">Updated December 3, 2026</p>
 <h1>Luxury builder leasebacks</h1>
 <p class="lede">You buy a builder's model home. The builder leases it back for a set period and keeps using it as the model. When the lease ends, you move in, or you sell or rent it, subject to the association rules. This page is only for $1M+ homes in my Florida service area.</p>
 </div></div>
 <section class="light"><div class="wrap">
-<p>Sales offices can change availability and terms quickly. Confirm every figure with me and with the listing or sales office before you write an offer or send it to a buyer. Read a plain explanation of how these deals work in <a href="{BLOG_PATH}">How builder model leasebacks work for Sarasota luxury buyers</a>.</p>
-<article class="lb-card confirmed">
+<p>Sales offices can change availability and terms quickly. Confirm every figure with me and with the listing or sales office before you write an offer or send it to a buyer. Read a plain explanation of how these deals work in <a href="{BLOG_PATH}">How builder model leasebacks work for Sarasota luxury buyers</a>. Each confirmed offer below links to a short article.</p>
+<article class="lb-card confirmed" id="ar-homes-lago">
 <p class="tag">Builder-confirmed</p>
 <h3>AR Homes Lago model at Wild Blue</h3>
 <p class="lb-meta">Wild Blue at Waterside, Lakewood Ranch &middot; Sarasota County<br>263 Crystal Waters Drive, Sarasota, FL 34240</p>
@@ -466,6 +478,7 @@ def leasebacks_page() -> None:
 <dd>$228,000, expires December 31, 2026</dd>
 </dl>
 <p>These are the builder-confirmed terms I am publishing as of {TODAY_LONG}. I will re-confirm they are still in force before you rely on them in an offer. Furnishings, HOA, CDD, and how the net price is calculated should be reviewed in the contract and lease, not from this summary alone.</p>
+<p><a href="/blog/ar-homes-lago-wild-blue-model-leaseback/">Read the article: AR Homes Lago Model Leaseback: Wild Blue at Waterside, Lakewood Ranch</a></p>
 </article>
 <article class="lb-card confirmed" id="esplanade-wellen-park">
 <p class="tag">Builder-confirmed</p>
@@ -487,6 +500,7 @@ def leasebacks_page() -> None:
 </dl>
 <p>These are the builder-confirmed terms I am publishing as of December 2, 2026. I will re-confirm they are still in force before you rely on them in an offer. HOA, CDD, insurance, taxes, and the lease itself should be reviewed in the contract, not from this summary alone.</p>
 <p>This is not my listing. Terms are set by the builder and subject to change; verify with Taylor Morrison. Call or text Joe at <a href="tel:+19418153461">(941) 815-3461</a>.</p>
+<p><a href="/blog/wellen-park-pallazio-ii-model-home-leaseback/">Read the article: Wellen Park Pallazio II Model Home Leaseback: Esplanade at Wellen Park, Sarasota</a></p>
 </article>
 <article class="lb-card confirmed" id="skye-ranch-lavello">
 <p class="tag">Builder-confirmed</p>
@@ -506,6 +520,7 @@ def leasebacks_page() -> None:
 </dl>
 <p>These are the builder-confirmed terms I am publishing as of December 2, 2026. I will re-confirm they are still in force before you rely on them in an offer. HOA, CDD, insurance, taxes, and the lease itself should be reviewed in the contract, not from this summary alone.</p>
 <p>This is not my listing. Terms are set by the builder and subject to change; verify with Taylor Morrison. Call or text Joe at <a href="tel:+19418153461">(941) 815-3461</a>.</p>
+<p><a href="/blog/skye-ranch-lavello-model-home-leaseback/">Read the article: Skye Ranch Lavello Model Home Leaseback: Esplanade at Skye Ranch, Sarasota</a></p>
 </article>
 <article class="lb-card confirmed" id="skye-ranch-pallazio-ii">
 <p class="tag">Builder-confirmed</p>
@@ -525,6 +540,7 @@ def leasebacks_page() -> None:
 </dl>
 <p>These are the builder-confirmed terms I am publishing as of December 2, 2026. I will re-confirm they are still in force before you rely on them in an offer. HOA, CDD, insurance, taxes, and the lease itself should be reviewed in the contract, not from this summary alone.</p>
 <p>This is not my listing. Terms are set by the builder and subject to change; verify with Taylor Morrison. Call or text Joe at <a href="tel:+19418153461">(941) 815-3461</a>.</p>
+<p><a href="/blog/skye-ranch-pallazio-ii-model-home-leaseback/">Read the article: Skye Ranch Pallazio II Model Home Leaseback: Esplanade at Skye Ranch, Sarasota</a></p>
 </article>
 <h2>Other current $1M+ leasebacks</h2>
 <p>These homes were offered as $1M+ model leasebacks on the Nov 29&ndash;30, 2026 research check. Specific rent, term, and net-price figures were not published, or are not treated as builder-confirmed here. I will get current terms on request.</p>
@@ -569,6 +585,27 @@ def leasebacks_page() -> None:
 
 def blog_pages() -> None:
     post_body = (SNIPPETS / "blog-post.html").read_text(encoding="utf-8")
+    stale = (
+        "The only $1M+ leaseback I am treating as builder-confirmed on this site today is the "
+        "AR Homes Lago model at Wild Blue in Lakewood Ranch. The published terms, as of this writing, "
+        "include a 24-month leaseback valued at $352,800 and a pool incentive of $228,000, with the "
+        "incentive set to expire December 31, 2026. Other $1M+ models in the area have been offered "
+        "with a leaseback, but the rent and term were not published. Those are listed on my "
+        '<a href="/leasebacks/">luxury builder leasebacks</a> page as terms confirmed on request. '
+        "I will confirm the current numbers with the sales office before you rely on them."
+    )
+    current = (
+        'Builder-confirmed $1M+ leasebacks are listed on my <a href="/leasebacks/">luxury builder leasebacks</a> '
+        'page, with a short article on each published offer. The <a href="/blog/ar-homes-lago-wild-blue-model-leaseback/">'
+        "AR Homes Lago model at Wild Blue in Lakewood Ranch</a> includes a 24-month leaseback valued at $352,800 "
+        "and a pool incentive of $228,000, with the incentive set to expire December 31, 2026. Taylor Morrison's "
+        'published offers are the <a href="/blog/wellen-park-pallazio-ii-model-home-leaseback/">Pallazio II models at '
+        'Esplanade at Wellen Park</a> and the <a href="/blog/skye-ranch-lavello-model-home-leaseback/">Lavello</a> and '
+        '<a href="/blog/skye-ranch-pallazio-ii-model-home-leaseback/">Pallazio II</a> models at Esplanade at Skye Ranch. '
+        "Other $1M+ models in the area have been offered with a leaseback, but the rent and term are not published here. "
+        "I will confirm the current numbers with the sales office before you rely on them."
+    )
+    post_body = post_body.replace(stale, current)
     canonical = SITE + BLOG_PATH
     article_schema = {
         "@context": "https://schema.org",
@@ -636,10 +673,30 @@ def blog_pages() -> None:
 <p class="lede">Short, practical writing for buyers and sellers of $1M+ homes in my Florida service area. I will tell you what I can confirm, and I will say so when I cannot.</p>
 </div></div>
 <section class="light"><div class="wrap">
+<a class="post-card" href="/blog/wellen-park-pallazio-ii-model-home-leaseback/">
+<p class="posted">December 3, 2026</p>
+<h2>Wellen Park Pallazio II Model Home Leaseback: Esplanade at Wellen Park, Sarasota</h2>
+<p>Two Taylor Morrison Pallazio II models at Esplanade at Wellen Park are offered with a builder leaseback that pays 8% a year, in the Venice and Englewood area of Sarasota County.</p>
+</a>
+<a class="post-card" href="/blog/skye-ranch-lavello-model-home-leaseback/">
+<p class="posted">December 3, 2026</p>
+<h2>Skye Ranch Lavello Model Home Leaseback: Esplanade at Skye Ranch, Sarasota</h2>
+<p>The Taylor Morrison Lavello at 10606 Eclipse Street, Esplanade at Skye Ranch, is offered with an 8% a year builder leaseback. The Lavello is the builder's new name for the Lazio II.</p>
+</a>
+<a class="post-card" href="/blog/skye-ranch-pallazio-ii-model-home-leaseback/">
+<p class="posted">December 3, 2026</p>
+<h2>Skye Ranch Pallazio II Model Home Leaseback: Esplanade at Skye Ranch, Sarasota</h2>
+<p>The Taylor Morrison Pallazio II at 10594 Eclipse Street, Esplanade at Skye Ranch, is offered with an 8% a year builder leaseback on a Sarasota new-construction model.</p>
+</a>
+<a class="post-card" href="/blog/ar-homes-lago-wild-blue-model-leaseback/">
+<p class="posted">December 3, 2026</p>
+<h2>AR Homes Lago Model Leaseback: Wild Blue at Waterside, Lakewood Ranch</h2>
+<p>The AR Homes Lago model in Wild Blue at Waterside is offered with a 24-month builder leaseback valued at $352,800, plus a pool incentive through December 31, 2026.</p>
+</a>
 <a class="post-card" href="{BLOG_PATH}">
 <p class="posted">{TODAY_LONG}</p>
 <h2>{esc(BLOG_TITLE)}</h2>
-<p>How a builder model leaseback works, how the money is usually structured, and what to confirm before you write an offer, with the one $1M+ leaseback I am treating as builder-confirmed today.</p>
+<p>How a builder model leaseback works, how the money is usually structured, and what to confirm before you write an offer.</p>
 </a>
 </div></section>
 {cta()}
@@ -663,6 +720,12 @@ def robots_and_sitemap() -> None:
         "/leasebacks/",
         "/blog/",
         BLOG_PATH,
+        "/blog/wellen-park-pallazio-ii-model-home-leaseback/",
+        "/blog/skye-ranch-lavello-model-home-leaseback/",
+        "/blog/skye-ranch-pallazio-ii-model-home-leaseback/",
+        "/blog/ar-homes-lago-wild-blue-model-leaseback/",
+        "/siesta-key-luxury-homes/",
+        "/buying-sarasota-from-out-of-state/",
     ]
     urls = []
     for path in paths:
