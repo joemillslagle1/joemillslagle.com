@@ -232,3 +232,15 @@ button.btn.primary{border:0}
 .review-card{padding:22px 18px 18px}
 .review-by{font-size:20px}
 }
+
+/* lead form (leasebacks list sign-up -> relay -> Follow Up Boss) */
+.lead-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.lead-form .form-hint{font-size:13px;color:#9aa6b8;margin:-6px 0 0}
+.lead-form label.check{display:flex;gap:12px;align-items:flex-start;text-transform:none;letter-spacing:normal;font-size:13px;line-height:1.5;color:#b9c3d3;font-weight:400}
+.lead-form label.check input{width:24px;height:24px;min-width:24px;margin:2px 0 0;accent-color:#c2a15f}
+.lead-form .form-status{margin:0;padding:12px 14px;border-left:3px solid var(--gold);background:rgba(194,161,95,.1);color:#fff;font-size:15px}
+.lead-form .form-status.err{border-color:#e08a7a}
+.lead-form .form-fallback{margin:0;font-size:15px}
+.lead-form .form-fallback a{color:var(--gold-lt)}
+.lead-form button[disabled]{opacity:.6;cursor:progress}
+.lead-form.done .form-actions,.lead-form.done label,.lead-form.done .form-hint{display:none}

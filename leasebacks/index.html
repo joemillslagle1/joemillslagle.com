@@ -187,17 +187,22 @@
 <section class="dark"><div class="wrap">
 <div class="search-hold" id="listings">
 <h2>Get the current leaseback list by text or email</h2>
-<p>A live $1M+ listing search is coming soon. Until then, I can send new listings by text or email. Tell me how to reach you, or just call or text me at (941) 815-3461.</p>
-<form class="soft-form" data-listings-form action="#" method="get">
-<label>Your name <input type="text" name="name" autocomplete="name" required></label>
-<label>Phone or email <input type="text" name="contact" autocomplete="tel" required></label>
-<label>Area of interest <select name="area" required><option value="">Select an area</option><option value="Sarasota">Sarasota</option><option value="Siesta Key">Siesta Key</option><option value="Longboat Key">Longboat Key</option><option value="Lakewood Ranch">Lakewood Ranch</option><option value="Lido Key and St. Armands">Lido Key and St. Armands</option><option value="Bird Key">Bird Key</option><option value="South Tampa and Davis Islands">South Tampa and Davis Islands</option><option value="Snell Isle">Snell Isle</option><option value="Not sure yet">Not sure yet</option><option value="Builder leaseback" selected>Builder leaseback</option></select></label>
-<label>What you are looking for <textarea name="message" placeholder="Timing, waterfront or not, new construction, or anything else I should know."></textarea></label>
-<p class="consent">By sending this, you agree that Joseph Millslagle LLC, Broker Associate, Real Broker LLC, may contact you about $1M+ homes at the phone or email you provide. This form opens a text to Joe at (941) 815-3461. You can also call.</p>
+<p>When a builder confirms a new model-home leaseback in Sarasota, Lakewood Ranch or nearby, I send it to you. Tell me how to reach you, or just call or text me at (941) 815-3461.</p>
+<form class="soft-form lead-form" data-lead-form data-endpoint="https://joemillslagle-leads.netlify.app/.netlify/functions/lead" action="#" method="post" novalidate>
+<label for="lb-name">Your name <input type="text" id="lb-name" name="name" autocomplete="name" placeholder="First and last name" required></label>
+<label for="lb-phone">Mobile phone <input type="tel" id="lb-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(941) 555-0123"></label>
+<label for="lb-email">Email <input type="email" id="lb-email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
+<p class="form-hint">Add a phone, an email, or both.</p>
+<label for="lb-area">Area of interest <select name="area" id="lb-area"><option value="">Any area</option><option value="Sarasota">Sarasota</option><option value="Siesta Key">Siesta Key</option><option value="Longboat Key">Longboat Key</option><option value="Lakewood Ranch">Lakewood Ranch</option><option value="Lido Key and St. Armands">Lido Key and St. Armands</option><option value="Bird Key">Bird Key</option><option value="South Tampa and Davis Islands">South Tampa and Davis Islands</option><option value="Snell Isle">Snell Isle</option><option value="Not sure yet">Not sure yet</option><option value="Builder leaseback" selected>Builder leaseback</option></select></label>
+<label for="lb-message">Anything else I should know? <textarea id="lb-message" name="message" placeholder="Timing, waterfront or not, new construction."></textarea></label>
+<div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+<label class="check"><input type="checkbox" name="consent" required><span>I agree that Joseph Millslagle LLC, Broker Associate, Real Broker LLC, may contact me by text or email about $1M+ homes at the phone or email I provide. Message and data rates may apply. Reply STOP to opt out of texts. Consent is not a condition of buying or selling.</span></label>
+<p class="form-status" role="status" aria-live="polite" hidden></p>
 <div class="form-actions">
-<button class="btn primary" type="submit">Text Joe this request</button>
+<button class="btn primary" type="submit">Send me the list</button>
 <a class="btn ghost" href="tel:+19418153461">Or call Joe</a>
 </div>
+<p class="form-fallback" hidden>That did not go through. <a href="sms:+19418153461">Text Joe at (941) 815-3461</a> and I will send it right away.</p>
 </form>
 <noscript><p>Text Joe at (941) 815-3461 with your name, how to reach you, and the area you want. You can also call.</p></noscript>
 </div>
@@ -235,5 +240,6 @@
 </div>
 </nav>
 <script src="/js/listings-form.js" defer></script>
+<script src="/js/lead-form.js" defer></script>
 </body>
 </html>
