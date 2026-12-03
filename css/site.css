@@ -244,3 +244,16 @@ button.btn.primary{border:0}
 .lead-form .form-fallback a{color:var(--gold-lt)}
 .lead-form button[disabled]{opacity:.6;cursor:progress}
 .lead-form.done .form-actions,.lead-form.done label,.lead-form.done .form-hint{display:none}
+
+/* area photos (added Dec 3, 2026; pending Joe's approval) */
+.area-card{padding:0 0 18px;overflow:hidden}
+.area-card .area-photo{display:block;width:100%;aspect-ratio:8/5;object-fit:cover;background:#0b101a}
+.area-card .loc,.area-card h3,.area-card p{margin-left:22px;margin-right:22px}
+.area-card .loc{padding-top:18px}
+.area-hero-photo{margin:0;background:#0b101a}
+.area-hero-photo .area-hero-img{display:block;width:100%;height:auto;max-height:min(62vh,720px);object-fit:cover;object-position:center}
+.area-hero-photo figcaption{max-width:980px;margin:0 auto;padding:10px 24px 16px;font-size:12.5px;line-height:1.5;color:#5a6270;background:var(--ivory)}
+.area-hero-photo figcaption a{color:var(--gold-dk)}
+.credits-list{max-width:680px}
+.credits-list h2{font-size:26px;margin:32px 0 8px}
+.credits-list p,.credits-list li{font-size:16.5px;line-height:1.65}

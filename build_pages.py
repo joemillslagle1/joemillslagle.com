@@ -81,6 +81,44 @@ AREA_OPTIONS = "\n".join(
 ) + '\n<option value="Not sure yet">Not sure yet</option>\n<option value="Builder leaseback">Builder leaseback</option>'
 
 
+
+AREA_PHOTOS = {
+    "sarasota": ("Marina Jack and the downtown Sarasota bayfront at sunset", 1600, 1000, 1920, 900,
+                 'Photo: Oleg Yunakov, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Marina_Jack_and_the_downtown_Sarasota_Bayfront.jpg">Wikimedia Commons</a>. Cropped.'),
+    "siesta-key": ("The wide quartz-sand beach at Siesta Beach on Siesta Key at sunset", 1600, 1000, 1920, 900,
+                   'Photo: Fred Hsu, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:2017_Sarasota_Enormity_of_Siesta_Beach_on_Siesta_Key_at_Sunset_03_FRD_9744.jpg">Wikimedia Commons</a>. Cropped.'),
+    "longboat-key": ("Gulf of Mexico beach on Longboat Key", 1600, 1000, 1920, 900,
+                     'Photo: Guspederson, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Longboat-Key_Beach.jpg">Wikimedia Commons</a>. Cropped.'),
+    "lakewood-ranch": ("Lakewood Ranch", 1600, 1000, 1920, 900,
+                       "Typographic tile. A commercially licensed luxury photograph actually taken in Lakewood Ranch was not available."),
+    "lido-st-armands": ("Lido Beach on Lido Key, with a lifeguard stand on the sand", 1600, 1000, 1920, 900,
+                        'Photo: Visit Sarasota County, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Lido_Beach_Rainy.jpg">Wikimedia Commons</a>. Cropped.'),
+    "bird-key": ("Waterfront homes along the shore of Bird Key in Sarasota Bay", 1118, 699, 1177, 551,
+                 'Photo: Roger W, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/24736216@N07/4867300047">Flickr</a>. Cropped.'),
+    "south-tampa-davis-islands": ("Bayshore Boulevard in South Tampa, looking north along the bay", 1600, 1000, 1920, 900,
+                                  'Photo: Ebyabe, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via <a href="https://commons.wikimedia.org/wiki/File:Tampa_Bayshore_Blvd_looking_north01.jpg">Wikimedia Commons</a>. Cropped.'),
+    "snell-isle": ("A waterfront home on Coffee Pot Bayou in Snell Isle, St. Petersburg, in late-afternoon light", 1600, 1000, 1920, 900,
+                   'Photo: Calmuziclover, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Late_afternoon_on_Snell_Isle,_St_Petersburg_Florida_2020.jpg">Wikimedia Commons</a>. Cropped.'),
+}
+
+
+def area_photo_img(slug: str) -> str:
+    alt, tw, th, *_rest = AREA_PHOTOS[slug]
+    return (
+        f'<img class="area-photo" src="/img/areas/{slug}.jpg" width="{tw}" height="{th}" '
+        f'alt="{alt}" loading="lazy" decoding="async">'
+    )
+
+
+def area_hero_figure(slug: str) -> str:
+    alt, _tw, _th, hw, hh, cap = AREA_PHOTOS[slug]
+    return (
+        f'<figure class="area-hero-photo"><img class="area-hero-img" src="/img/areas/{slug}-hero.jpg" '
+        f'width="{hw}" height="{hh}" alt="{alt}" decoding="async">'
+        f'<figcaption>{cap} <a href="/photo-credits/">All credits</a>.</figcaption></figure>\n'
+    )
+
+
 def esc(s: str) -> str:
     return (
         s.replace("&", "&amp;")
@@ -262,7 +300,7 @@ def patch_home() -> None:
     cards = ['<div class="area-grid rv">']
     for a in AREAS:
         cards.append(
-            f'<a class="area-card" href="/areas/{a["slug"]}/"><span class="loc">{esc(a["loc"])}</span>'
+            f'<a class="area-card" href="/areas/{a["slug"]}/">{area_photo_img(a["slug"])}<span class="loc">{esc(a["loc"])}</span>'
             f'<h3>{esc(a["name"])}</h3><p>{esc(a["short"])}</p></a>'
         )
     cards.append("</div>")
@@ -314,7 +352,7 @@ def area_index() -> None:
     cards = []
     for a in AREAS:
         cards.append(
-            f'<a class="area-card" href="/areas/{a["slug"]}/"><span class="loc">{esc(a["loc"])}</span>'
+            f'<a class="area-card" href="/areas/{a["slug"]}/">{area_photo_img(a["slug"])}<span class="loc">{esc(a["loc"])}</span>'
             f'<h3>{esc(a["name"])}</h3><p>{esc(a["short"])}. {esc(a["lede"].split(".")[0])}.</p></a>'
         )
     schema = {
@@ -381,7 +419,7 @@ def area_pages() -> None:
             if old_lb in body and "ar-homes-lago-wild-blue-model-leaseback" not in body:
                 body = body.replace(old_lb, new_lb)
         others = "".join(
-            f'<a class="area-card" href="/areas/{b["slug"]}/"><span class="loc">{esc(b["loc"])}</span>'
+            f'<a class="area-card" href="/areas/{b["slug"]}/">{area_photo_img(b["slug"])}<span class="loc">{esc(b["loc"])}</span>'
             f'<h3>{esc(b["name"])}</h3><p>{esc(b["short"])}</p></a>'
             for b in AREAS
             if b["slug"] != a["slug"]
@@ -415,7 +453,7 @@ def area_pages() -> None:
 <h1>{esc(a["h1"])}</h1>
 <p class="lede">{esc(a["lede"])}</p>
 </div></div>
-<section class="light"><div class="article-body">
+{area_hero_figure(a["slug"])}<section class="light"><div class="article-body">
 {body}
 <p class="id">Joseph Millslagle LLC, Broker Associate, Real Broker LLC &middot; FL Lic. {LIC} &middot; {PHONE}</p>
 </div></section>

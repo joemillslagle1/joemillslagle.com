@@ -54,3 +54,19 @@ Compiled November 30, 2026. Facts on the public pages are limited to what these 
 - Home value page (/whats-my-sarasota-home-worth/) contains no market statistics, prices or timelines. Its factual statements come from pages already on this site: condominium budget, reserve study, insurance and special-assessment review, dock or slip rules, flood zone, elevation and construction type (area pages); Longboat Key in Sarasota and Manatee counties and Lakewood Ranch spanning both counties (area pages and Longboat Key source); "timing, pricing and preparation" (homepage).
 - The page states that a comparable-sales report is an opinion of value and not an appraisal.
 - Forms post to the joemillslagle-leads relay (Follow Up Boss). Tags: Home valuation, Listing alerts, joemillslagle.com. Existing leaseback form is unchanged.
+
+## Area photographs
+
+Compiled December 3, 2026. These are real, free-to-use photographs, cropped and resized for the area tiles and area-page heroes. None are AI-generated. Public credits also live at `/photo-credits/`.
+
+- **Sarasota:** Oleg Yunakov, CC BY-SA 4.0, [Marina Jack and the downtown Sarasota Bayfront](https://commons.wikimedia.org/wiki/File:Marina_Jack_and_the_downtown_Sarasota_Bayfront.jpg). Taken September 20, 2026. GPS 27.336433, -82.547019.
+- **Siesta Key:** Fred Hsu, CC BY-SA 3.0, [Enormity of Siesta Beach on Siesta Key at Sunset](https://commons.wikimedia.org/wiki/File:2017_Sarasota_Enormity_of_Siesta_Beach_on_Siesta_Key_at_Sunset_03_FRD_9744.jpg). Taken April 1, 2017.
+- **Longboat Key:** Guspederson, CC BY-SA 4.0, [Longboat-Key Beach](https://commons.wikimedia.org/wiki/File:Longboat-Key_Beach.jpg), described as “Gulf of Mexico - Longboat Key.” Dated February 4, 2016.
+- **Lakewood Ranch:** typographic tile and hero. A December 3, 2026 search specifically for Waterside / Waterside Place / Kingfisher Lake in Lakewood Ranch, FL (Wikimedia Commons including a 2 km geosearch around Waterside Place; Flickr CC BY / CC BY-SA / CC0 / PD; Openverse; Pexels; Pixabay) found no commercially licensed photograph whose own page clearly names that place. Wikimedia Town Hall / Walgreens shots are authentic but not usable in tone; many other labeled Lakewood Ranch photos were CC BY-NC.
+- **Lido Key and St. Armands:** Visit Sarasota County, CC BY-SA 4.0, [Lido Beach Rainy](https://commons.wikimedia.org/wiki/File:Lido_Beach_Rainy.jpg), “Lido Beach, 2015.”
+- **Bird Key:** Roger W, CC BY-SA 2.0, [Bird Key - Three Houses](https://www.flickr.com/photos/24736216@N07/4867300047) on Flickr. Taken April 24, 2010. Flickr description names Bird Key in Sarasota Bay.
+- **South Tampa and Davis Islands:** Ebyabe, CC BY 2.5, [Tampa Bayshore Blvd looking north01](https://commons.wikimedia.org/wiki/File:Tampa_Bayshore_Blvd_looking_north01.jpg), “Southern end of Bayshore Boulevard, looking north, in Tampa, Florida.” Dated October 7, 2007.
+- **Snell Isle:** Calmuziclover, CC BY 2.0, [Late afternoon on Snell Isle, St Petersburg Florida 2020](https://commons.wikimedia.org/wiki/File:Late_afternoon_on_Snell_Isle,_St_Petersburg_Florida_2020.jpg). “Spanish style architecture on Coffee Pot Bayou.” Taken January 13, 2020. GPS 27.792524, -82.621333.
+
+Optional photographs were also prepared, but are not used on the current eight-area tile set: Venice Fishing Pier by Don Miller, CC BY 2.0; Anna Maria Island by Roman Eugeniusz, CC BY-SA 3.0 (GPS 27.533763, -82.733209).
+
