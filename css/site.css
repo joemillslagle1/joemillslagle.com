@@ -257,3 +257,19 @@ button.btn.primary{border:0}
 .credits-list{max-width:680px}
 .credits-list h2{font-size:26px;margin:32px 0 8px}
 .credits-list p,.credits-list li{font-size:16.5px;line-height:1.65}
+/* Blog article photos, numbered picks and tier cards (Dec 7, 2026 drafts) */
+.article-body figure.post-photo{margin:30px 0}
+.article-body figure.post-photo img{display:block;width:100%;height:auto;background:#0b101a}
+.article-body figure.post-photo.portrait{max-width:440px}
+.article-body figure.post-photo figcaption{font-size:12.5px;line-height:1.5;color:var(--muted);margin-top:8px}
+.article-body figure.post-photo figcaption a{color:var(--gold-dk)}
+.article-body .answer{border-left:2px solid var(--gold);padding:4px 0 4px 18px;margin:0 0 28px}
+.article-body .post-toc{list-style:none;padding:0;margin:0 0 28px;display:flex;flex-wrap:wrap;gap:8px 16px}
+.article-body .post-toc a{font-size:14px;text-decoration:none;border-bottom:1px solid var(--line)}
+.article-body h2 .pick-n{display:inline-block;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.16em;color:var(--gold-dk);border:1px solid var(--line);padding:3px 7px;margin-right:12px;vertical-align:middle}
+.article-body .tier{background:#fff;border:1px solid rgba(20,27,39,.09);border-top:2px solid var(--gold);padding:20px 20px 6px;margin:0 0 18px;box-shadow:0 14px 36px -22px rgba(20,27,39,.35)}
+.article-body .tier h3{margin:0 0 6px}
+.article-body .tier .price{font-family:var(--serif);font-size:30px;line-height:1.1;color:var(--ink);margin:0 0 4px}
+.article-body .tier .dues{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-dk);margin:0 0 12px}
+.article-body .post-sources{font-size:14px;line-height:1.6;color:var(--muted)}
+.article-body .post-sources li{font-size:14px;line-height:1.6}
