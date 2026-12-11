@@ -67,6 +67,67 @@ Pages list facts with the date they were checked. Fees, prices and terms change;
 - [Luxury new construction homes in Sarasota and Lakewood Ranch](https://joemillslagle.com/luxury-new-construction-homes-sarasota-lakewood-ranch/): Amenities community by community, and every builder incentive that is actually published, with the dates, the conditions and a link to the builder’s own page.
 - [Siesta Key buyer checklist: what to check before you offer](https://joemillslagle.com/siesta-key-buyer-checklist/): Bridges, flood, insurance, condo safety rules, the Gulf setback line and rentals, in the order I walk buyers through them, with the Florida laws behind each item.
 
+## New construction by builder and community
+
+- [New construction hub: every builder, incentives, coming soon](https://joemillslagle.com/luxury-new-construction-homes-sarasota-lakewood-ranch/): incentive table generated from data/builder-incentives.json, checked Dec 11, 2026.
+- [Taylor Morrison new homes in Sarasota, Lakewood Ranch and Manatee County](https://joemillslagle.com/new-homes/taylor-morrison-sarasota-lakewood-ranch/): 9 communities, each with price, status and the incentive the builder publishes.
+- [Lennar new homes in Sarasota, Lakewood Ranch and Manatee County](https://joemillslagle.com/new-homes/lennar-sarasota-lakewood-ranch/): 7 communities, each with price, status and the incentive the builder publishes.
+- [Neal Communities new homes in Sarasota, Lakewood Ranch and Manatee County](https://joemillslagle.com/new-homes/neal-communities-sarasota-lakewood-ranch/): 8 communities, each with price, status and the incentive the builder publishes.
+- [D.R. Horton new homes in Sarasota, Lakewood Ranch and Manatee County](https://joemillslagle.com/new-homes/dr-horton-sarasota-lakewood-ranch/): 12 communities, each with price, status and the incentive the builder publishes.
+- [Pulte Homes, Del Webb, DiVosta and Centex (PulteGroup) new homes in Sarasota, Lakewood Ranch and Manatee County](https://joemillslagle.com/new-homes/pulte-del-webb-divosta-sarasota-lakewood-ranch/): 14 communities, each with price, status and the incentive the builder publishes.
+- [Toll Brothers new homes in Sarasota, Lakewood Ranch and Manatee County](https://joemillslagle.com/new-homes/toll-brothers-sarasota-lakewood-ranch/): 2 communities, each with price, status and the incentive the builder publishes.
+- [Homes by Towne new homes in Sarasota, Lakewood Ranch and Manatee County](https://joemillslagle.com/new-homes/homes-by-towne-sarasota-lakewood-ranch/): 1 communities, each with price, status and the incentive the builder publishes.
+- [Arbour Lake Preserve, Sarasota](https://joemillslagle.com/new-homes/arbour-lake-preserve-sarasota/): Sam Rodgers Homes; coming soon; Homes anticipated from the mid $1 millions (homesite extra)
+- [Bella Lago, Parrish](https://joemillslagle.com/new-homes/bella-lago-parrish/): D.R. Horton; final opportunities; From $305,990
+- [Braden Pointe, Bradenton](https://joemillslagle.com/new-homes/braden-pointe-bradenton/): D.R. Horton; now selling; From $294,990
+- [Canoe Creek, Parrish](https://joemillslagle.com/new-homes/canoe-creek-parrish/): Neal Communities; now selling; From $326,990
+- [Cassia at Skye Ranch, Sarasota](https://joemillslagle.com/new-homes/cassia-at-skye-ranch-sarasota/): Taylor Morrison; now selling; From the mid $500s
+- [Coddington, Bradenton](https://joemillslagle.com/new-homes/coddington-bradenton/): D.R. Horton; final opportunities; From $320,990
+- [Del Webb Catalina, Lakewood Ranch](https://joemillslagle.com/new-homes/del-webb-catalina-lakewood-ranch/): Del Webb; now selling; From $360,990
+- [Del Webb Sunchase, Parrish](https://joemillslagle.com/new-homes/del-webb-sunchase-parrish/): Del Webb; now selling; From $335,990
+- [Esplanade at Azario Lakewood Ranch, Lakewood Ranch](https://joemillslagle.com/new-homes/esplanade-at-azario-lakewood-ranch/): Taylor Morrison; now selling; From the high $400s
+- [Esplanade at Cammaray Lakewood Ranch, Lakewood Ranch](https://joemillslagle.com/new-homes/esplanade-at-cammaray-lakewood-ranch/): Taylor Morrison; coming soon; Esplanade at Cammaray Lakewood Ranch: From the high $400s - $1M+; Esplanade at Cammaray Condos: From the mid $300s
+- [Esplanade at Skye Ranch, Sarasota](https://joemillslagle.com/new-homes/esplanade-at-skye-ranch-sarasota/): Taylor Morrison; now selling; From the mid $400s
+- [EverCreek at Lakewood Ranch, Lakewood Ranch](https://joemillslagle.com/new-homes/evercreek-at-lakewood-ranch/): Pulte Homes; coming soon; Price coming soon
+- [Explore by Del Webb North River Ranch, Parrish](https://joemillslagle.com/new-homes/explore-by-del-webb-north-river-ranch/): Del Webb; now selling; From $344,990
+- [Firethorn, Parrish](https://joemillslagle.com/new-homes/firethorn-parrish/): Taylor Morrison; now selling; From the $300s
+- [Gladstone Park Villas, Sarasota](https://joemillslagle.com/new-homes/gladstone-park-villas-sarasota/): D.R. Horton; now selling; From $393,000
+- [Grand Palm, Venice](https://joemillslagle.com/new-homes/grand-palm-venice/): Neal Communities; now selling (quick move-in homes); Not published
+- [Grand Park, Sarasota](https://joemillslagle.com/new-homes/grand-park-sarasota/): Neal Communities; now selling; From $348,990
+- [Grandura, Sarasota](https://joemillslagle.com/new-homes/grandura-sarasota/): Pulte Homes; now selling; From $705,000
+- [Legacy Groves, Nokomis](https://joemillslagle.com/new-homes/legacy-groves-nokomis/): Pulte Homes; now selling; From $359,990
+- [Legacy Preserve, Parrish](https://joemillslagle.com/new-homes/legacy-preserve-parrish/): D.R. Horton; now selling; From $304,990
+- [Legends Cove, Bradenton](https://joemillslagle.com/new-homes/legends-cove-bradenton/): Lennar; now selling; $372,500 to $535,999
+- [Longmeadow at North River Ranch, Parrish](https://joemillslagle.com/new-homes/longmeadow-at-north-river-ranch/): Pulte Homes; now selling; From $396,990
+- [Monterey at Lakewood Ranch, Lakewood Ranch](https://joemillslagle.com/new-homes/monterey-at-lakewood-ranch/): Toll Brothers; now selling; From $806,995
+- [Oakfield Lakes, Parrish](https://joemillslagle.com/new-homes/oakfield-lakes-parrish/): D.R. Horton and Centex; now selling; D.R. Horton: From $274,990; Centex: From $316,990
+- [Oakfield Trails, Parrish](https://joemillslagle.com/new-homes/oakfield-trails-parrish/): D.R. Horton and Pulte Homes; now selling; D.R. Horton: From $296,990; Pulte Homes: From $362,990
+- [Oasis at Longwood Run, Sarasota](https://joemillslagle.com/new-homes/oasis-at-longwood-run-sarasota/): D.R. Horton; now selling; From $319,000
+- [Palm Grove, Lakewood Ranch](https://joemillslagle.com/new-homes/palm-grove-lakewood-ranch/): Neal Communities; now selling; From $299,990
+- [Prosperity Lakes, Parrish](https://joemillslagle.com/new-homes/prosperity-lakes-parrish/): Lennar; now selling; From Mid $200Ks
+- [Prosperity Lakes Active Adult, Parrish](https://joemillslagle.com/new-homes/prosperity-lakes-active-adult-parrish/): Lennar; now selling; $269,000 to $509,885
+- [Reagan Landing, Bradenton](https://joemillslagle.com/new-homes/reagan-landing-bradenton/): Pulte Homes; now selling; From $352,990
+- [Riversong, Parrish](https://joemillslagle.com/new-homes/riversong-parrish/): Pulte Homes; now selling; From $332,990
+- [Rye Crossing, Parrish](https://joemillslagle.com/new-homes/rye-crossing-parrish/): D.R. Horton; now selling; From $293,990
+- [Rye Ranch, Parrish](https://joemillslagle.com/new-homes/rye-ranch-parrish/): Lennar; now selling; $291,999 to $659,286
+- [Sandpiper Pointe, Englewood (Sarasota County)](https://joemillslagle.com/new-homes/sandpiper-pointe/): M/I Homes; pre-sales; From $379,990
+- [SeaFlower, Bradenton](https://joemillslagle.com/new-homes/seaflower-bradenton/): Pulte Homes; now selling; From $409,990
+- [Seaire, Parrish](https://joemillslagle.com/new-homes/seaire-parrish/): D.R. Horton, Lennar and Pulte Homes; now selling; D.R. Horton: From $315,990; Lennar: From the low $300s; Pulte Homes: From $329,990
+- [Shellstone at Waterside, Lakewood Ranch](https://joemillslagle.com/new-homes/shellstone-at-waterside-lakewood-ranch/): Homes by Towne; now selling; Villas from the high $400s; single-family from the high $500s (developer)
+- [Star Farms at Lakewood Ranch, Lakewood Ranch](https://joemillslagle.com/new-homes/star-farms-at-lakewood-ranch/): D.R. Horton; now selling; From $294,990
+- [Stillwater at Lakewood Ranch, Lakewood Ranch](https://joemillslagle.com/new-homes/stillwater-at-lakewood-ranch/): Lennar; now selling; $501,999 to $767,204
+- [Talon Preserve, Nokomis](https://joemillslagle.com/new-homes/talon-preserve-nokomis/): DiVosta; now selling; From $565,990
+- [The Gardens at Bay Street, Sarasota](https://joemillslagle.com/new-homes/the-gardens-at-bay-street-sarasota/): D.R. Horton; now selling; From $299,000
+- [The Isles at Lakewood Ranch, Lakewood Ranch](https://joemillslagle.com/new-homes/the-isles-at-lakewood-ranch/): Toll Brothers; now selling; From $835,995
+- [The Towns at Firethorn, Parrish](https://joemillslagle.com/new-homes/the-towns-at-firethorn-parrish/): Taylor Morrison; now selling; From the $200s
+- [The Towns at Skye Ranch, Sarasota](https://joemillslagle.com/new-homes/the-towns-at-skye-ranch-sarasota/): Taylor Morrison; now selling; Not published
+- [The Towns at Tiburon, Nokomis](https://joemillslagle.com/new-homes/the-towns-at-tiburon-nokomis/): Taylor Morrison; now selling; From the low $300s
+- [Tiburon, Nokomis](https://joemillslagle.com/new-homes/tiburon-nokomis/): Taylor Morrison; now selling; From the mid $500s
+- [Vicenza, North Venice](https://joemillslagle.com/new-homes/vicenza-north-venice/): Neal Communities; now selling; From $360,990
+- [Vistera of Venice, Venice](https://joemillslagle.com/new-homes/vistera-of-venice/): Neal Communities; now selling; From $425,990
+- [Wildleaf at North River Ranch, Parrish](https://joemillslagle.com/new-homes/wildleaf-at-north-river-ranch/): Neal Communities; now selling; From $348,990
+- [Windward, Lakewood Ranch](https://joemillslagle.com/new-homes/windward-lakewood-ranch/): Neal Communities; now selling; From $340,990
+
 ## Guides and blog
 
 - [Luxury Real Estate Blog](https://joemillslagle.com/blog/): Notes for $1M+ buyers and sellers in Sarasota, Lakewood Ranch, Tampa and St. Petersburg.
