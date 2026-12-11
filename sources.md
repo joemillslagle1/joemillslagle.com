@@ -341,3 +341,158 @@ Every fact on the batch 2 pages comes from the sources below, fetched December 1
 - Not built: Esplanade G&CC at Lakewood Ranch (Taylor Morrison lists it sold out; no current club terms), Meadows Country Club (site did not load), Bird Key Yacht Club (not golf). Listed on the hub with the reason.
 - Equity vs non-equity: the guide gives a general definition and does not cite a statute for the terms; the Florida statutes it cites (720.303, 720.401, 720.30851) are the HOA-side rules only.
 - Cost guide: the only arithmetic is Calusa's monthly HOA converted to annual ($525 x 12 = $6,300; $810 x 12 = $9,720), marked "my arithmetic" on the page.
+
+## Batch 3 (December 11, 2026)
+
+All sources opened December 11, 2026 unless noted. Link status checked by curl the same day: every external link returned 200 except sites that answer scripted requests with 403 or a captcha page (johncannonhomes.com, sarasotacountyparks.com, library.municode.com, scgov.net, zillow, pexels); those pages were read earlier in research and are cited as read.
+
+### /resort-style-community-homes-sarasota-lakewood-ranch/
+- The Isles at Lakewood Ranch, Lakewood Ranch village page (price, size, HOA, amenity chips, checked December 11, 2026): https://lakewoodranch.com/our-villages/the-isles-at-lakewood-ranch/
+- Monterey at Lakewood Ranch, Lakewood Ranch village page (price, size, HOA, amenity chips, checked December 11, 2026): https://lakewoodranch.com/our-villages/monterey-at-lakewood-ranch/
+- Waterside: Wild Blue, Lakewood Ranch village page (price, size, HOA, amenity chips, checked December 11, 2026): https://lakewoodranch.com/our-villages/waterside-wild-blue/
+- Waterside: Shellstone, Lakewood Ranch village page (price, size, HOA, amenity chips, checked December 11, 2026): https://lakewoodranch.com/our-villages/shellstone-at-waterside/
+- Star Farms, Lakewood Ranch village page (price, size, HOA, amenity chips, checked December 11, 2026): https://lakewoodranch.com/our-villages/star-farms/
+- Waterside: Emerald Landing, Lakewood Ranch village page (price, size, HOA, amenity chips, checked December 11, 2026): https://lakewoodranch.com/our-villages/waterside-emerald-landing/
+- Windward, Lakewood Ranch village page (price, size, HOA, amenity chips, checked December 11, 2026): https://lakewoodranch.com/our-villages/windward/
+- Toll Brothers, The Isles at Lakewood Ranch (Pier House clubhouse and amenities): https://www.tollbrothers.com/luxury-homes-for-sale/Florida/The-Isles-at-Lakewood-Ranch
+- Toll Brothers, Monterey at Lakewood Ranch (amenities described as future): https://www.tollbrothers.com/luxury-homes-for-sale/Florida/Monterey-at-Lakewood-Ranch
+- Wild Blue at Waterside, Lifestyle (clubhouse, Midway Sports Complex): https://www.wildbluelwr.com/lifestyle
+- SRQ Daily, Oct 19, 2026: Resort-Style Clubhouse Opening in Wild Blue at Waterside this Winter: https://www.srqmagazine.com/srq-daily/2026-10-19/30587_Resort-Style-Clubhouse-Opening-in-Wild-Blue-at-Waterside-this-Winter
+- Homes by Towne, Shellstone at Waterside (The Summit, Midway Park): https://homesbytowne.com/florida/shellstone-at-waterside
+- Star Farms, Amenities (four resort campuses, trails): https://starfarmslwr.com/amenities/
+- Esplanade G&CC at Lakewood Ranch, Home (active resort lifestyle): https://esplanadelwr.com/
+- Florida Statutes (2026) s. 720.401, Disclosure summary and contract cancellation: https://www.flsenate.gov/Laws/Statutes/2026/720.401
+
+### /acreage-and-estate-homes-sarasota-lakewood-ranch/
+- Monarch Acres, Lakewood Ranch village page (gated enclave of 8 homes, lot size, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/monarch-acres/
+- Waterside: Kingfisher Estates, Lakewood Ranch village page (13 homesites, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/waterside-kingfisher-estates/
+- John Cannon Homes, Monarch Acres (lot size, lot and home price): https://www.johncannonhomes.com/community/monarch-acres/
+- John Cannon Homes, Kingfisher Estates (13 lots, lot size, water frontage): https://www.johncannonhomes.com/community/kingfisher-estates/
+- Saddle Creek Owners Association (170 residences, 5-acre minimum, $800 a year dues): https://www.saddlecreekliving.com/
+- Sarasota Polo Club (45 equestrian estates on 170 acres): https://sarasotapolo.com/
+- Florida Statutes (2026) s. 193.461, Agricultural lands: https://www.flsenate.gov/Laws/Statutes/2026/193.461
+- Florida Statutes (2026) s. 381.0065, Onsite sewage treatment and disposal systems: https://www.flsenate.gov/Laws/Statutes/2026/381.0065
+- Florida Statutes (2026) s. 823.14, Florida Right to Farm Act: https://www.flsenate.gov/Laws/Statutes/2026/823.14
+
+### /equestrian-horse-properties-sarasota-lakewood-ranch/
+- Saddle Creek Owners Association (170 residences, 5-acre lots, 25 miles of trails, $800 a year): https://www.saddlecreekliving.com/
+- Sarasota Polo Club (170 acres, 45 estates, fields, 2027 season): https://sarasotapolo.com/
+- Lakewood Ranch, Polo: https://lakewoodranch.com/life-on-the-ranch/polo/
+- Florida Statutes (2026) s. 773.01, Equine activity definitions: https://www.flsenate.gov/Laws/Statutes/2026/773.01
+- Florida Statutes (2026) s. 773.03, Limitation on liability; exceptions: https://www.flsenate.gov/Laws/Statutes/2026/773.03
+- Florida Statutes (2026) s. 193.461, Agricultural lands: https://www.flsenate.gov/Laws/Statutes/2026/193.461
+- Florida Statutes (2026) s. 823.14, Florida Right to Farm Act: https://www.flsenate.gov/Laws/Statutes/2026/823.14
+- Florida Statutes (2026) s. 381.0065, Onsite sewage systems: https://www.flsenate.gov/Laws/Statutes/2026/381.0065
+
+### /gated-community-homes-sarasota-lakewood-ranch/
+- Monarch Acres, Lakewood Ranch village page (gated entrance, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/monarch-acres/
+- Waterbury Park, Lakewood Ranch village page (gated entrance, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/waterbury-park/
+- The Isles at Lakewood Ranch, Lakewood Ranch village page (gated entrance, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/the-isles-at-lakewood-ranch/
+- Monterey at Lakewood Ranch, Lakewood Ranch village page (gated entrance, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/monterey-at-lakewood-ranch/
+- Star Farms, Lakewood Ranch village page (gated entrance, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/star-farms/
+- Windward, Lakewood Ranch village page (gated entrance, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/windward/
+- Del Webb Catalina (55+), Lakewood Ranch village page (gated entrance, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/del-webb-catalina/
+- Stillwater, Lakewood Ranch village page (gated entrance, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/stillwater/
+- Palm Grove, Lakewood Ranch village page (gated entrance, HOA, checked December 11, 2026): https://lakewoodranch.com/our-villages/palm-grove/
+- Toll Brothers, The Isles at Lakewood Ranch (gated): https://www.tollbrothers.com/luxury-homes-for-sale/Florida/The-Isles-at-Lakewood-Ranch
+- Saddle Creek Owners Association (gated, gate operation guide): https://www.saddlecreekliving.com/
+- Esplanade G&CC at Lakewood Ranch (1,250-home gated neighborhood): https://esplanadelwr.com/
+- Florida Statutes (2026) s. 720.401, Disclosure summary and contract cancellation: https://www.flsenate.gov/Laws/Statutes/2026/720.401
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+- Florida Statutes (2026) s. 720.303, Association budgets and official records: https://www.flsenate.gov/Laws/Statutes/2026/720.303
+
+### /boat-access-no-bridge-waterfront-homes-sarasota/
+- NOAA, U.S. Coast Pilot 5, Chapter 12 (Intracoastal Waterway bridge table, 54th edition, chapter pages dated Dec 6, 2026): https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp5/CPB5_C12_WEB.pdf
+- eCFR, 33 CFR 117.287, Gulf Intracoastal Waterway drawbridges: https://www.ecfr.gov/current/title-33/section-117.287
+- eCFR, 33 CFR 80.750, Sanibel Island to St. Petersburg (Longboat Pass, New Pass, Venice Inlet): https://www.ecfr.gov/current/title-33/section-80.750
+- Florida Statutes (2026) s. 689.302, Disclosure of flood risks to prospective purchaser: https://www.flsenate.gov/Laws/Statutes/2026/689.302
+- The Resort at Longboat Key Club, Marina (291 slips, buyer must join the club): https://www.opalcollection.com/longboat-key-club/marina/
+- Waterside: Emerald Landing, Lakewood Ranch village page (dock for water taxi, kayak launch, checked December 11, 2026): https://lakewoodranch.com/our-villages/waterside-emerald-landing/
+
+### /luxury-new-construction-homes-sarasota-lakewood-ranch/
+- The Isles at Lakewood Ranch, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/the-isles-at-lakewood-ranch/
+- Monterey at Lakewood Ranch, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/monterey-at-lakewood-ranch/
+- Waterside: Wild Blue, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/waterside-wild-blue/
+- Waterside: Shellstone, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/shellstone-at-waterside/
+- Star Farms, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/star-farms/
+- Waterbury Park, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/waterbury-park/
+- Monarch Acres, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/monarch-acres/
+- Waterside: Kingfisher Estates, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/waterside-kingfisher-estates/
+- Waterside: Emerald Landing, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/waterside-emerald-landing/
+- Stillwater, Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/stillwater/
+- Del Webb Catalina (55+), Lakewood Ranch village page (price, size, homes, HOA, amenities, checked December 11, 2026): https://lakewoodranch.com/our-villages/del-webb-catalina/
+- Lakewood Ranch, Builders and incentives (builder price points, Kolter headline, offer headlines): https://lakewoodranch.com/our-homes/builders/
+- Toll Brothers, The Isles at Lakewood Ranch (Pier House, amenities, incentives, quick move-ins): https://www.tollbrothers.com/luxury-homes-for-sale/Florida/The-Isles-at-Lakewood-Ranch
+- Toll Brothers, Monterey at Lakewood Ranch (amenities, incentives): https://www.tollbrothers.com/luxury-homes-for-sale/Florida/Monterey-at-Lakewood-Ranch
+- Toll Brothers, Year-End Savings Event (Dec 5, 2026 to Jan 3, 2027; terms): https://www.tollbrothers.com/year-end-savings
+- D.R. Horton flyer, Star Farms (hosted by Lakewood Ranch): https://lakewoodranch.com/wp-content/uploads/2022/02/Star-Farms_Dec.-26-Incentive-Flyer-1.jpg
+- D.R. Horton, Star Farms at Lakewood Ranch: https://www.drhorton.com/florida/manatee-sarasota/lakewood-ranch/star-farms
+- Perry Homes flyer, Year End Sales Event (hosted by Lakewood Ranch): https://lakewoodranch.com/wp-content/uploads/2022/02/PH_YearEndSalesEvent_2026_Flyer_325150_FLSW.pdf
+- Perry Homes, Star Farms sales center: https://www.perryhomes.com/new-homes/florida/southwest-florida/star-farms-at-lakewood-ranch/star-farms-at-lakewood-ranch-90/sales-center
+- David Weekley Homes, Employee discount event (7% off, Sept 1 to Dec 31, 2026): https://www.davidweekleyhomes.com/promo/employee-pricing-tam
+- David Weekley flyer, Emerald Landing: https://lakewoodranch.com/wp-content/uploads/2023/11/Employee-Pricing-Promo-Emerald-Landing-3.pdf
+- Lennar flyer, Stillwater (Dec 7 to Dec 31, 2026): https://lakewoodranch.com/wp-content/uploads/2026/04/Stillwater-End-of-Year-Sale-12.7-12.31.pdf
+- Lennar, Stillwater at Lakewood Ranch: https://www.lennar.com/new-homes/florida/sarasota-manatee/lakewood-ranch/stillwater-at-lakewood-ranch
+- Homes by Towne flyer, Shellstone (valid through Oct 31, 2026): https://lakewoodranch.com/wp-content/uploads/2024/02/Shellstone-Oct-Incentives.pdf
+- Homes by Towne, Shellstone at Waterside (The Summit, Midway Park): https://homesbytowne.com/florida/shellstone-at-waterside
+- Wild Blue at Waterside, Lifestyle (clubhouse, Midway Sports Complex, lifestyle director): https://www.wildbluelwr.com/lifestyle
+- SRQ Daily, Oct 19, 2026: Wild Blue clubhouse projected opening: https://www.srqmagazine.com/srq-daily/2026-10-19/30587_Resort-Style-Clubhouse-Opening-in-Wild-Blue-at-Waterside-this-Winter
+- Star Farms, Amenities (campuses and trails): https://starfarmslwr.com/amenities/
+- Neal Signature Homes, Waterbury Park (Monterey 2 pricing): https://nealsignaturehomes.com/waterbury-park/
+- John Cannon Homes, Monarch Acres: https://www.johncannonhomes.com/community/monarch-acres/
+- John Cannon Homes, Kingfisher Estates: https://www.johncannonhomes.com/community/kingfisher-estates/
+- Florida Statutes (2026) s. 720.401, Disclosure summary: https://www.flsenate.gov/Laws/Statutes/2026/720.401
+- Florida Statutes (2026) s. 558.004, Notice and opportunity to repair: https://www.flsenate.gov/Laws/Statutes/2026/558.004
+- Florida Statutes (2026) s. 95.11, Limitations other than for recovery of real property: https://www.flsenate.gov/Laws/Statutes/2026/95.11
+
+### /siesta-key-buyer-checklist/
+- Siesta Key Chamber of Commerce, FAQs (eight-mile island, two bridges): https://www.siestakeychamber.com/plan-your-trip/faqs/
+- Sarasota County Parks, Siesta Beach: https://www.sarasotacountyparks.com/parks-and-facilities/discover-a-park/destination-parks/siesta-beach
+- eCFR, 33 CFR 117.287, Gulf Intracoastal Waterway drawbridges: https://www.ecfr.gov/current/title-33/section-117.287
+- NOAA, U.S. Coast Pilot 5, Chapter 12 (Siesta Drive and Stickney Point clearances): https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp5/CPB5_C12_WEB.pdf
+- FEMA Flood Map Service Center: https://msc.fema.gov/portal/home
+- Florida Statutes (2026) s. 689.302, Disclosure of flood risks to prospective purchaser: https://www.flsenate.gov/Laws/Statutes/2026/689.302
+- Florida Statutes (2026) s. 627.0629, Residential property insurance; rate filings: https://www.flsenate.gov/Laws/Statutes/2026/627.0629
+- Florida Statutes (2026) s. 553.899, Mandatory structural inspections for condominium and cooperative buildings: https://www.flsenate.gov/Laws/Statutes/2026/553.899
+- Florida Statutes (2026) s. 718.112, Bylaws (structural integrity reserve study): https://www.flsenate.gov/Laws/Statutes/2026/718.112
+- Florida Statutes (2026) s. 509.032, Duties (vacation rentals): https://www.flsenate.gov/Laws/Statutes/2026/509.032
+- Florida DEP, Coastal Construction Control Line Program: https://floridadep.gov/rcp/coastal-construction-control-line
+- Sarasota County Code, Chapter 54, Article XXII, Coastal Setback Code (Gulf Beach Setback Line): https://library.municode.com/fl/sarasota_county/codes/code_of_ordinances?nodeId=PTIICOOR_CH54ENNARE_ARTXXIICOSECO_S54-724VA
+- Sarasota County, Environmental Permitting and Projects (coastal setback variances): https://www.scgov.net/government/planning-and-development-services/environmental-protection/environmental-permitting-and-projects
+
+### /esplanade-golf-and-country-club-lakewood-ranch-homes/
+- Esplanade G&CC at Lakewood Ranch, Home (1,250 homes, campuses, amenities): https://esplanadelwr.com/
+- Esplanade, Golf (Wilczynski course, 821 golf-deeded homesites, Golf Assessment, Troon reciprocal play): https://esplanadelwr.com/golf
+- Esplanade, Fitness & Spa (two campuses, two fitness centers, classes, spa): https://esplanadelwr.com/fitness-and-spa
+- Esplanade, Food & Beverage (Barrel House Bistro, poolside dining): https://esplanadelwr.com/food-and-beverage
+- Esplanade, Racquet Sports (six HarTru courts, eight pickleball, two bocce): https://esplanadelwr.com/racquet-sports
+- Esplanade, HOA documents list (2023 declaration, rental registration form): https://esplanadelwr.com/hoa
+- Taylor Morrison, Esplanade G&CC at Lakewood Ranch (sold out): https://www.taylormorrison.com/fl/sarasota/lakewood-ranch/esplanade-golf-and-country-club-at-lakewood-ranch
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+
+### /meadows-country-club-sarasota-homes/
+- The Meadows Country Club, Home (54 holes, 15 Har-Tru courts, trails): https://www.meadowscc.org/
+- The Meadows Country Club, Membership (330 acres, equity and non-equity, address and phone): https://www.meadowscc.org/membership
+- The Meadows Country Club, Membership Opportunities (four categories, equity vs non-equity; 2020 seasonal offers): https://www.meadowscc.org/membership-opportunities
+- The Meadows Country Club, Golf (courses, dress code, GPS carts): https://www.meadowscc.org/golf
+- The Meadows Country Club, About (54 holes, 36 semi-private): https://www.meadowscc.org/about-us
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+
+### /blog/longboat-key-club-membership/
+- Longboat Key Club: Membership (non-equity, 2026/2027 initiation fees and dues, tier benefits, contacts, history): https://longboatkeyclub.clubhouseonline-e3.com/Membership
+- Longboat Key Club: Membership Categories (older page; “from wherever you reside”): https://longboatkeyclub.clubhouseonline-e3.com/Membership_%281%29/Membership-Categories.aspx
+- The Resort at Longboat Key Club (Opal Collection): Club (250+ events, Platinum Clubs of America 2027-2028, Tennis Gardens, 20 Har-Tru courts): https://www.opalcollection.com/longboat-key-club/club/
+- The Resort at Longboat Key Club: Golf (Harbourside, Links on Longboat, members and resort guests only): https://www.opalcollection.com/longboat-key-club/golf/
+- The Resort at Longboat Key Club: Marina (291 slips, 150-foot vessels, slips for sale, buyer must join the club): https://www.opalcollection.com/longboat-key-club/marina/
+
+### Conflicts, omissions and judgment calls (batch 3)
+- Esplanade G&CC: the club's rates sheet and realtor-information PDF are login-gated (curl returned an HTML error page, the fetch tool returned a login page). No Esplanade fees are quoted; the page says "not published". Taylor Morrison's earlier "sold out" listing is not repeated as a current fact.
+- The Meadows: the club's golf page carries 2019 items. The page does not claim play windows or fees, flags the age, and omits the court count because the club's pages disagree.
+- Longboat Key Club: the club calls the Tennis tier "Racquet Sports"; the page uses the club's label and explains it. The first-year cost table is my arithmetic (initiation + dues), asserted in code and marked on the page.
+- New construction: only Lakewood Ranch villages and Star Farms could be sourced with builder and amenity data. Osprey, Longboat Key and Venice new construction are not covered, and the page says so. Kolter's Cresswind terms were a headline only, so no figures are given.
+- Builder incentives: only text published on the builder's page or flyer, with the date checked (December 11, 2026), a link to the source, an expiry date where one is stated, and a note that incentives change. Builders with no published incentive are listed as "none found" rather than guessed. The Homes by Towne flyer is dated through October 31, so it is flagged as expired or unconfirmed on the page. D.R. Horton's offer ends December 20, 2026.
+- "Why use your own agent" line: written as "in most cases" with builder terms to be confirmed in writing before signing. Joe should review this wording.
+- Equestrian and acreage pages: Saddle Creek (170 residences, 5-acre minimum lots, $800 a year dues) and Sarasota Polo Club (45 estates on 170 acres) come from their own sites; no Sarasota County zoning claims are made because the county code was not sourced.
+- Boat-access and no-bridge: bridge clearances come from NOAA Coast Pilot 5 chapter 12 and 33 CFR 117.287; the page makes no per-address no-bridge claim and tells buyers to check the route on a chart.
+- Wellen Park, Polk, Lee and North Port are not covered or linked.
+- Cross-links added: golf hub (regenerated with Esplanade and Meadows, 16 communities, a Browse by lifestyle block), the bundled-vs-optional guide (two new rows), area pages (Sarasota, Siesta Key, Longboat Key, Lakewood Ranch, Lido and St. Armands, Bird Key, plus the areas index), /luxury-homes/ (the "Coming next" paragraph became "Search by lifestyle"), /sarasota-golf-course-homes/, /siesta-key-luxury-homes/, /sarasota-beachfront-homes/ and /sarasota-waterfront-homes/. South Tampa, Davis Islands and Snell Isle were not touched because none of the new pages cover them.
