@@ -273,3 +273,23 @@ button.btn.primary{border:0}
 .article-body .tier .dues{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-dk);margin:0 0 12px}
 .article-body .post-sources{font-size:14px;line-height:1.6;color:var(--muted)}
 .article-body .post-sources li{font-size:14px;line-height:1.6}
+
+/* batch 1 SEO pages (Dec 11, 2026): data tables, IDX placeholder, related links */
+.article-body .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 6px;border-top:1px solid var(--gold)}
+.article-body table.data{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5;min-width:520px}
+.article-body table.data caption{caption-side:top;text-align:left;font-family:var(--serif);font-size:20px;padding:12px 0 8px}
+.article-body table.data th,.article-body table.data td{border-bottom:1px solid var(--line);padding:10px 12px 10px 0;text-align:left;vertical-align:top}
+.article-body table.data thead th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dk);font-weight:600}
+.article-body table.data tbody th{font-weight:600}
+.article-body .table-note{font-size:13px;color:var(--muted);margin:6px 0 24px}
+.article-body .idx-hold{background:var(--navy);color:#e6ebf2;padding:22px 22px 8px;margin:28px 0;border-left:2px solid var(--gold)}
+.article-body .idx-hold .kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-lt);margin:0 0 8px}
+.article-body .idx-hold p{color:#cfd7e3}
+.article-body .idx-hold strong{color:#fff}
+.article-body .idx-hold .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.article-body .idx-hold .btn{text-decoration:none}
+.article-body .related-links{padding-left:20px}
+.article-body .related-line{font-size:15px;margin:20px 0}
+.nav-links{flex-wrap:wrap;row-gap:0}
+@media (min-width:760px) and (max-width:1179px){.nav-menu{display:block}.nav-links{display:none}}
+@media (min-width:1180px) and (max-width:1499px){.nav-links{gap:15px}.nav-links a{letter-spacing:.1em}}
