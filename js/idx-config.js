@@ -2,7 +2,10 @@
    Every listing / home-search link on the site carries data-idx-key="<section>".
    Each section points to the /search/ placeholder until Joe's MLS IDX feed is live.
    TO GO LIVE: replace "/search/" for a section with that section's IDX saved-search URL.
-   Any section left as "/search/" keeps showing the placeholder page. */
+   Any section left as "/search/" keeps showing the placeholder page.
+   DRAFT parameterized URLs (NOT LIVE, NOT LOADED) are saved in /js/idx-pending-map.json;
+   parameter names there are a draft from the Research bot and must be confirmed with the IDX vendor.
+   Key families: golf-<club> (per club), wellen-park-<neighborhood>, area-<area>, <community slug>, <builder slug>. */
 window.JM_IDX = {
   "placeholder": "/search/",
   "sections": {
@@ -54,6 +57,24 @@ window.JM_IDX = {
     "gated": "/search/",
     "gladstone-park-villas-sarasota": "/search/",
     "golf": "/search/",
+    "golf-boca-royale": "/search/",
+    "golf-calusa": "/search/",
+    "golf-esplanade-lwr": "/search/",
+    "golf-heritage-oaks": "/search/",
+    "golf-lakewood-national": "/search/",
+    "golf-lakewood-ranch-country-club": "/search/",
+    "golf-laurel-oak": "/search/",
+    "golf-longboat-key-club": "/search/",
+    "golf-plantation": "/search/",
+    "golf-ritz-carlton-members-club": "/search/",
+    "golf-the-concession": "/search/",
+    "golf-the-founders-club": "/search/",
+    "golf-the-meadows": "/search/",
+    "golf-the-oaks-club": "/search/",
+    "golf-tpc-prestancia": "/search/",
+    "golf-university-park": "/search/",
+    "golf-venice-golf-country-club": "/search/",
+    "golf-wellen-park-golf-country-club": "/search/",
     "gracewater-at-sarasota": "/search/",
     "grand-palm-venice": "/search/",
     "grand-park-sarasota": "/search/",
@@ -68,7 +89,10 @@ window.JM_IDX = {
     "kb-home-parrish": "/search/",
     "kingfisher-estates-at-waterside-lakewood-ranch": "/search/",
     "kolter-homes-cresswind-lakewood-ranch": "/search/",
+    "lake-club-lakewood-ranch": "/search/",
     "lakeview-crossing-sarasota": "/search/",
+    "lakewood-ranch": "/search/",
+    "lakewood-ranch-55-plus": "/search/",
     "leasebacks": "/search/",
     "lee-wetherington-homes-sarasota-manatee": "/search/",
     "legacy-groves-nokomis": "/search/",
@@ -134,6 +158,22 @@ window.JM_IDX = {
     "vistera-of-venice": "/search/",
     "waterbury-park-lakewood-ranch": "/search/",
     "waterfront": "/search/",
+    "wellen-park": "/search/",
+    "wellen-park-ashcombe": "/search/",
+    "wellen-park-boca-royale": "/search/",
+    "wellen-park-brightmore": "/search/",
+    "wellen-park-edgewater": "/search/",
+    "wellen-park-esplanade": "/search/",
+    "wellen-park-esplanade-condos": "/search/",
+    "wellen-park-everly": "/search/",
+    "wellen-park-golf-country-club": "/search/",
+    "wellen-park-lakespur": "/search/",
+    "wellen-park-madera": "/search/",
+    "wellen-park-oakbend": "/search/",
+    "wellen-park-palmera": "/search/",
+    "wellen-park-sunstone": "/search/",
+    "wellen-park-sunstone-lakeside": "/search/",
+    "wellen-park-westlake": "/search/",
     "wild-blue-at-waterside-lakewood-ranch": "/search/",
     "wildleaf-at-north-river-ranch": "/search/",
     "william-ryan-homes-parrish": "/search/",
