@@ -560,3 +560,14 @@ All sources opened December 11, 2026 unless noted. Link status checked by curl t
 - Not published or not verified, so not stated: warranty terms for David Weekley, Homes by Towne, Homes by WestBay, Toll Brothers (Florida), Sam Rodgers, and builders with no warranty line in the builder facts file.
 - Link policy (Joe, Dec 11, 2026): no links to other agents, brokerages, teams, their blogs, or other real estate portals. Removed zillow.com, realtor.com and fastexpert.com links. Builder, developer, club, government and public-source links stay.
 - A leaseback post for an excluded-area community was taken down: redirect stub to the new construction hub, noindex, removed from sitemap, llms.txt, blog index and the internal links.
+
+## Batch 7b (Dec 11, 2026): Wellen Park restored as its own area, IDX-ready links
+- Wellen Park facts on /areas/wellen-park/ come from the developer's own site (wellenpark.com), read Dec 11, 2026: https://wellenpark.com/ and its FAQ, neighborhoods, builders, golf and amenities pages. Saved copies: research/b7b/.
+  - 11,000 acres (7,000 undeveloped); 22,000 homes and 60,000+ residents at buildout; west of I-75, reached from US 41 and River Road; Welcome Center 12275 Mercado Drive, Venice, FL 34293.
+  - Beaches under a 15-minute drive; 30+ miles of trails; Downtown Wellen; Sarasota County schools.
+  - West Villages Improvement District covers part, not all, of Wellen Park. HOA fees vary by neighborhood and are not published centrally ("Not published").
+  - Golf: Boca Royale Golf & Country Club; Wellen Park Golf & Country Club.
+  - Neighborhood list and starting prices from the developer's neighborhood pages; Westlake and Edgewater have no published price.
+- Photo: "CoolToday Park from Center Field.jpg" by Nemov, CC BY-SA 4.0, Wikimedia Commons (near Downtown Wellen). Credited on the page and /photo-credits/.
+- The Wellen Park leaseback post was restored from its pre-batch-7 state (df4cfdf); its facts are unchanged.
+- IDX-ready links: /js/idx-config.js maps each section key to an IDX URL; all currently point to /search/ (placeholder). /js/idx-links.js applies the map to every a[data-idx-key].

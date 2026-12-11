@@ -295,3 +295,8 @@ button.btn.primary{border:0}
 @media (min-width:1180px) and (max-width:1499px){.nav-links{gap:15px}.nav-links a{letter-spacing:.1em}}
 .article-body .idx-hold h2{color:#fff;margin:0 0 8px;font-size:1.35rem}
 .article-body .idx-community{margin-top:34px}
+
+/* Batch 7b: prominent Search Homes nav item */
+.nav-links a.nav-search,.nav-menu nav a.nav-search{background:var(--gold);color:var(--navy);font-weight:700;border-radius:3px;border-bottom:0;padding:8px 14px}
+.nav-links a.nav-search:hover,.nav-menu nav a.nav-search:hover{background:var(--gold-lt);color:var(--navy)}
+.nav-menu nav a.nav-search{margin:6px 12px;text-align:center}
