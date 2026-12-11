@@ -200,3 +200,144 @@ All URLs below were opened on December 11, 2026 unless noted. Each page's own "S
 - Fetches that returned 403 or failed on Dec 11: scgov.net and sarasotacountyparks.com (Siesta Beach), sarasotafl.gov (St. Armands Circle), library.municode.com (the GBSL code section; it is cited from the earlier Dec 7 copy), bkyc.org (Bird Key Yacht Club; it has no golf course anyway), the Lakewood Ranch IDA site mylwr.com (a JS app, so its facts come from the search-indexed text), and the Lakewood National, Waterlefe, Founders Club and Rosedale domains, which are parked or redirect. None of these fetches was needed for a number that appears on a page.
 - Reused from earlier passes: the Longboat Key Club fee figures and The Concession history come from the Dec 7 pass (blog guides); the area-page photos and credits come from the Nov 30 pass. They were re-checked where the page was reachable.
 - The existing /reviews/ page shows "North Port, FL" in three verbatim Realtor.com review captions. Those captions were left as they are, because they are client reviews and not service-area claims. Joe can decide.
+
+
+## Batch 2 (December 11, 2026): golf communities, guides and hub
+
+Every fact on the batch 2 pages comes from the sources below, fetched December 11, 2026. Where a figure is not published, the page says "not published". Research text is in research/g, research/g2 and research/.
+
+### /laurel-oak-country-club-homes/
+- Laurel Oak Country Club, Membership (member-owned, categories, FAQ, contacts): https://www.laureloak.com/membership
+- Laurel Oak Country Club, The Player Course: https://www.laureloak.com/the-player-course
+- Laurel Oak Country Club, The Jones Course (2005 redesign, 2026 refurbishment): https://www.laureloak.com/the-jones-course
+- Laurel Oak Country Club, Lifestyles: https://www.laureloak.com/lifestyles
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+
+### /university-park-country-club-homes/
+- University Park Country Club, home page (27 holes, secured staffed entrance, racquets): https://www.universitypark-fl.com/
+- University Park Country Club, About (who can join, 27 holes): https://www.universitypark-fl.com/Country_Club/About_University_Park
+- University Park Country Club, Our Memberships (categories, summer): https://www.universitypark-fl.com/Country_Club/Our_Memberships
+- University Park Country Club, Golf (Ron Garl, public daily fee, 14-day member tee times): https://www.universitypark-fl.com/Golf
+- University Park Country Club, Golf Rates (daily-fee terms): https://www.universitypark-fl.com/Golf/Golf_Rates
+- University Park Country Club, Racquets and Wellness: https://www.universitypark-fl.com/Racquets_Fitness
+- University Park, Community Information booklet 2026 (PDF): https://www.universitypark-fl.com/getmedia/b1ea7265-2c75-4e64-9a57-eafca1487ae3/2026_UPCAI_Community_Info_REV_SEPT_2026.aspx
+- Florida Statutes (2026) s. 720.401, Prospective purchasers; disclosure; contract cancellation: https://www.flsenate.gov/Laws/Statutes/2026/720.401
+
+### /tpc-prestancia-homes/
+- TPC Prestancia, home page (36 holes, 565 acres, gated community, Sports Club, Heritage Golf Group): https://www.tpcprestancia.com/
+- TPC Prestancia, Golf (non-equity, courses, history, renovation): https://www.tpcprestancia.com/golf
+- TPC Prestancia, About Us (Palmer Ranch, fourteen neighborhoods, Sports Club 2025, Audubon): https://www.tpcprestancia.com/about-us
+- TPC Prestancia, Membership (classifications, TPC Passport, Heritage network): https://www.tpcprestancia.com/membership
+
+### /the-concession-golf-club-homes/
+- The Concession Golf Club, History (Nicklaus and Jacklin, 2006, no houses, tournaments): https://theconcession.com/history/
+- The Concession Golf Club, The Club (18-hole, Gimme par-3, Snake Acre putting, address): https://theconcession.com/the-club/
+- The Concession Golf Club, Guest Information (rules, dress, contact): https://theconcession.com/guest-information/
+
+### /ritz-carlton-members-club-sarasota/
+- The Ritz-Carlton Members Club, Sarasota, home page (three clubs, no homes on perimeter, spa and fitness): https://www.rcmcsarasota.com/
+- The Ritz-Carlton Members Club, Sarasota, Golf (Fazio, 315 acres): https://www.rcmcsarasota.com/Default.aspx?p=DynamicModule&pageid=407088&ssid=334580&vnf=1
+- The Ritz-Carlton Members Club, Sarasota, Beach Club (Ridley’s Porch): https://www.rcmcsarasota.com/Default.aspx?p=DynamicModule&pageid=407094&ssid=334586&vnf=1
+- The Ritz-Carlton Members Club, Sarasota, Spa: https://www.rcmcsarasota.com/Default.aspx?p=DynamicModule&pageid=407096&ssid=334588&vnf=1
+- The Ritz-Carlton Members Club, Sarasota, Membership styles (Platinum, Gold, Sterling and others): https://www.rcmcsarasota.com/Default.aspx?p=DynamicModule&pageid=407085&ssid=334577&vnf=1
+- The Ritz-Carlton Members Club, Sarasota, Request Information (waitlist, two years): https://www.rcmcsarasota.com/Default.aspx?p=DynamicModule&pageid=407087&ssid=334579&vnf=1
+
+### /the-founders-club-sarasota-homes/
+- The Founders Golf Club, Real Estate (275 cap, 262 homes, HOA fees, gate, how club and HOA differ): https://thefoundersgolfclub.com/real-estate
+- The Founders Golf Club, Membership (Signature and Social): https://thefoundersgolfclub.com/membership
+- The Founders Golf Club, Our Course (7,094 yards, par 72): https://thefoundersgolfclub.com/our-course
+- The Founders Golf Club, Andrew Green Renovation (February to October 2027): https://thefoundersgolfclub.com/course-renovation
+- The Founders Golf Club, Our Club (member-owned, 275 memberships): https://thefoundersgolfclub.com/club-experience/our-club
+- The Founders Golf Club, Membership Guide: https://thefoundersgolfclub.com/membership-guide
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+
+### /heritage-oaks-golf-and-country-club-homes/
+- Heritage Oaks Golf & Country Club, Real Estate (850 homes, member-owned, one-time contribution, home styles and sizes): https://www.heritageoaksgcc.com/real-estate
+- Heritage Oaks, Our Story (850 homes, 25 lakes and ponds, 100% member-owned): https://www.heritageoaksgcc.com/our-story
+- Heritage Oaks, Golf (multiple tees, July closure, Tee Side Patio): https://www.heritageoaksgcc.com/golf
+- Heritage Oaks, Amenities (five pools, four Hydro-Grid courts, gate): https://www.heritageoaksgcc.com/amenities
+- Heritage Oaks, Tennis: https://www.heritageoaksgcc.com/tennis
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+
+### /plantation-golf-and-country-club-venice-homes/
+- Plantation Golf & Country Club, Our Club (36 holes, Ron Garl, LPGA qualifying): https://www.plantationgcc.com/our-club
+- Plantation Golf & Country Club, Golf (Bobcat 1982, Panther 1987): https://www.plantationgcc.com/web/pages/golf
+- Plantation Golf & Country Club, Membership (types, how fees work, amenities): https://www.plantationgcc.com/membership
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+
+### /venice-golf-and-country-club-homes/
+- The Venice Golf and Country Club, Home (gated, member-owned, 587 properties, 2015 renovation, non-resident memberships): https://venicegolfandcc.com/Home.html
+- The Venice Golf and Country Club, Message Brochure (membership contact): https://venicegolfandcc.com/MessageBrochure.html
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+
+### /lakewood-national-golf-club-homes/
+- Lakewood National Golf Club, Home: https://www.lakewoodnationalgc.com/
+- Lakewood National Golf Club, Amenities (tennis, fitness, gated, lawns maintained): https://www.lakewoodnationalgc.com/amenities
+- Lakewood National Golf Club, Golf Course Details (36 holes, Palmer): https://www.lakewoodnationalgc.com/golf-course-details
+- Lakewood Ranch Stewardship District, Fiscal Year 2027 Assessment Schedule (PDF): https://lakewoodranchstewardship.com/wp-content/uploads/2026/10/fy27-lrsd-annual-assessments-1.pdf
+
+### /calusa-country-club-lakewood-ranch-homes/
+- Lakewood Ranch, Calusa Country Club village page (bundled golf, HOA $525 to $810, price ranges): https://lakewoodranch.com/our-villages/calusa-country-club/
+- Lakewood Ranch Stewardship District, FY2027 Assessment Schedule (Calusa Series 2025 and Taylor Ranch 2023 bonds): https://lakewoodranchstewardship.com/wp-content/uploads/2026/10/fy27-lrsd-annual-assessments-1.pdf
+- Lakewood Ranch HOA, CDD and club fees by community (my guide): /areas/lakewood-ranch/
+
+### /golf-membership-equity-vs-non-equity/
+- The Oaks Club, Membership (mandatory, Board of Equity Members): https://www.theoaksclub.com/membership
+- The Founders Golf Club, Real Estate (275 cap, member-owned): https://thefoundersgolfclub.com/real-estate
+- Heritage Oaks, Real Estate (membership with every home): https://www.heritageoaksgcc.com/real-estate
+- TPC Prestancia, Golf (non-equity): https://www.tpcprestancia.com/golf
+- Longboat Key Club, Membership (non-equity, fees): https://longboatkeyclub.clubhouseonline-e3.com/Membership
+- Venice Golf and Country Club, Home: https://venicegolfandcc.com/Home.html
+- Plantation Golf & Country Club, Membership: https://www.plantationgcc.com/membership
+- Florida Statutes (2026) s. 720.401, Disclosure summary and contract cancellation: https://www.flsenate.gov/Laws/Statutes/2026/720.401
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+- Florida Statutes (2026) s. 720.303, Association budgets and official records: https://www.flsenate.gov/Laws/Statutes/2026/720.303
+
+### /golf-communities-bundled-vs-optional-membership/
+- Heritage Oaks, Real Estate: https://www.heritageoaksgcc.com/real-estate
+- The Oaks Club, Membership: https://www.theoaksclub.com/membership
+- Lakewood National Golf Club, Home: https://www.lakewoodnationalgc.com/
+- Lakewood Ranch, Calusa Country Club village page: https://lakewoodranch.com/our-villages/calusa-country-club/
+- The Founders Golf Club, Real Estate: https://thefoundersgolfclub.com/real-estate
+- University Park Country Club, About: https://www.universitypark-fl.com/Country_Club/About_University_Park
+- Laurel Oak Country Club, Membership: https://www.laureloak.com/membership
+- Lakewood Ranch Golf & Country Club: https://www.lakewoodranchgolf.com/
+- The Concession Golf Club, History: https://theconcession.com/history/
+- The Ritz-Carlton Members Club, Sarasota: https://www.rcmcsarasota.com/
+- Venice Golf and Country Club, Home: https://venicegolfandcc.com/Home.html
+- Longboat Key Club, Membership: https://longboatkeyclub.clubhouseonline-e3.com/Membership
+- Florida Statutes (2026) s. 720.30851, Estoppel certificates: https://www.flsenate.gov/Laws/Statutes/2026/720.30851
+
+### /cost-of-golf-living-sarasota-vs-lakewood-ranch/
+- Longboat Key Club, Membership (initiation and dues): https://longboatkeyclub.clubhouseonline-e3.com/Membership
+- The Founders Golf Club, Real Estate (HOA): https://thefoundersgolfclub.com/real-estate
+- University Park Country Club, Golf Rates: https://www.universitypark-fl.com/Golf/Golf_Rates
+- Lakewood Ranch, Calusa Country Club village page: https://lakewoodranch.com/our-villages/calusa-country-club/
+- Lakewood Ranch Stewardship District, FY2027 Assessment Schedule (PDF): https://lakewoodranchstewardship.com/wp-content/uploads/2026/10/fy27-lrsd-annual-assessments-1.pdf
+- Heritage Oaks, Real Estate: https://www.heritageoaksgcc.com/real-estate
+- Lakewood Ranch HOA, CDD and club fees by community (my guide): /areas/lakewood-ranch/
+- Florida Statutes (2026) s. 720.303, Association budgets and official records: https://www.flsenate.gov/Laws/Statutes/2026/720.303
+
+### /best-golf-communities-snowbirds-retirees-sarasota/
+- Heritage Oaks, Real Estate (lock-and-leave housing): https://www.heritageoaksgcc.com/real-estate
+- Lakewood National Golf Club, Amenities (maintained lawns, gate): https://www.lakewoodnationalgc.com/amenities
+- University Park Country Club, Our Memberships (Summer): https://www.universitypark-fl.com/Country_Club/Our_Memberships
+- Plantation Golf & Country Club, Membership: https://www.plantationgcc.com/membership
+- The Ritz-Carlton Members Club, Sarasota, Membership styles and Request Information: https://www.rcmcsarasota.com/Default.aspx?p=DynamicModule&pageid=407087&ssid=334579&vnf=1
+- Longboat Key Club, Membership (Social golf allowances): https://longboatkeyclub.clubhouseonline-e3.com/Membership
+- Laurel Oak Country Club, Membership (reciprocity): https://www.laureloak.com/membership
+- TPC Prestancia, Membership (TPC Passport): https://www.tpcprestancia.com/membership
+
+### Conflicts, omissions and judgment calls (batch 2)
+- Plantation G&CC: the club's about page says 13 Har-Tru tennis courts (five lit) and its membership page says 12 (five lit). The tennis court count is left out.
+- The Founders Club: the course page says "no roads to cross", the home page says "only one road to cross all day". The road claim is left out; "core design with homes set well back" is used instead. The club's membership guide says it has "three membership options with clear joining fees and dues" but the amounts are not on the public pages, so no fees are shown.
+- The Oaks Club tennis court count conflicts across the club's pages (carried over from batch 1); it is not quoted.
+- Venice Golf & CC: the club's site footer says Copyright 2011 and the newest featured post is dated 5/31/2017. The page uses only what the site states, flags the age on the page and sends buyers to the membership director for current terms.
+- Lakewood National: the club's golf course page still carries launch-era wording ("soon will become", "brand new course"). The page flags this. Club dues and HOA fees are not published; the FY2027 district assessment range ($1,684.43 to $2,787.11) is the figure already on /areas/lakewood-ranch/.
+- Calusa: below the $1M focus, kept as the bundled-golf comparison. District figures are the gross debt-service lines for the Calusa Series 2025 and Taylor Ranch 2023 bonds on the Stewardship District FY2027 schedule; O&M is described, not added, because the schedule lists the bonds separately.
+- Ritz-Carlton Members Club: the club's request-information page said on Dec 11, 2026 that all categories are full with an estimated two-year wait. Dated on the page. No fees are published.
+- TPC Prestancia: the club's timeline gives 2007 for the Heritage Golf Group acquisition; the about page says the 2025 Sports Club acquisition happened "under the ownership of Heritage Golf Group". Both are attributed to the club.
+- The Concession: the club does not publish membership or HOA information. The phrase "privately owned" is the club's; equity status is not stated.
+- Not built: Esplanade G&CC at Lakewood Ranch (Taylor Morrison lists it sold out; no current club terms), Meadows Country Club (site did not load), Bird Key Yacht Club (not golf). Listed on the hub with the reason.
+- Equity vs non-equity: the guide gives a general definition and does not cite a statute for the terms; the Florida statutes it cites (720.303, 720.401, 720.30851) are the HOA-side rules only.
+- Cost guide: the only arithmetic is Calusa's monthly HOA converted to annual ($525 x 12 = $6,300; $810 x 12 = $9,720), marked "my arithmetic" on the page.

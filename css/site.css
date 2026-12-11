@@ -293,3 +293,5 @@ button.btn.primary{border:0}
 .nav-links{flex-wrap:wrap;row-gap:0}
 @media (min-width:760px) and (max-width:1179px){.nav-menu{display:block}.nav-links{display:none}}
 @media (min-width:1180px) and (max-width:1499px){.nav-links{gap:15px}.nav-links a{letter-spacing:.1em}}
+.article-body .idx-hold h2{color:#fff;margin:0 0 8px;font-size:1.35rem}
+.article-body .idx-community{margin-top:34px}
