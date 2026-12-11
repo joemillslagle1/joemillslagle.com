@@ -962,44 +962,49 @@
    "type": "Flex cash"
   },
   {
-   "communities": [],
+   "communities": [
+    "eastlyn-bradenton",
+    "emerald-landing-at-waterside-lakewood-ranch",
+    "gracewater-at-sarasota",
+    "lakeview-crossing-sarasota",
+    "crescent-creek-at-north-river-ranch-parrish",
+    "seaflower-bradenton"
+   ],
    "builder": "David Weekley Homes",
    "title": "Employee discount event",
    "details": "7% off the base price of the home, capped at $40,000",
    "dates": "Purchases September 1 to December 31, 2026",
-   "conditions": "Does not apply to options, lot premiums or other incentives; not valid with any other offer; present it before signing the contract",
+   "conditions": "The page calls it a special employee discount. It does not apply to options, lot premiums or other incentives, is not valid with any other offer, and must be presented before signing; ask Weekley who qualifies. Applies to select homes in the Tampa, Manatee and Sarasota areas.",
    "expires": "2026-12-31",
    "source_url": "https://www.davidweekleyhomes.com/promo/employee-pricing-tam",
    "source_label": "David Weekley Homes, employee pricing event",
    "checked": "2026-12-11",
-   "type": "Base-price discount",
-   "community_name": "Waterside: Emerald Landing",
-   "link": "/luxury-new-construction-homes-sarasota-lakewood-ranch/#emerald-landing"
+   "type": "Base-price discount"
   },
   {
-   "communities": [],
+   "communities": [
+    "cresswind-lakewood-ranch"
+   ],
    "builder": "Kolter Homes",
-   "title": "Headline only",
-   "details": "&ldquo;Savings up to $100k&rdquo;",
-   "dates": "Not stated",
-   "conditions": "Only the headline is posted on the Lakewood Ranch builders page; confirm terms with the builder",
-   "expires": null,
-   "source_url": "https://lakewoodranch.com/our-homes/builders/",
-   "source_label": "Lakewood Ranch, builders and incentives",
+   "title": "Savings up to $100,000",
+   "details": "Savings up to $100,000 on eligible homes",
+   "dates": "Contracts signed by December 31, 2026",
+   "conditions": "Promotion is available on eligible homes designated by Kolter; terms vary by community and home; Kolter may change or withdraw it without notice; rate offers are limited to select quick move-in and to-be-built homes",
+   "expires": "2026-12-31",
+   "source_url": "https://www.kolterhomes.com/new-homes/sarasota-bradenton-cresswind-lakewood-ranch/",
+   "source_label": "Kolter Homes, Cresswind Lakewood Ranch",
    "checked": "2026-12-11",
-   "type": "Headline only",
-   "community_name": "Cresswind Lakewood Ranch",
-   "link": null
+   "type": "Savings (amount varies)"
   },
   {
    "communities": [
     "shellstone-at-waterside-lakewood-ranch"
    ],
    "builder": "Homes by Towne",
-   "title": "Design credit (flyer dated through Oct 31, 2026)",
+   "title": "Design credit (ended October 31, 2026)",
    "details": "Up to $40,000 in design selections on to-be-built homes; free washer, dryer and refrigerator on quick move-in villas",
-   "dates": "The developer's village page still shows this headline, but the linked flyer says it was valid through October 31, 2026",
-   "conditions": "Confirm it is still in effect before relying on it",
+   "dates": "Ended October 31, 2026",
+   "conditions": "The linked flyer is dated through October 31, 2026 and the offer has ended. I found no replacement offer on the builder's Shellstone page on December 11, 2026.",
    "expires": "2026-10-31",
    "source_url": "https://lakewoodranch.com/wp-content/uploads/2024/02/Shellstone-Oct-Incentives.pdf",
    "source_label": "Homes by Towne flyer, Shellstone (hosted by Lakewood Ranch)",
@@ -1020,6 +1025,270 @@
    "source_label": "Lennar flyer, Stillwater (hosted by Lakewood Ranch)",
    "checked": "2026-12-11",
    "type": "Closing-cost credit, package"
+  },
+  {
+   "communities": [
+    "star-farms-at-lakewood-ranch",
+    "longmeadow-at-north-river-ranch",
+    "oakfield-trails-parrish",
+    "longleaf-at-grand-park-sarasota",
+    "crosswind-ranch-parrish"
+   ],
+   "builder": "Homes by WestBay",
+   "title": "Design Studio credit, Artisan Series",
+   "details": "Up to $100,000 toward design selections, rate buydowns and/or closing costs on select to-be-built Artisan Series homes",
+   "dates": "Purchase agreement signed by December 31, 2026",
+   "conditions": "Buyer must use a WestBay preferred lender and spend at least $100,000 in the WestBay Design Studio; the disclaimer says it can or cannot be combined with other offers, so ask; the offer page is worded for the Tampa Bay area, so confirm it applies to the community",
+   "expires": "2026-12-31",
+   "source_url": "https://www.homesbywestbay.com/mlp/tbthisistheone",
+   "source_label": "Homes by WestBay, This Is The One offer page",
+   "checked": "2026-12-11",
+   "type": "Design-center credit"
+  },
+  {
+   "communities": [
+    "star-farms-at-lakewood-ranch",
+    "longmeadow-at-north-river-ranch",
+    "oakfield-trails-parrish",
+    "longleaf-at-grand-park-sarasota",
+    "crosswind-ranch-parrish"
+   ],
+   "builder": "Homes by WestBay",
+   "title": "5.5% special financing on quick move-in homes",
+   "details": "5.250% initial rate on an FHA or VA 5/1 ARM (7.24% APR FHA; 6.69% APR VA) or 5.50% on a conventional 7/6 ARM (6.37% APR), on select quick move-in homes",
+   "dates": "Purchase agreement signed and approved by December 31, 2026",
+   "conditions": "Preferred lender only; limited funds, first come first served; payments may increase after the fixed period; not an offer to lend",
+   "expires": "2026-12-31",
+   "source_url": "https://www.homesbywestbay.com/mlp/quickmoveinsavings",
+   "source_label": "Homes by WestBay, quick move-in financing offer",
+   "checked": "2026-12-11",
+   "type": "Rate offer (ARM)"
+  },
+  {
+   "communities": [
+    "seaire-parrish"
+   ],
+   "builder": "Perry Homes",
+   "title": "Flex Cash offer",
+   "details": "Up to $50,000 in Flex Cash on select homes",
+   "dates": "Not stated",
+   "conditions": "Terms and dates are behind the offer link on Perry's community page; ask Perry for the written terms",
+   "expires": null,
+   "source_url": "https://www.perryhomes.com/new-homes/florida/tampa/sanctuary-at-seaire",
+   "source_label": "Perry Homes, Sanctuary at Seaire",
+   "checked": "2026-12-11",
+   "type": "Flex cash"
+  },
+  {
+   "communities": [
+    "crosswind-ranch-parrish",
+    "windwater-parrish"
+   ],
+   "builder": "Mattamy Homes",
+   "title": "FHA 5/1 ARM plus closing costs",
+   "details": "4.875% (6.619% APR) FHA 5/1 ARM for years 1 to 5 and all closing costs covered (lender, title, government, appraisal and credit report fees) on select quick move-in homes",
+   "dates": "Contracts December 1 to December 20, 2026; close on or before January 31, 2027",
+   "conditions": "Must use Mattamy Home Funding, LLC; the APR example assumes a $472,000 price, 3.5% down and a 680 credit score; payments can change after year 5",
+   "expires": "2026-12-20",
+   "source_url": "https://mattamyhomes.com/florida/bradenton/promos/move",
+   "source_label": "Mattamy Homes, Bradenton move-in offer",
+   "checked": "2026-12-11",
+   "type": "Rate offer (ARM) and closing costs"
+  },
+  {
+   "communities": [
+    "creekside-at-rutland-ranch-parrish"
+   ],
+   "builder": "KB Home",
+   "title": "Rate banner",
+   "details": "Rates as low as 4.99% (5.781% APR) on a 5/1 FHA ARM",
+   "dates": "Not stated",
+   "conditions": "Only the banner headline is on the community page; terms, lender and dates are not published there, so confirm them in writing",
+   "expires": null,
+   "source_url": "https://www.kbhome.com/new-homes-sarasota-bradenton/creekside-at-rutland-ranch",
+   "source_label": "KB Home, Creekside at Rutland Ranch",
+   "checked": "2026-12-11",
+   "type": "Rate offer (ARM)"
+  },
+  {
+   "communities": [
+    "oakfield-trails-parrish"
+   ],
+   "builder": "Ashton Woods",
+   "title": "Fixed-rate banner",
+   "details": "5.875% (6.01% APR) fixed rate",
+   "dates": "Not stated",
+   "conditions": "Only the banner headline is on the community page; terms, loan program and dates are not published there, so confirm them in writing",
+   "expires": null,
+   "source_url": "https://www.ashtonwoods.com/tampa/oakfield-trails",
+   "source_label": "Ashton Woods, Oakfield Trails",
+   "checked": "2026-12-11",
+   "type": "Rate offer (fixed)"
+  },
+  {
+   "communities": [
+    "seaflower-bradenton",
+    "creeks-edge-at-twin-rivers-parrish",
+    "seaire-parrish",
+    "grand-park-sarasota",
+    "hawkstone-sarasota",
+    "cassata-lakes-venice",
+    "vistera-of-venice",
+    "sandpiper-pointe"
+   ],
+   "builder": "M/I Homes",
+   "title": "Holiday of Homes",
+   "details": "Savings up to $160,000 on select quick move-in homes, plus up to $10,000 toward closing costs on select quick move-in homes",
+   "dates": "Through the end of 2026; homes must be able to close by year end",
+   "conditions": "New contracts only; not combinable with other offers; amounts vary by home and community; the $10,000 is limited to agency seller-contribution limits (3% to 6%) and may require M/I Financial",
+   "expires": "2026-12-31",
+   "source_url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/holiday-of-homes",
+   "source_label": "M/I Homes, Holiday of Homes",
+   "checked": "2026-12-11",
+   "type": "Price reduction and closing-cost credit"
+  },
+  {
+   "communities": [
+    "seaflower-bradenton",
+    "creeks-edge-at-twin-rivers-parrish",
+    "seaire-parrish",
+    "grand-park-sarasota",
+    "hawkstone-sarasota",
+    "cassata-lakes-venice",
+    "vistera-of-venice",
+    "sandpiper-pointe"
+   ],
+   "builder": "M/I Homes",
+   "title": "4.875% 7/6 ARM",
+   "details": "4.875% rate (5.914% APR) on a 30-year conventional 7/6 ARM, fixed for 7 years",
+   "dates": "New contracts on or after December 2, 2026; close by January 29, 2027",
+   "conditions": "Primary residence; minimum 720 FICO, no exceptions; the example assumes a $500,000 price and 20% down; the rate can adjust after year 7; replaces the earlier November window",
+   "expires": "2027-01-29",
+   "source_url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/lower-payments",
+   "source_label": "M/I Homes, lower payments offers",
+   "checked": "2026-12-11",
+   "type": "Rate offer (ARM)"
+  },
+  {
+   "communities": [
+    "seaflower-bradenton",
+    "creeks-edge-at-twin-rivers-parrish",
+    "seaire-parrish",
+    "grand-park-sarasota",
+    "hawkstone-sarasota",
+    "cassata-lakes-venice",
+    "vistera-of-venice",
+    "sandpiper-pointe"
+   ],
+   "builder": "M/I Homes",
+   "title": "5.875% fixed rate",
+   "details": "5.875% rate (6.037% APR) on a 30-year fixed conventional loan, on select quick move-in homes",
+   "dates": "New contracts on or after September 14, 2026; close by January 29, 2027",
+   "conditions": "Through M/I Financial; minimum 720 credit score; the example assumes a $499,990 price; the page also lists closing-cost help up to $7,500 for buyers who use M/I Financial",
+   "expires": "2027-01-29",
+   "source_url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/lower-payments",
+   "source_label": "M/I Homes, lower payments offers",
+   "checked": "2026-12-11",
+   "type": "Rate offer (fixed)"
+  },
+  {
+   "communities": [
+    "bungalow-walk-at-waterside-lakewood-ranch"
+   ],
+   "builder": "Dream Finders Homes",
+   "title": "Jet HomeLoans rate banner",
+   "details": "Interest rates starting at 2.99% (5.959% APR) when financing through Jet HomeLoans",
+   "dates": "Not stated",
+   "conditions": "The builder's example is an FHA 30-year loan with a 2/1 buydown, 640 FICO and a $400,000 price: year 1 at 2.99%, rising in later years; Jet is a Dream Finders affiliate; see the builder's sales event page for full terms",
+   "expires": null,
+   "source_url": "https://dreamfindershomes.com/new-homes/fl/lakewood-ranch/bungalow-walk-at-lakewood-ranch/",
+   "source_label": "Dream Finders Homes, Bungalow Walk",
+   "checked": "2026-12-11",
+   "type": "Rate offer (buydown)"
+  },
+  {
+   "communities": [
+    "broadleaf-parrish",
+    "sageleaf-at-grand-park-sarasota"
+   ],
+   "builder": "SimplyDwell Homes",
+   "title": "Unwrap the Holidays",
+   "details": "$25,000 Your Way toward eligible closing costs, available upgrades or other builder-approved options, plus an appliance package and a blinds package at no extra cost",
+   "dates": "Not stated",
+   "conditions": "Applies to the homes tagged on SimplyDwell's promotions page; the page shows no end date or terms, so confirm them in writing",
+   "expires": null,
+   "source_url": "https://simplydwellhomes.com/promotions/",
+   "source_label": "SimplyDwell Homes, promotions",
+   "checked": "2026-12-11",
+   "type": "Flex credit and packages"
+  },
+  {
+   "communities": [
+    "aqua-bradenton",
+    "hampton-lakes-sarasota",
+    "legends-bay-bradenton",
+    "river-preserve-estates-parrish",
+    "the-laurels-parrish",
+    "the-willows-parrish",
+    "artisan-at-watercolor-place-bradenton",
+    "inspiration-at-watercolor-place-bradenton",
+    "reflection-villas-at-watercolor-place-bradenton"
+   ],
+   "builder": "Medallion Home",
+   "title": "Home for the Holidays: Holiday Flex Cash",
+   "details": "Up to $75,000 in Holiday Flex Cash toward home customizations, design options and upgrades, a pool, or closing costs",
+   "dates": "Limited time; no end date shown",
+   "conditions": "Qualifying new purchases in participating communities; amount and eligible uses vary by home, homesite and community; closing-cost help follows lender guidelines",
+   "expires": null,
+   "source_url": "https://medallionhome.com/promotions/",
+   "source_label": "Medallion Home, promotions",
+   "checked": "2026-12-11",
+   "type": "Flex cash"
+  },
+  {
+   "communities": [
+    "river-preserve-estates-parrish"
+   ],
+   "builder": "William Ryan Homes",
+   "title": "Free bonus room",
+   "details": "Select floor plans at River Preserve Estates come with a free bonus room",
+   "dates": "Not stated",
+   "conditions": "Terms are behind the offer-details link; ask William Ryan for the written terms",
+   "expires": null,
+   "source_url": "https://www.williamryanhomes.com/sarasota-bradenton/parrish/river-preserve-estates",
+   "source_label": "William Ryan Homes, River Preserve Estates",
+   "checked": "2026-12-11",
+   "type": "Included feature"
+  },
+  {
+   "communities": [
+    "river-preserve-estates-parrish"
+   ],
+   "builder": "William Ryan Homes",
+   "title": "Year-end incentive",
+   "details": "Up to $30,000 toward closing costs and a rate buydown, a free outdoor kitchen and more",
+   "dates": "Ends December 31, 2026",
+   "conditions": "The page words it for participating Tampa Bay communities; confirm it applies to River Preserve Estates and what it includes",
+   "expires": "2026-12-31",
+   "source_url": "https://www.williamryanhomes.com/sarasota-bradenton/parrish/river-preserve-estates",
+   "source_label": "William Ryan Homes, River Preserve Estates",
+   "checked": "2026-12-11",
+   "type": "Closing-cost credit and buydown"
+  },
+  {
+   "communities": [
+    "river-preserve-estates-parrish"
+   ],
+   "builder": "William Ryan Homes",
+   "title": "4.99% interest rate",
+   "details": "A 4.99% interest rate on one move-in-ready home per community",
+   "dates": "Not stated",
+   "conditions": "Limited to one selected home per community; terms are behind the offer-details link; confirm which home qualifies",
+   "expires": null,
+   "source_url": "https://www.williamryanhomes.com/sarasota-bradenton/parrish/river-preserve-estates",
+   "source_label": "William Ryan Homes, River Preserve Estates",
+   "checked": "2026-12-11",
+   "type": "Rate offer"
   }
  ]
 }
