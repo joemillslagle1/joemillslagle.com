@@ -34,6 +34,14 @@ Pages list facts with the date they were checked. Fees, prices and terms change;
 - [Wellen Park Builders and Communities: Who Builds Where](https://joemillslagle.com/areas/wellen-park/builders-and-communities/): All 16 Wellen Park builders and the 15 neighborhoods they sell in, with published prices, status and golf.
 - [Englewood, FL Homes: New Communities, Storm Record, Taxes](https://joemillslagle.com/areas/englewood/): Sarasota County side of Englewood: Sandpiper Pointe and Boca Royale, the Milton surge record, Manasota Key Road and the tax bill lines.
 - [Parrish, FL New Homes: Communities, Taxes and Growth](https://joemillslagle.com/areas/parrish/): New-home communities in Parrish with builder prices, HOA and CDD as published, the 2026 Manatee millage by fire district, and the growth data.
+- [Casey Key, FL: Erosion, Setback, Bridge and Taxes](https://joemillslagle.com/areas/casey-key/): Sarasota County barrier island: the state erosion listing, the coastal setback line, the Blackburn Point Bridge study, the 2026 tax rate and what is not published.
+- [Anna Maria Island Homes: Taxes, Flood Rules, 50% Rule](https://joemillslagle.com/areas/anna-maria-island/): 2026 millage for Anna Maria, Holmes Beach and Bradenton Beach, the county flood discount, the 50% rule and what is not published.
+- [Palmer Ranch, Sarasota: Size, Taxes, Fees and Golf](https://joemillslagle.com/areas/palmer-ranch/): The 7,002-acre development, 14,200 approved homes, the 2026 tax rate, the master association fee, Census profile, TPC Prestancia and new homes.
+- [West of the Trail, Sarasota: Harbor Acres, Taxes, Flood](https://joemillslagle.com/areas/west-of-the-trail/): City of Sarasota neighborhoods west of US 41: the 2026 tax rate, the flood insurance discount and what is not published.
+- [Sapphire Shores, Sarasota: Bayfront Taxes and Flood Rules](https://joemillslagle.com/areas/sapphire-shores-mainland-bayfront/): City of Sarasota mainland bayfront: 2026 tax lines, the Golden Gate Point levy, the flood discount and what is not published.
+- [Skye Ranch, Sarasota: Two CDDs, Taxes and Leasebacks](https://joemillslagle.com/areas/skye-ranch/): The LT Ranch and LT Ranch South CDDs, the 2026 tax rate, Taylor Morrison communities, model-home leasebacks and what is not published.
+- [Country Club East, Lakewood Ranch: Taxes and District Fees](https://joemillslagle.com/areas/country-club-east-lakewood-ranch/): Manatee County: the 2026 millage and the FY2027 Stewardship District assessment by bond series and unit type.
+- [The Lake Club, Lakewood Ranch: Taxes and District Fees](https://joemillslagle.com/areas/the-lake-club-lakewood-ranch/): Manatee County: the 2026 millage and the FY2027 Stewardship District assessment by type and lot width.
 
 ## Florida buying rules: taxes, fees, flood and insurance
 
