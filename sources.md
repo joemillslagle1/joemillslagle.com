@@ -245,7 +245,8 @@ Every fact on the batch 2 pages comes from the sources below, fetched December 1
 ### /the-founders-club-sarasota-homes/
 - The Founders Golf Club, Real Estate (275 cap, 262 homes, HOA fees, gate, how club and HOA differ): https://thefoundersgolfclub.com/real-estate
 - The Founders Golf Club, Membership (Signature and Social): https://thefoundersgolfclub.com/membership
-- The Founders Golf Club, Our Course (7,094 yards, par 72): https://thefoundersgolfclub.com/our-course
+- The Founders Golf Club, Our Course (club page; yardage not used): https://thefoundersgolfclub.com/our-course
+- USGA National Course Rating Database, The Founders Golf Club, Black tee (7,007 yards, par 72)
 - The Founders Golf Club, Andrew Green Renovation (February to October 2027): https://thefoundersgolfclub.com/course-renovation
 - The Founders Golf Club, Our Club (member-owned, 275 memberships): https://thefoundersgolfclub.com/club-experience/our-club
 - The Founders Golf Club, Membership Guide: https://thefoundersgolfclub.com/membership-guide
@@ -604,3 +605,9 @@ All body citations are plain text (no outbound links). Saved copies: research/b9
 - /lakewood-ranch-vs-the-villages/: The Villages Pricing & Cost of Living sheet POV1009_1026 (Nov 2026; insurance line deliberately not reproduced); QuickFacts The Villages CDP (65+ 85.2%, income $77,622); Data USA / FURP (median age 74.1); RCLCO mid-2026.
 - /lakewood-ranch-cost-of-living/: county rates; LWR fee guide ranges (HOA $181-$900/mo, CDD $1,338.25-$5,442.75/yr); no premium figures.
 - Dropped as unverified: Rye Ranch Elementary opening, Rangeland High School, Englewood elevation project, Palmer Ranch/Villages CDD schedules, utilities and groceries, LWR county population split.
+
+## Batch 11 (Dec 12, 2026): golf course ratings
+- Course Rating, Slope Rating, par and yardage by tee: USGA National Course Rating Database (ncrdb.usga.org, course pages) and Florida State Golf Association club pages (Calusa, Lakewood National Commander and Piper, Esplanade at Azario, Plantation Panther, Laurel Oak Jones, Venice, Soleta, TPC Prestancia Stadium), read by the Research bot Dec 12, 2026 (research-library/topics/golf-course-ratings.csv, 582 joemillslagle.com rows, 39 layouts).
+- Par and yardage UNVERIFIED (shown as rating and slope only) for Commander, Piper, Azario, Panther, Jones, Venice, Soleta and TPC Stadium (par). Meadows Highlands: no rating found, left out. Calusa 12-hole course left out.
+- /hardest-golf-courses-sarasota-lakewood-ranch-slope-rating/: ranking is men's first-listed (back) tee; multi-nine clubs (Longboat Harbourside, University Park, Myakka Pines) show the highest-slope combination. USGA Handicap Manual definitions, Appendix G and the USGA article of Nov 10, 2025 (scale 55-155, 113 standard, rating is the comparable number). GolfUSAInfo hardest-by-slope list (The Concession 14th; USGA cap 155). PGA Tour article Feb 22, 2021 (2021 WGC-Workday Championship). Concession sentence is Research's safe wording, verbatim.
+- Public pages use the USGA yardages: Founders Black tee 7,007 yards, and Wellen Park Golf & Country Club back tee 6,884 yards. The club pages still show 7,094 and a scorecard that totals 6,968; those totals are not used. Third-party scorecards (e.g. 77.6 for The Concession) are stale and not used.
