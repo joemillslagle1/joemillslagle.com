@@ -79,7 +79,8 @@ footer a{color:var(--gold-lt);text-decoration-color:rgba(194,161,95,.5);text-und
 footer p{margin:0 0 20px}
 .eho{font-weight:600;color:#dfe5ee}
 footer .rule{margin-bottom:24px}
-.bar{position:fixed;left:0;right:0;bottom:0;background:rgba(11,16,26,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:8px 14px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar{position:fixed;left:0;right:0;bottom:0;background:rgba(11,16,26,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:8px 14px calc(10px + env(safe-area-inset-bottom));z-index:10;transition:transform .2s ease,visibility .2s ease}
+body.bar-hidden .bar{transform:translateY(110%);visibility:hidden}
 .barname{font-size:10px;letter-spacing:.06em;line-height:1.45;text-transform:uppercase;color:#98a4b6;text-align:center;margin:0 0 7px;text-wrap:balance}
 .bar .row{display:flex;gap:10px;max-width:520px;margin:0 auto}
 .bar a{flex:1;text-align:center;padding:0;min-height:46px;display:flex;align-items:center;justify-content:center;border-radius:2px;font-weight:600;text-decoration:none;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}

@@ -350,7 +350,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
 <link rel="stylesheet" href="/css/leadform.css">
-<script>document.documentElement.classList.add('js');addEventListener('DOMContentLoaded',function(){var els=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px 35% 0px',threshold:0});els.forEach(function(e){io.observe(e)})})</script>
+<script>(function(){var d=document.documentElement,els;function showAll(){(els||d.querySelectorAll('.rv')).forEach(function(e){e.classList.add('in')})}
+/* Only hide reveal sections when IntersectionObserver exists and motion is allowed; otherwise everything stays visible. */
+if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+d.classList.add('js');
+function start(){try{els=d.querySelectorAll('.rv');var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px 35% 0px',threshold:0});els.forEach(function(e){io.observe(e)})}catch(e){showAll()}
+/* Fail-safe: nothing may stay hidden. Reveal everything shortly after load, and whenever the page is shown again (back/forward cache, tab restore). */
+setTimeout(showAll,2500)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+addEventListener('load',function(){setTimeout(showAll,2500)});
+addEventListener('pageshow',function(ev){if(ev.persisted)showAll()});
+document.addEventListener('visibilitychange',function(){if(!document.hidden)showAll()});
+})()</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
