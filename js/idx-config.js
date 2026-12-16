@@ -379,6 +379,14 @@ window.JM_IDX = {
       "key": "golf-the-meadows",
       "kind": "golf"
     },
+    "/river-wilderness-golf-and-country-club-parrish-homes/": {
+      "key": "area-parrish",
+      "kind": "golf"
+    },
+    "/rosewood-residences-lido-key-condos/": {
+      "key": "area-lido-st-armands",
+      "kind": "area"
+    },
     "/new-homes/aqua-bradenton/": {
       "key": "aqua-bradenton",
       "kind": "community"
