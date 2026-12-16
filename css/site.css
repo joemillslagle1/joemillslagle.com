@@ -421,3 +421,9 @@ button.btn.primary{border:0}
 .bar a.search:hover{background:rgba(194,161,95,.22)}
 @media (max-width:420px){.bar .row{gap:8px}.bar a{font-size:11.5px;letter-spacing:.06em;white-space:nowrap;padding-left:4px;padding-right:4px}}
 /* jm-search-links:end */
+
+/* Rank fixes Dec 16, 2026: short FAQ inside the $1M+ market at a glance block */
+.lux-glance .glance-faq-h{font-size:20px;margin:18px 0 4px}
+.lux-glance details summary{font-size:18px;padding:14px 40px 14px 0}
+.lux-glance details summary::after{top:11px}
+.lux-glance .siesta-crosslink{margin-top:10px}
