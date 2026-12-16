@@ -380,3 +380,13 @@ button.btn.primary{border:0}
 .btn.sm{padding:9px 14px;font-size:11px;min-height:0}
 .tiles-sec .tiles a{color:inherit}
 /* jm-nav:end */
+/* jm-v2:start */
+.mg-h{display:block;grid-column:1/-1;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dk);font-weight:700;padding:10px 12px 2px;border-top:1px solid rgba(0,0,0,.06)}
+.mg-h:first-child{border-top:0}
+.acc-body .mg-h{padding:12px 0 2px}
+.chips{list-style:none;padding:0;margin:8px 0 16px;display:flex;flex-wrap:wrap;gap:8px}.chips a{display:inline-block;padding:6px 12px;border:1px solid var(--gold-dk);border-radius:999px;font-size:14px;color:var(--gold-dk);text-decoration:none}
+.regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px 28px;margin-top:14px}.regions h3{font-size:15px;margin:0 0 6px}.regions ul{list-style:none;padding:0;margin:0}.regions li{padding:3px 0}.regions a{color:var(--gold-dk)}
+.jm-toolkit{border-top:1px solid rgba(0,0,0,.06)}
+.tiles-sec .btn.ghost,#being-built .btn.ghost,#regions .btn.ghost{color:var(--gold-dk);border-color:var(--gold-dk)}
+#regions .regions h3{font-size:17px;letter-spacing:.01em;text-transform:none;margin:0 0 8px}
+/* jm-v2:end */
