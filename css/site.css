@@ -390,3 +390,9 @@ button.btn.primary{border:0}
 .tiles-sec .btn.ghost,#being-built .btn.ghost,#regions .btn.ghost{color:var(--gold-dk);border-color:var(--gold-dk)}
 #regions .regions h3{font-size:17px;letter-spacing:.01em;text-transform:none;margin:0 0 8px}
 /* jm-v2:end */
+/* jm-r3:start */
+#lake .btn.ghost{color:var(--gold-dk);border-color:var(--gold-dk)}
+@media(min-width:1080px){
+.jm-mega{gap:2px}
+.jm-mega summary,.jm-mega .mg-link{padding-left:8px;padding-right:8px;letter-spacing:.1em}}
+/* jm-r3:end */
