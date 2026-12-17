@@ -670,3 +670,6 @@ All body citations are plain text (no outbound links). Saved copies: research/b9
 ### Cross-page edits (Dec 16, 2026)
 - Meadows rows and names corrected on /golf/, /golf/sarasota-golf-courses/, /golf-communities/, /golf-communities-bundled-vs-optional-membership/, /golf-membership-cost-ledger/, /guides/golf/ and /areas/sarasota/ (public 36 holes, no membership), using the Meadows sources above.
 - River Wilderness rows added to /golf/, the bundled-vs-optional guide and the cost ledger (2027 published rates; year-one total is my arithmetic). Inbound links from /areas/parrish/, /areas/lido-st-armands/, /downtown-sarasota-luxury-condos/ and /golf-communities/.
+
+## Dec 17, 2026 growth batch
+See /workspace/seo-weekly/2026-12-17/joemillslagle/sources.md (Blackburn Point Bridge, Gulf Gate Golf Course, Osprey upgrade, River Wilderness FSGA + 2025 assessment, Rosewood 2022 estimates, Meadows lawsuit/Highlands + photo).

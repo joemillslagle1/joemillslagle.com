@@ -1,4 +1,4 @@
-/* IDX link map for joemillslagle.com. LIVE as of Dec 15, 2026 (Lofty IDX at search.joemillslagle.com, Stellar MLS feed).
+/* IDX link map for joemillslagle.com. LIVE as of Dec 15, 2026; River Wilderness and Rosewood subdivision searches added Dec 17, 2026 (tested by Research Dec 16) (Lofty IDX at search.joemillslagle.com, Stellar MLS feed).
    Every listing / home-search link on the site carries data-idx-key="<section>" and a static href that matches this map.
    sections : section key -> the Lofty search URL for that section (https://search.joemillslagle.com/listing?condition=...). This is the ONE swap point.
               The condition is Lofty's own JSON filter: location (city / neighborhood / subdivision), price, propertytype, acres, newconstructiony/n,
@@ -108,6 +108,8 @@ window.JM_IDX = {
     "golf-the-concession": "https://search.joemillslagle.com/listing?condition=%7B%22location%22%3A%7B%22neighborhood%22%3A%5B%22The%20Concession%2C%20Bradenton%2C%20FL%22%5D%7D%2C%22listingstatus%22%3A%5B%22Active%22%5D%2C%22purchasetype%22%3A%5B%22For%20Sale%22%5D%7D&uiConfig=%7B%7D&zoom=11&page=1",
     "golf-the-founders-club": "https://search.joemillslagle.com/listing?condition=%7B%22location%22%3A%7B%22neighborhood%22%3A%5B%22The%20Founders%20Club%2C%20Sarasota%2C%20FL%22%5D%2C%22subdivision%22%3A%5B%22Founders%20Club%2C%20Sarasota%2C%20FL%22%5D%7D%2C%22listingstatus%22%3A%5B%22Active%22%5D%2C%22purchasetype%22%3A%5B%22For%20Sale%22%5D%7D&uiConfig=%7B%7D&zoom=11&page=1",
     "golf-the-meadows": "https://search.joemillslagle.com/listing?condition=%7B%22location%22%3A%7B%22neighborhood%22%3A%5B%22The%20Meadows%2C%20The%20Meadows%2C%20FL%22%5D%2C%22subdivision%22%3A%5B%22The%20Highlands%20-%20The%20Meadows%2C%20Sarasota%2C%20FL%22%2C%22Oakley%20Green%20-%20The%20Highlands%20-%20The%20Meadows%2C%20Sarasota%2C%20FL%22%2C%22Penshurst%20Park%20-%20The%20Highlands%20-%20The%20Meadows%2C%20Sarasota%2C%20FL%22%2C%22Hadfield%20Greene%20-%20The%20Highlands%20-%20The%20Meadows%2C%20Sarasota%2C%20FL%22%5D%7D%2C%22listingstatus%22%3A%5B%22Active%22%5D%2C%22purchasetype%22%3A%5B%22For%20Sale%22%5D%7D&uiConfig=%7B%7D&zoom=11&page=1",
+    "golf-river-wilderness": "https://search.joemillslagle.com/listing?condition=%7B%22listingstatus%22%3A%5B%22Active%22%5D%2C%22purchasetype%22%3A%5B%22For%20Sale%22%5D%2C%22location%22%3A%7B%22subdivision%22%3A%5B%22River%20Wilderness%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20I%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20I%20Tr%207%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20Ii-A%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20Ii-B%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20Iii%20Sp%20B%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20Iii%20Sp%20D-2%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20Iii%20Sp%20D-1%20%26%20I%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20Iii%20Sp%20E%2C%20F%20%26%20M%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20Iii%20Sp%20H-2%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20Iii%20Subph%20G-I%2C%20Parrish%2C%20FL%22%2C%22River%20Wilderness%20Ph%20Iii%20Subph%20G-2%2C%20Parrish%2C%20FL%22%2C%22Brookridge%20At%20River%20Wilderness%20Ph%20I%2C%20Parrish%2C%20FL%22%2C%22Cypress%20Glen%20At%20River%20Wilderness%20Ph%20Iv%2C%20Parrish%2C%20FL%22%5D%7D%7D&uiConfig=%7B%7D&zoom=11&page=1",
+    "rosewood-residences-lido-key": "https://search.joemillslagle.com/listing?condition=%7B%22listingstatus%22%3A%5B%22Active%22%5D%2C%22purchasetype%22%3A%5B%22For%20Sale%22%5D%2C%22location%22%3A%7B%22subdivision%22%3A%5B%22Rosewood%20Residences%20Lido%20Key%2C%20Sarasota%2C%20FL%22%5D%7D%7D&uiConfig=%7B%7D&zoom=11&page=1",
     "golf-the-oaks-club": "https://search.joemillslagle.com/listing?condition=%7B%22location%22%3A%7B%22neighborhood%22%3A%5B%22The%20Oaks%20Club%2C%20Osprey%2C%20FL%22%5D%2C%22subdivision%22%3A%5B%22Meridian%20At%20The%20Oaks%20Preserve%2C%20Osprey%2C%20FL%22%2C%22Bishopscourt%20At%20The%20Oaks%20Preserve%2C%20Osprey%2C%20FL%22%5D%7D%2C%22listingstatus%22%3A%5B%22Active%22%5D%2C%22purchasetype%22%3A%5B%22For%20Sale%22%5D%7D&uiConfig=%7B%7D&zoom=11&page=1",
     "golf-tpc-prestancia": "https://search.joemillslagle.com/listing?condition=%7B%22location%22%3A%7B%22neighborhood%22%3A%5B%22Country%20Club%20of%20Sarasota%20%2F%20TPC%20Prestancia%2C%20Sarasota%2C%20FL%22%5D%2C%22subdivision%22%3A%5B%22Prestancia%2C%20Sarasota%2C%20FL%22%2C%22Valencia%20At%20Prestancia%2C%20Sarasota%2C%20FL%22%2C%22Palmer%20Club%20At%20Prestancia%2C%20Sarasota%2C%20FL%22%5D%7D%2C%22listingstatus%22%3A%5B%22Active%22%5D%2C%22purchasetype%22%3A%5B%22For%20Sale%22%5D%7D&uiConfig=%7B%7D&zoom=11&page=1",
     "golf-university-park": "https://search.joemillslagle.com/listing?condition=%7B%22location%22%3A%7B%22city%22%3A%5B%22University%20Park%2C%20FL%22%5D%2C%22subdivision%22%3A%5B%22University%20Park%20Country%20Club%2C%20University%20Park%2C%20FL%22%2C%22University%20Park%20Country%20Club%2FHeathfield%2C%20University%20Park%2C%20FL%22%2C%22University%20Park%20Country%20Club%2FAlbemarle%2FAlbemarle%2C%20University%20Park%2C%20FL%22%2C%22University%20Park%20Country%20Club%2C%20Warwick%20Gardens%2C%20University%20Park%2C%20FL%22%2C%22University%20Park%20Country%20Club%2C%20Bradenton%2C%20FL%22%5D%7D%2C%22listingstatus%22%3A%5B%22Active%22%5D%2C%22purchasetype%22%3A%5B%22For%20Sale%22%5D%7D&uiConfig=%7B%7D&zoom=11&page=1",
@@ -251,6 +253,10 @@ window.JM_IDX = {
       "key": "area-casey-key",
       "kind": "area"
     },
+    "/blackburn-point-bridge-casey-key-osprey/": {
+      "key": "area-casey-key",
+      "kind": "area"
+    },
     "/areas/country-club-east-lakewood-ranch/": {
       "key": "area-country-club-east-lakewood-ranch",
       "kind": "area"
@@ -380,12 +386,12 @@ window.JM_IDX = {
       "kind": "golf"
     },
     "/river-wilderness-golf-and-country-club-parrish-homes/": {
-      "key": "area-parrish",
+      "key": "golf-river-wilderness",
       "kind": "golf"
     },
     "/rosewood-residences-lido-key-condos/": {
-      "key": "area-lido-st-armands",
-      "kind": "area"
+      "key": "rosewood-residences-lido-key",
+      "kind": "community"
     },
     "/new-homes/aqua-bradenton/": {
       "key": "aqua-bradenton",
