@@ -257,6 +257,14 @@ window.JM_IDX = {
       "key": "area-casey-key",
       "kind": "area"
     },
+    "/the-well-sarasota-south-palm-condos/": {
+      "key": "condo-1m",
+      "kind": "community"
+    },
+    "/blog/cortez-marina-seafood-shack-surplus/": {
+      "key": "area-anna-maria-island",
+      "kind": "area"
+    },
     "/areas/country-club-east-lakewood-ranch/": {
       "key": "area-country-club-east-lakewood-ranch",
       "kind": "area"
