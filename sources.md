@@ -426,7 +426,7 @@ All sources opened December 11, 2026 unless noted. Link status checked by curl t
 - Toll Brothers, The Isles at Lakewood Ranch (Pier House, amenities, incentives, quick move-ins): https://www.tollbrothers.com/luxury-homes-for-sale/Florida/The-Isles-at-Lakewood-Ranch
 - Toll Brothers, Monterey at Lakewood Ranch (amenities, incentives): https://www.tollbrothers.com/luxury-homes-for-sale/Florida/Monterey-at-Lakewood-Ranch
 - Toll Brothers, Year-End Savings Event (Dec 5, 2026 to Jan 3, 2027; terms): https://www.tollbrothers.com/year-end-savings
-- D.R. Horton flyer, Star Farms (hosted by Lakewood Ranch): https://lakewoodranch.com/wp-content/uploads/2022/02/Star-Farms_Dec.-26-Incentive-Flyer-1.jpg
+- D.R. Horton flyer, Star Farms (hosted by Lakewood Ranch): https://lakewoodranch.com/wp-content/uploads/2022/02/Star-Farms_Dec.-26-Incentive-Flyer_Extended-SF.pdf
 - D.R. Horton, Star Farms at Lakewood Ranch: https://www.drhorton.com/florida/manatee-sarasota/lakewood-ranch/star-farms
 - Perry Homes flyer, Year End Sales Event (hosted by Lakewood Ranch): https://lakewoodranch.com/wp-content/uploads/2022/02/PH_YearEndSalesEvent_2026_Flyer_325150_FLSW.pdf
 - Perry Homes, Star Farms sales center: https://www.perryhomes.com/new-homes/florida/southwest-florida/star-farms-at-lakewood-ranch/star-farms-at-lakewood-ranch-90/sales-center
