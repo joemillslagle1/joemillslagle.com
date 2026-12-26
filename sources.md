@@ -673,3 +673,9 @@ All body citations are plain text (no outbound links). Saved copies: research/b9
 
 ## Dec 17, 2026 growth batch
 See /workspace/seo-weekly/2026-12-17/joemillslagle/sources.md (Blackburn Point Bridge, Gulf Gate Golf Course, Osprey upgrade, River Wilderness FSGA + 2025 assessment, Rosewood 2022 estimates, Meadows lawsuit/Highlands + photo).
+
+## Dec 26, 2026 growth batch (draft)
+- Blog: /blog/florida-condo-sirs-deadline-2027-sarasota-manatee/. Florida Statutes (2026) s. 718.112(2)(g) (initial SIRS by Dec. 31, 2025 for associations existing on or before July 1, 2022; "in no event" after Dec. 31, 2026; milestone-inspection delay of up to two consecutive budget years); s. 553.899 (milestone inspections); s. 197.162 (December discount 3%). FHFA, 2027 conforming loan limit announcement, Nov. 24, 2026 ($855,400 baseline, +$22,650). Florida Senate bill histories and 2026 summaries: HB 1329 (Ch. 2026-161, effective Jan. 1, 2027); HB 399 (Ch. 2026-7; fee and compatibility provisions effective Jan. 1, 2027 per summary); HB 803 (Ch. 2026-63). Amendment 3 and Citizens facts from existing site guides.
+- Guide: /siesta-key-buildable-lots-and-teardowns/. Stellar MLS Siesta Key (ZIP 34242) $1M+ aggregates, data as of December 15, 2026. Sarasota County Coastal Setback Code s. 54-723; Florida DEP CCCL program; county 50% rule method as cited on the FEMA 50% rule guide. No lot prices or build-cost ranges published.
+- Upgrade: /lifestyles/beach-and-island/. Stellar MLS island aggregates plus Bird Key and Boca Grande aggregates, data as of December 15, 2026. Casey Key figures labeled approximate; mainland portions of Nokomis/Osprey ZIP codes not counted as island sales.
+- Left out as unverified: county FHA loan limits; Siesta Key lot prices and build costs; permitting timelines.
