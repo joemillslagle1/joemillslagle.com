@@ -148,7 +148,7 @@ h2{font-size:42px}
 .page-hero h1{color:#fff;margin:0 0 14px;font-size:clamp(32px,8vw,52px)}
 .page-hero .lede{color:#d3dbe6;font-size:18px;line-height:1.6;margin:0;max-width:620px}
 .crumb{font-size:12px;letter-spacing:.06em;color:#98a4b6;margin:0 0 16px}
-.crumb a{color:var(--gold-lt);text-decoration:none}
+.crumb a{color:var(--gold-lt);text-decoration:underline;text-underline-offset:2px}
 .crumb a:hover{text-decoration:underline}
 .wrap-wide{max-width:980px;margin:0 auto;padding:0 24px}
 
@@ -157,6 +157,7 @@ h2{font-size:42px}
 .area-card{display:block;background:#fff;border:1px solid rgba(20,27,39,.09);border-top:2px solid var(--gold);padding:22px 22px 18px;text-decoration:none;color:var(--ink);box-shadow:0 14px 36px -22px rgba(20,27,39,.35)}
 .area-card:hover{border-color:var(--gold)}
 .area-card h3{font-size:24px;margin:0 0 6px}
+.area-card h2{font-size:24px;line-height:1.68;margin:0 0 6px}
 .area-card p{margin:0;font-size:15.5px;color:var(--muted);line-height:1.5}
 .area-card .loc{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk);margin:0 0 8px;font-weight:500}
 @media (min-width:760px){
@@ -209,7 +210,7 @@ h2{font-size:42px}
 
 /* footer extras */
 .foot-nav{margin:0 0 20px}
-.foot-nav a{margin-right:14px}
+.foot-nav a{margin-right:14px;padding:4px 0}
 
 button.btn{cursor:pointer;border:0;font-family:var(--sans)}
 button.btn.primary{border:0}
@@ -251,7 +252,7 @@ button.btn.primary{border:0}
 /* area photos (added Dec 3, 2026; pending Joe's approval) */
 .area-card{padding:0 0 18px;overflow:hidden}
 .area-card .area-photo{display:block;width:100%;aspect-ratio:8/5;object-fit:cover;background:#0b101a}
-.area-card .loc,.area-card h3,.area-card p{margin-left:22px;margin-right:22px}
+.area-card .loc,.area-card h2,.area-card h3,.area-card p{margin-left:22px;margin-right:22px}
 .area-card .loc{padding-top:18px}
 .area-hero-photo{margin:0;background:#0b101a}
 .area-hero-photo .area-hero-img{display:block;width:100%;height:auto;max-height:min(62vh,720px);object-fit:cover;object-position:center}
