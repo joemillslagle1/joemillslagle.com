@@ -1,5 +1,5 @@
 
-:root{--night:#0b101a;--navy:#111b2c;--navy2:#16233a;--ivory:#f6f1e7;--sand:#ece4d2;--ink:#141b27;--muted:#5a6270;--gold:#c2a15f;--gold-lt:#e0c88f;--gold-dk:#8a6d33;--line:rgba(194,161,95,.38);--serif:"Cormorant Garamond","Playfair Display",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+:root{--night:#0b101a;--navy:#111b2c;--navy2:#16233a;--ivory:#f6f1e7;--sand:#ece4d2;--ink:#141b27;--muted:#5a6270;--gold:#c2a15f;--gold-lt:#e0c88f;--gold-dk:#7c622e;--line:rgba(194,161,95,.38);--serif:"Cormorant Garamond","Playfair Display",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--sans);color:var(--ink);background:#070a11;line-height:1.68;font-size:17px;padding-bottom:118px;-webkit-font-smoothing:antialiased}
@@ -428,3 +428,18 @@ button.btn.primary{border:0}
 .lux-glance details summary{font-size:18px;padding:14px 40px 14px 0}
 .lux-glance details summary::after{top:11px}
 .lux-glance .siesta-crosslink{margin-top:10px}
+
+/* Contrast draft 2026-12-28. Dark gold stays on light backgrounds.
+   Text that sits on navy or on the dark page background uses existing light colors. */
+.mg-h{color:var(--gold-lt)}
+.article-body .idx-hold a:not(.btn){color:var(--gold-lt)}
+.article-body .idx-hold .btn.ghost{color:var(--gold-lt);border-color:var(--gold-lt)}
+.article-body .idx-hold table.data thead th{color:var(--gold-lt)}
+main > .jm-sec-search a{color:var(--gold-lt)}
+main > .idx-hold.jm-topic-search{color:#e6ebf2}
+main > .idx-hold.jm-topic-search .kicker{color:var(--gold-lt)}
+main > .idx-hold.jm-topic-search h2{color:#fff}
+main > .idx-hold.jm-topic-search p{color:#cfd7e3}
+main > h2{color:#fff}
+main > p,main > .wrap > p,main > .wrap > p strong{color:#cfd7e3}
+main > p a,main > .wrap > p a{color:var(--gold-lt)}
