@@ -46,7 +46,7 @@
           company: val("company"),
           elapsedMs: Date.now() - opened,
           consent: true,
-          page: location.href, title: document.title, referrer: document.referrer
+          page: location.href, pagePath: location.pathname, title: document.title, referrer: document.referrer
         })
       }).then(function (r) {
         if (!r.ok) throw new Error("bad status");

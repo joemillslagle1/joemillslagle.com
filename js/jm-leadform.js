@@ -49,7 +49,7 @@
         company: val("company"),
         elapsedMs: Date.now() - opened,
         consent: true,
-        page: location.href, title: document.title, referrer: document.referrer
+        page: location.href, pagePath: location.pathname, title: document.title, referrer: document.referrer
       };
       if (kind === "valuation") { payload.address = address; }
       else { payload.area = val("area"); payload.budget = val("budget"); }
